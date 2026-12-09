@@ -1,0 +1,18 @@
+{
+  "titulo": "Antes de decidir, habla con Dios",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    { "texto": "Antes de tomar esa decisión que puede cambiar tu vida… detente un momento y habla con Dios.", "clave": "detente", "hook": true },
+    { "texto": "A veces, por miedo a perder una oportunidad, tomamos decisiones apresuradas.", "clave": "apresuradas" },
+    { "texto": "Elegimos caminos sin saber a dónde nos llevarán y después nos preguntamos por qué las cosas salieron mal.", "clave": "caminos" },
+    { "texto": "Pero escucha esto…", "clave": "escucha" },
+    { "texto": "No tomes decisiones importantes sin antes buscar la dirección de Dios.", "clave": "dirección" },
+    { "texto": "Pídele sabiduría para reconocer lo que te conviene, paciencia para esperar y valentía para aceptar lo que no puedes cambiar.", "clave": "sabiduría" },
+    { "texto": "Porque no todo lo que parece bueno para ti necesariamente te dará paz.", "clave": "paz" },
+    { "texto": "Recuerda: una decisión tomada con fe, sabiduría y tranquilidad puede cambiar tu historia.", "clave": "historia" },
+    { "texto": "Antes de dar el próximo paso, ora, reflexiona y confía.", "clave": "confía" },
+    { "texto": "Porque cuando pones tus decisiones en manos de Dios, no tienes que caminar dominado por el miedo.", "clave": "miedo" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

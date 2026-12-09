@@ -1,0 +1,23 @@
+{
+  "titulo": "Señor, que nunca me falte tu presencia",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -15 },
+  "frases": [
+    { "texto": "Señor, hoy no quiero pedirte una vida perfecta… solo quiero que nunca me falte tu presencia.", "clave": "presencia", "hook": true },
+    { "texto": "Gracias por cada amanecer, por el alimento en mi mesa y por las personas que todavía puedo abrazar.", "clave": "Gracias" },
+    { "texto": "Perdóname por las veces que me he preocupado tanto por lo que me falta, que he olvidado agradecer todo lo que tengo.", "clave": "agradecer" },
+    { "texto": "Padre celestial, bendice mis pasos y llena mi corazón de tranquilidad.", "clave": "tranquilidad" },
+    { "texto": "Que donde haya tristeza, pueda llevar una palabra de consuelo.", "clave": "consuelo" },
+    { "texto": "Donde haya dificultades, encuentre sabiduría para seguir adelante.", "clave": "sabiduría" },
+    { "texto": "Y donde haya miedo, nunca me falte la fe.", "clave": "fe" },
+    { "texto": "Señor, cuida de mi familia, protege nuestro hogar y enséñanos a vivir con amor y gratitud.", "clave": "gratitud" },
+    { "texto": "No permitas que las preocupaciones nos roben los momentos hermosos que nos regalas cada día.", "clave": "momentos" },
+    { "texto": "Y a ti, que escuchas esta oración, quiero recordarte algo:", "clave": "ti" },
+    { "texto": "No necesitas tenerlo todo para ser feliz.", "clave": "feliz" },
+    { "texto": "A veces, las bendiciones más grandes son aquellas que el dinero jamás podrá comprar.", "clave": "bendiciones" },
+    { "texto": "Valora tu vida, abraza a quienes amas y agradece cada nueva oportunidad.", "clave": "abraza" },
+    { "texto": "Que Dios bendiga tu hogar, ilumine tus caminos y llene tu corazón de paz.", "clave": "paz" },
+    { "texto": "En el nombre de Jesús, amén.", "clave": "amén" }
+  ]
+}

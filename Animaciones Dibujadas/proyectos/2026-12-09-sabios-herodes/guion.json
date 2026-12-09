@@ -1,0 +1,21 @@
+{
+  "titulo": "Los sabios, la estrella y el rey Herodes",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -15 },
+  "frases": [
+    { "texto": "Pero la historia del nacimiento de Jesús no terminó aquella noche… porque mientras unos celebraban su llegada, un poderoso rey comenzaba a sentir miedo.", "clave": "miedo", "hook": true },
+    { "texto": "Lejos de Belén, unos sabios de Oriente habían visto una estrella extraordinaria.", "clave": "estrella" },
+    { "texto": "Convencidos de que anunciaba el nacimiento de un rey, emprendieron un largo viaje hasta Jerusalén.", "clave": "Jerusalén" },
+    { "texto": "Allí preguntaron por el recién nacido rey de los judíos.", "clave": "rey" },
+    { "texto": "¡Pero aquella pregunta llegó a oídos del rey Herodes, y todo cambió!", "clave": "Herodes" },
+    { "texto": "Temiendo perder su poder, Herodes les pidió que encontraran al niño y regresaran a informarle dónde estaba.", "clave": "poder" },
+    { "texto": "Los sabios continuaron su camino, siguiendo la estrella hasta encontrar a Jesús junto a María.", "clave": "Jesús" },
+    { "texto": "Se arrodillaron ante él y le ofrecieron oro, incienso y mirra.", "clave": "oro" },
+    { "texto": "Pero aquella noche ocurrió algo inesperado.", "clave": "inesperado" },
+    { "texto": "En un sueño, Dios les advirtió que no regresaran con Herodes.", "clave": "sueño" },
+    { "texto": "Y mientras los sabios volvían por otro camino, el peligro apenas comenzaba.", "clave": "peligro" },
+    { "texto": "Porque José recibiría una advertencia que cambiaría el destino de su familia…", "clave": "advertencia" },
+    { "texto": "¡Tendrían que huir para salvar la vida del Niño Jesús!", "clave": "huir" }
+  ]
+}

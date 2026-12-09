@@ -1,0 +1,16 @@
+{
+  "titulo": "¿Quién cuida de quien cuida a todos?",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -13 },
+  "frases": [
+    { "texto": "¿Quién cuida de esa persona que siempre está para todos, pero cuando su mundo se derrumba, nadie le pregunta cómo está?", "clave": "derrumba", "hook": true },
+    { "texto": "Señor, hoy quiero pedirte por esa persona que siempre ayuda, que escucha los problemas de todos, pero nunca habla de los suyos.", "clave": "ayuda" },
+    { "texto": "Tú conoces su cansancio y las lágrimas que esconde detrás de una sonrisa.", "clave": "lágrimas" },
+    { "texto": "Dios mío, renueva sus fuerzas, llena su corazón de paz y rodéala de personas que también sepan cuidarla.", "clave": "cuidarla" },
+    { "texto": "Recuérdale que no tiene que ser fuerte todos los días.", "clave": "fuerte" },
+    { "texto": "Y que también merece recibir el amor que tanto entrega.", "clave": "amor" },
+    { "texto": "Señor, hoy te pido que abraces su corazón.", "clave": "abraces" },
+    { "texto": "En el nombre de Jesús, amén.", "clave": "Jesús" }
+  ]
+}

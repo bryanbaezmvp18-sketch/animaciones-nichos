@@ -1,0 +1,17 @@
+{
+  "titulo": "Mírate ahora, sigues aquí",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "¿Recuerdas aquella noche en la que lloraste pensando que no podrías soportar un día más?", "clave": "lloraste", "hook": true },
+    { "texto": "Mírate ahora… sigues aquí.", "clave": "aquí" },
+    { "texto": "Has enfrentado problemas que parecían imposibles, has perdido personas y has librado batallas que nadie conoce.", "clave": "batallas" },
+    { "texto": "Y aunque todavía tengas preocupaciones, no olvides cuánto has superado.", "clave": "superado" },
+    { "texto": "Quizás hoy no tengas todo lo que deseas, pero tienes algo muy valioso: una nueva oportunidad para seguir adelante.", "clave": "oportunidad" },
+    { "texto": "Dios estuvo contigo en tus días más oscuros, y puedes confiar en Él para los que vienen.", "clave": "confiar" },
+    { "texto": "Esta noche, antes de dormir, deja de pensar solamente en lo que te falta…", "clave": "falta" },
+    { "texto": "Y agradece por todas las veces que Dios te dio fuerzas cuando creías no tener ninguna.", "clave": "agradece" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

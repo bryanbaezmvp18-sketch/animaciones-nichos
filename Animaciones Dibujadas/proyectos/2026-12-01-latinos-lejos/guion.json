@@ -1,0 +1,20 @@
+{
+  "titulo": "Oración por los latinos lejos de casa",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "Hay personas que salieron de su país buscando una vida mejor, pero dejaron una parte de su corazón en casa.", "clave": "corazón", "hook": true },
+    { "texto": "Hoy quiero hacer una oración por todos aquellos que están lejos de su tierra y de las personas que más aman.", "clave": "lejos" },
+    { "texto": "Señor, bendice a cada latino que se levanta de madrugada para trabajar en un país que no lo vio nacer.", "clave": "madrugada" },
+    { "texto": "Tú conoces sus sacrificios, sus lágrimas escondidas y las veces que han dicho «estoy bien», aunque por dentro extrañen su hogar.", "clave": "hogar" },
+    { "texto": "Dios mío, cuida sus pasos, bendice sus trabajos y dales fuerzas cuando el cansancio quiera vencerlos.", "clave": "fuerzas" },
+    { "texto": "Protege a las familias que dejaron atrás y consuela esos corazones que sueñan con volver a abrazarse.", "clave": "abrazarse" },
+    { "texto": "Que nunca les falte el pan en su mesa, la salud para seguir adelante ni la esperanza de un mañana mejor.", "clave": "esperanza" },
+    { "texto": "Señor, cuando la soledad los visite, recuérdales que no están olvidados.", "clave": "olvidados" },
+    { "texto": "Y que cada sacrificio encuentre sentido en el futuro que están construyendo.", "clave": "futuro" },
+    { "texto": "Porque aunque estén lejos de su tierra, tu amor puede acompañarlos dondequiera que estén.", "clave": "amor" },
+    { "texto": "Dios bendiga a cada latino que lucha lejos de casa.", "clave": "latino" },
+    { "texto": "En el nombre de Jesús, amén.", "clave": "Jesús" }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "titulo": "Señor, devuélveme la alegría",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "¿Recuerdas cuando eras feliz con tan poco… cuando sonreías sin tener que fingir y tu corazón no cargaba tantas preocupaciones?", "clave": "feliz", "hook": true },
+    { "texto": "Señor, hoy quiero pedirte algo que el dinero no puede comprar.", "clave": "dinero" },
+    { "texto": "Ayúdame a recuperar la alegría que tenía antes.", "clave": "alegría" },
+    { "texto": "Tú sabes cuánto he cambiado, cuántas cosas he vivido y cuántas veces he tenido que ser fuerte cuando por dentro me sentía derrotado.", "clave": "derrotado" },
+    { "texto": "A veces extraño aquella versión de mí que se reía por cualquier cosa, que disfrutaba los pequeños momentos y que no vivía pensando en tantos problemas.", "clave": "versión" },
+    { "texto": "Dios mío, no permitas que las dificultades apaguen para siempre la alegría de mi corazón.", "clave": "apaguen" },
+    { "texto": "Enséñame a sonreír nuevamente, a disfrutar de mi familia y a encontrar felicidad en las pequeñas bendiciones de cada día.", "clave": "sonreír" },
+    { "texto": "Que las preocupaciones no me roben la paz, ni los recuerdos dolorosos me impidan disfrutar del presente.", "clave": "paz" },
+    { "texto": "Señor, quizás nunca vuelva a ser exactamente la persona que era antes… pero confío en que puedo convertirme en alguien que vuelva a ser feliz.", "clave": "feliz" },
+    { "texto": "Hoy pongo en tus manos mis tristezas, mis miedos y todo aquello que me ha quitado la tranquilidad.", "clave": "manos" },
+    { "texto": "Porque todavía quiero reír, soñar, amar y disfrutar de esta vida que me has regalado.", "clave": "reír" },
+    { "texto": "Devuélveme la esperanza, Señor, y enséñame a encontrar nuevos motivos para sonreír.", "clave": "esperanza" },
+    { "texto": "En el nombre de Jesús, amén.", "clave": "Jesús" }
+  ]
+}

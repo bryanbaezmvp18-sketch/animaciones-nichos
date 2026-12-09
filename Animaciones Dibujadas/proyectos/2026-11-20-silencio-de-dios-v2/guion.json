@@ -1,0 +1,19 @@
+{
+  "titulo": "El silencio de Dios",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    { "texto": "¿Alguna vez has orado con todas tus fuerzas… y has sentido que Dios no te responde?", "clave": "responde", "hook": true },
+    { "texto": "Has llorado, has pedido una señal, has esperado un milagro… pero todo sigue igual.", "clave": "igual" },
+    { "texto": "Y entonces te preguntas: «Dios, ¿acaso te olvidaste de mí?».", "clave": "olvidaste" },
+    { "texto": "Pero escucha esto…", "clave": "escucha" },
+    { "texto": "El silencio de Dios no significa su ausencia.", "clave": "silencio" },
+    { "texto": "A veces, mientras tú esperas una respuesta, Dios está trabajando en cosas que tus ojos todavía no pueden ver.", "clave": "trabajando" },
+    { "texto": "Recuerda que una semilla también crece en silencio, debajo de la tierra, antes de convertirse en un árbol.", "clave": "semilla" },
+    { "texto": "Así también puede estar creciendo tu bendición.", "clave": "bendición" },
+    { "texto": "No pierdas la fe solo porque todavía no ves resultados.", "clave": "fe" },
+    { "texto": "Sigue orando, sigue confiando…", "clave": "confiando" },
+    { "texto": "Porque aunque hoy no escuches su voz, eso no significa que Dios haya soltado tu mano.", "clave": "mano" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

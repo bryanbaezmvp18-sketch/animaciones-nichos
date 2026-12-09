@@ -1,0 +1,21 @@
+{
+  "titulo": "Señor, dame años para cuidar a mis padres",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "Un día descubrirás que las manos que te cuidaron cuando eras pequeño también necesitan que alguien las cuide.", "clave": "manos", "hook": true },
+    { "texto": "Y entonces comprenderás que el tiempo con nuestros padres es uno de los regalos más valiosos de la vida.", "clave": "tiempo" },
+    { "texto": "Señor, hoy quiero pedirte algo desde lo más profundo de mi corazón.", "clave": "corazón" },
+    { "texto": "No permitas que mis padres se vayan de este mundo sin saber cuánto los amo.", "clave": "amo" },
+    { "texto": "Perdóname por las veces que estuve demasiado ocupado para llamarlos, por los abrazos que dejé para después y por los momentos que no supe valorar.", "clave": "abrazos" },
+    { "texto": "Dios mío, bendice sus vidas, cuida su salud y acompáñalos siempre.", "clave": "salud" },
+    { "texto": "Si sus fuerzas comienzan a faltar, dame paciencia para cuidarlos como ellos me cuidaron a mí.", "clave": "paciencia" },
+    { "texto": "Señor, enséñame a demostrarles mi amor mientras todavía tengo la oportunidad.", "clave": "amor" },
+    { "texto": "Que nunca me falte tiempo para escucharlos, abrazarlos y agradecerles todo lo que hicieron por mí.", "clave": "abrazarlos" },
+    { "texto": "Porque algún día extrañaremos esos pequeños momentos que hoy parecen eternos.", "clave": "eternos" },
+    { "texto": "Y si tú todavía tienes a tus padres, no esperes a mañana para decirles cuánto los amas.", "clave": "mañana" },
+    { "texto": "Señor, dame muchos años para cuidar a quienes dedicaron los suyos a cuidarme.", "clave": "años" },
+    { "texto": "En el nombre de Jesús, amén.", "clave": "Jesús" }
+  ]
+}

@@ -1,0 +1,23 @@
+# Plan: Gracias por otro viernes de vida
+
+- «¡Es viernes!» Desde el fotograma 0 las hojas del calendario pasan volando (LUNES, MARTES, MIÉRCOLES, JUEVES) y cae
+- «Y si esta semana te hizo llorar,» Barrido a la oficina de noche: él, solo frente a la computadora, llora.
+- «escucha esta oración antes de terminar tu día.» Barrido a su cuarto al atardecer: llega cansado, se sienta en la
+- «Señor, gracias por» Destello a la iglesia al amanecer: él, con la mano en el pecho, levanta la vista al cielo y sonríe.
+- «permitirme llegar hasta aquí.» Barrido a la montaña: termina de subir el camino y llega a la cima, al sol.
+- «Tú sabes que esta semana no fue fácil.» Barrido: las hojas de la semana, una tras otra, mojadas por la lluvia y sin
+- «Hubo preocupaciones,» Barrido: nubes oscuras con sus preocupaciones giran alrededor de su cabeza.
+- «cansancio y» Barrido a la oficina: se le cierran los ojos sobre el escritorio; su batería, casi vacía.
+- «momentos en los que sentí que no podía más.» Barrido a la calle con lluvia: cae de rodillas con la cara en las manos.
+- «Pero hoy estoy aquí,» Destello: sale el sol, la lluvia se acaba y él, todavía de rodillas, levanta la cara a la luz.
+- «de pie, gracias a tu fortaleza.» Sigue: en «pie» se levanta (se funde de rodillas a de pie); una mano de luz en su
+- «Perdona mis quejas y» Barrido: con la cabeza baja y la mano en el pecho; sus quejas flotan a su alrededor y se
+- «ayúdame a reconocer cada bendición.» Destello: alrededor de él, que sonríe con las manos juntas, se encienden
+- «Cuida a mi familia,» Barrido a la sala: abraza a su esposa y su hija.
+- «renueva mis fuerzas y» Barrido al amanecer: su batería se llena de verde y él estira los brazos con energía.
+- «llena mi corazón de paz.» Destello: su corazón se enciende de luz bajo su mano; una paloma blanca cruza el cielo.
+- «Señor, quizás esta semana» Barrido al parque al atardecer: sentado solo en un banco, pensativo, mira el cielo.
+- «no conseguí todo lo que quería,» Barrido: su lista de sueños de la semana; los tacha uno por uno.
+- «pero tengo mucho que agradecer.» Destello al comedor: la cena con su familia, todos riendo.
+- «Gracias por otro viernes de vida.» Destello a la playa al atardecer: abre los brazos al sol; en «viernes», VIERNES
+- «En el nombre de Jesús, amén.» Zoom a la iglesia al amanecer: él, su esposa y su hija oran de rodillas; «AMÉN».

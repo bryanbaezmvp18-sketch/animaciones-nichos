@@ -1,0 +1,88 @@
+import { v } from "#voz";
+
+const e = [];
+const pon = (sonido, t, o = {}) => e.push({ sonido, t, ...o });
+const f = (n) => v.frase(n);
+
+// ---------------------------------------------------------------- un sonido amable en CADA transición (preferencias.md)
+const barrido = (t, que) => pon("aire", t - 0.12, { ancla: "empieza", db: -15, vel: 1.0, que: `transición: ${que}` });
+const zoom = (t, que) => pon("sube", t - 0.05, { db: -14, vel: 0.85, que: `transición: ${que}` });
+const destello = (t, que) => { pon("toque", t, { db: -13, vel: 0.85, que: `transición: ${que}` }); pon("sube", t + 0.05, { db: -19, vel: 0.7, que: "su brillo" }); };
+barrido(f(1).t("y"), "antes de pedir");
+barrido(f(1).t("recuerdes"), "la lluvia");
+barrido(f(1).t("aun") - 0.18, "aquí estás");
+destello(f(2).inicio, "lo material");
+barrido(f(2).t("solamente") - 0.14, "gracias");
+barrido(f(3).inicio, "el último mes");
+destello(f(4).inicio, "no fue fácil");
+barrido(f(5).inicio, "lágrimas");
+barrido(f(5).t("noches"), "noches");
+barrido(f(5).t("momentos"), "fuerzas");
+destello(f(6).inicio, "la puerta se cierra");
+barrido(f(6).t("enfrente"), "dificultades");
+barrido(f(6).t("oraciones"), "esperando");
+destello(f(7).inicio, "a pesar de todo");
+barrido(f(7).t("aqui"), "aquí estoy");
+barrido(f(8).inicio, "la puerta se abre");
+barrido(f(8).t("personas"), "a mi lado");
+barrido(f(8).t("y"), "las fuerzas");
+destello(f(9).inicio, "último mes");
+barrido(f(9).t("sana"), "sana");
+barrido(f(9).t("bendice"), "la familia");
+barrido(f(10).inicio, "paz");
+barrido(f(10).t("gratitud"), "gratitud");
+destello(f(11).inicio, "los sueños");
+barrido(f(11).t("pero"), "los motivos");
+barrido(f(12).inicio, "corazón cansado");
+barrido(f(12).t("recuerdale"), "de nuevo");
+zoom(f(13).inicio, "hasta aquí");
+zoom(f(14).inicio, "amén");
+
+// ---------------------------------------------------------------- lo que pasa en cada escena
+pon("papel", 0.2, { db: -15, que: "cae la hoja de noviembre" });
+pon("estallido", f(1).t("diciembre"), { db: -20, vel: 1.2, que: "confeti" });
+for (let i = 0; i < 3; i++) pon("cristal", f(1).t("diciembre") + 0.1 + i * 0.2, { db: -23, vel: 1.4, que: "luces" });
+pon("tierra", f(1).t("y") + 0.3, { db: -20, que: "se arrodilla" });
+pon("aire", f(1).t("pensaste"), { ancla: "empieza", db: -18, vel: 0.5, que: "la lluvia" });
+pon("sube", f(1).t("aqui") - 0.4, { db: -14, que: "sale el sol" });
+pon("toque", f(2).t("materiales") + 0.3, { db: -19, vel: 1.2, que: "se desvanecen" });
+pon("sube", f(2).t("gracias") - 0.3, { db: -15, que: "GRACIAS" });
+for (let i = 0; i < 5; i++) pon("papel", f(3).inicio + 0.1 + i * 0.3, { db: -20, vel: 1.2, que: "vuelan las hojas" });
+pon("toque", f(3).t("ultimo") + 0.2, { db: -16, que: "DICIEMBRE" });
+pon("aire", f(4).inicio + 0.1, { ancla: "empieza", db: -17, vel: 0.7, que: "el viento" });
+pon("toque", f(5).t("lagrimas"), { db: -19, vel: 1.2, que: "la lágrima" });
+for (let i = 0; i < 3; i++) pon("tic", f(5).t("noches") + 0.2 + i * 0.5, { db: -18, lp: 6000, vel: 1.1, que: "el reloj" });
+for (let i = 0; i < 3; i++) pon("pitido", f(5).t("fuerzas") - 0.6 + i * 0.4, { db: -24, vel: 0.9, que: "batería baja" });
+pon("madera", f(6).inicio + 1.1, { db: -15, que: "se cierra la puerta" });
+pon("aire", f(6).t("dificultades"), { ancla: "empieza", db: -18, vel: 0.6, que: "la lluvia" });
+for (let i = 0; i < 3; i++) pon("toque", f(6).t("oraciones") + 0.3 + i * 0.5, { db: -22, vel: 1.3, que: "suben las oraciones" });
+pon("tic", f(6).t("esperando"), { db: -18, lp: 6000, que: "el reloj" });
+pon("sube", f(7).t("pesar") - 0.4, { db: -15, que: "el rayo de luz" });
+pon("late", f(7).t("bendicion"), { db: -15, que: "bendición" });
+pon("madera", f(8).t("puerta") - 0.3, { db: -17, que: "se abre la puerta" });
+pon("sube", f(8).t("puerta"), { db: -16, que: "la luz entra" });
+pon("late", f(8).t("permanecieron"), { db: -16, que: "el abrazo" });
+pon("sube", f(8).t("fuerzas") - 0.3, { db: -15, que: "se recarga" });
+pon("enganche", f(8).t("necesitaba") + 0.3, { db: -18, que: "batería llena" });
+pon("toque", f(9).inicio + 0.3, { db: -20, que: "la vela" });
+for (let i = 0; i < 3; i++) pon("cristal", f(9).t("sana") + 0.2 + i * 0.3, { db: -22, vel: 1.2, que: "se unen los pedazos" });
+pon("sube", f(9).t("renueva"), { db: -15, que: "brotan flores" });
+pon("sube", f(9).t("bendice") + 0.1, { db: -15, que: "la cúpula" });
+for (let i = 0; i < 3; i++) pon("cristal", f(10).inicio + 0.1 + i * 0.2, { db: -23, vel: 1.3, que: "se encienden las luces" });
+pon("late", f(10).t("paz"), { db: -16, que: "paz" });
+for (let i = 0; i < 3; i++) pon("toque", f(10).t("corazones") - 0.3 + i * 0.3, { db: -20, vel: 1.2, que: "suben corazones" });
+for (let i = 0; i < 4; i++) pon("papel", f(11).inicio + 0.4 + i * 0.4, { db: -22, vel: 1.4, que: "tacha un sueño" });
+for (let i = 0; i < 5; i++) pon("toque", f(11).t("motivos") - 0.6 + i * 0.22, { db: -19, vel: 1.1 + i * 0.05, que: "aparece un motivo" });
+pon("aire", f(12).inicio + 0.3, { ancla: "empieza", db: -19, vel: 0.5, que: "la noche" });
+pon("late", f(12).t("cansado"), { db: -17, que: "corazón cansado" });
+pon("sube", f(12).t("comenzar") - 0.3, { db: -15, que: "el amanecer" });
+pon("estallido", f(13).inicio + 0.6, { db: -22, vel: 1.2, que: "confeti" });
+pon("late", f(14).inicio + 0.3, { db: -15, que: "el abrazo" });
+pon("clic", f(14).t("amen") + 0.03, { db: -16, que: "AMÉN" });
+
+pon("aire", f(1).t("dios") - 0.3, { ancla: "empieza", db: -19, vel: 0.5, que: "se detiene a recordar" });
+pon("toque", f(2).t("no") + 0.1, { db: -20, vel: 1.1, que: "niega con la mano" });
+pon("aire", f(7).t("tambien") - 0.3, { ancla: "empieza", db: -19, vel: 0.5, que: "levanta las manos" });
+pon("aire", f(8).t("encontre"), { ancla: "empieza", db: -19, vel: 0.5, que: "la mano de luz" });
+
+export default e;

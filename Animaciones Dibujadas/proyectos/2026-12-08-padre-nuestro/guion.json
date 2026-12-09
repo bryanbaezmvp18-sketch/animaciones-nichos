@@ -1,0 +1,23 @@
+{
+  "titulo": "Padre nuestro: tu historia todavía puede tener capítulos maravillosos",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -15 },
+  "frases": [
+    { "texto": "Padre nuestro que estás en el cielo, santificado sea tu nombre.", "clave": "Padre", "hook": true },
+    { "texto": "Venga a nosotros tu reino. Hágase tu voluntad en la tierra como en el cielo.", "clave": "voluntad" },
+    { "texto": "Danos hoy nuestro pan de cada día.", "clave": "pan" },
+    { "texto": "Perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden.", "clave": "perdonamos" },
+    { "texto": "No nos dejes caer en la tentación y líbranos del mal.", "clave": "líbranos" },
+    { "texto": "Amén.", "clave": "Amén" },
+    { "texto": "Señor, hoy pongo en tus manos mi vida, mi familia y todas esas preocupaciones que no me dejan descansar.", "clave": "familia" },
+    { "texto": "Tú conoces mis batallas, mis lágrimas y los sueños que todavía no he logrado cumplir.", "clave": "sueños" },
+    { "texto": "Dame fuerzas cuando me sienta débil, paz cuando mi corazón esté inquieto y sabiduría cuando no sepa qué camino tomar.", "clave": "fuerzas" },
+    { "texto": "Y a ti, que estás escuchando esta oración, quiero recordarte algo:", "clave": "ti" },
+    { "texto": "No importa cuántas veces hayas caído, ni lo difícil que haya sido tu camino.", "clave": "caído" },
+    { "texto": "Mientras tengas vida, todavía tienes oportunidades para levantarte, comenzar de nuevo y seguir luchando por tus sueños.", "clave": "levantarte" },
+    { "texto": "No permitas que los problemas de hoy te hagan perder la esperanza del mañana.", "clave": "esperanza" },
+    { "texto": "Porque con fe en Dios, un corazón valiente y la voluntad de seguir adelante, tu historia todavía puede tener capítulos maravillosos.", "clave": "historia" },
+    { "texto": "Que Dios te bendiga hoy y siempre. Amén.", "clave": "bendiga" }
+  ]
+}

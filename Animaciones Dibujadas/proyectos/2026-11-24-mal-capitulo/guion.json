@@ -1,0 +1,18 @@
+{
+  "titulo": "Un mal capítulo no es el final de tu historia",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    { "texto": "¿Vas a dejar de creer en Dios solo porque hoy las cosas no salieron como esperabas?", "clave": "creer", "hook": true },
+    { "texto": "Sé que estás cansado, que has llorado en silencio y que a veces sientes que tus oraciones no tienen respuesta.", "clave": "respuesta" },
+    { "texto": "Pero escucha esto…", "clave": "escucha" },
+    { "texto": "No permitas que un mal momento te haga perder la fe.", "clave": "fe" },
+    { "texto": "Recuerda cuántas veces pensaste que no podrías seguir… y aquí estás, de pie, luchando una vez más.", "clave": "pie" },
+    { "texto": "Dios no te prometió una vida sin dificultades, pero sí su compañía en medio de ellas.", "clave": "compañía" },
+    { "texto": "Una tormenta no dura para siempre, y este momento difícil tampoco define tu futuro.", "clave": "tormenta" },
+    { "texto": "Así que levanta la mirada, seca tus lágrimas y sigue confiando.", "clave": "levanta" },
+    { "texto": "Porque un mal capítulo no significa que tu historia haya terminado.", "clave": "capítulo" },
+    { "texto": "Dios todavía tiene mucho que escribir en tu vida.", "clave": "escribir" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

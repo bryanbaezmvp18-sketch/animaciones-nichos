@@ -1,0 +1,21 @@
+{
+  "titulo": "Gracias, Señor, por quienes todavía están conmigo",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "¿Y si esta Navidad dejaras de pensar en los regalos que te faltan y comenzaras a valorar a las personas que todavía puedes abrazar?", "clave": "abrazar", "hook": true },
+    { "texto": "Porque a veces estamos tan preocupados por lo que no tenemos, que olvidamos agradecer por quienes siguen a nuestro lado.", "clave": "agradecer" },
+    { "texto": "Señor, hoy quiero darte las gracias por las personas que todavía permanecen en mi vida.", "clave": "gracias" },
+    { "texto": "Gracias por mi familia, por esos amigos sinceros y por quienes estuvieron conmigo cuando atravesé momentos difíciles.", "clave": "amigos" },
+    { "texto": "Tú sabes cuántas personas se alejaron, pero también sabes quiénes decidieron quedarse.", "clave": "quedarse" },
+    { "texto": "Dios mío, bendice a quienes me han dado su tiempo, su cariño y una palabra de aliento cuando más la necesitaba.", "clave": "bendice" },
+    { "texto": "Cuida su salud, protege sus caminos y llena sus hogares de paz.", "clave": "paz" },
+    { "texto": "Y si alguna vez he olvidado demostrarles cuánto los quiero, dame la oportunidad de hacerlo hoy.", "clave": "hoy" },
+    { "texto": "Señor, que nunca espere a perder a alguien para reconocer lo importante que es en mi vida.", "clave": "perder" },
+    { "texto": "Porque al final, los regalos más valiosos no siempre vienen envueltos.", "clave": "envueltos" },
+    { "texto": "A veces son esas personas que Dios nos permite seguir abrazando.", "clave": "abrazando" },
+    { "texto": "Gracias, Señor, por quienes todavía están conmigo.", "clave": "conmigo" },
+    { "texto": "En el nombre de Jesús, amén.", "clave": "Jesús" }
+  ]
+}

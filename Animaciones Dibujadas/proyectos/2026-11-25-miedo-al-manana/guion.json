@@ -1,0 +1,18 @@
+{
+  "titulo": "El miedo al mañana",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    { "texto": "¿Y si te dijera que estás perdiendo la paz por un mañana que todavía no ha llegado?", "clave": "mañana", "hook": true },
+    { "texto": "Sé que tienes miedo… miedo de fracasar, de perder lo que amas o de que las cosas no salgan como esperas.", "clave": "miedo" },
+    { "texto": "A veces piensas tanto en el futuro que olvidas vivir el presente.", "clave": "presente" },
+    { "texto": "Pero escucha esto…", "clave": "escucha" },
+    { "texto": "Dios conoce tus preocupaciones, incluso aquellas que nunca te atreves a contar.", "clave": "conoce" },
+    { "texto": "No necesitas tener todas las respuestas hoy.", "clave": "respuestas" },
+    { "texto": "Recuerda que el mismo Dios que te sostuvo ayer puede darte fuerzas para enfrentar el mañana.", "clave": "fuerzas" },
+    { "texto": "Así que deja de imaginar solamente lo peor.", "clave": "peor" },
+    { "texto": "Ora, confía y da un paso a la vez.", "clave": "paso" },
+    { "texto": "Porque tu futuro todavía no está escrito, y el miedo no tiene por qué decidir tu historia.", "clave": "historia" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

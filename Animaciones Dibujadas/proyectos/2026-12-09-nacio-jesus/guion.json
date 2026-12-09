@@ -1,0 +1,20 @@
+{
+  "titulo": "La noche en que nació Jesús",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -15 },
+  "frases": [
+    { "texto": "¡La noche en que nació Jesús, el mundo estaba a punto de presenciar uno de los acontecimientos más extraordinarios de la historia cristiana!", "clave": "Jesús", "hook": true },
+    { "texto": "Todo comenzó cuando un ángel llamado Gabriel anunció a María que tendría un hijo, y que su nombre sería Jesús.", "clave": "Gabriel" },
+    { "texto": "Tiempo después, María y José viajaron hasta Belén, pero al llegar, no encontraron un lugar adecuado donde hospedarse.", "clave": "Belén" },
+    { "texto": "Y fue allí, en medio de la humildad, donde ocurrió algo maravilloso.", "clave": "maravilloso" },
+    { "texto": "¡El Salvador del mundo nació y fue acostado en un pesebre!", "clave": "pesebre" },
+    { "texto": "No hubo palacios, ni coronas, ni grandes riquezas.", "clave": "palacios" },
+    { "texto": "Solo un niño recién nacido, envuelto en pañales, y una familia llena de esperanza.", "clave": "esperanza" },
+    { "texto": "Aquella noche, unos pastores recibieron una noticia sorprendente.", "clave": "pastores" },
+    { "texto": "¡Un ángel les anunció que había nacido el Salvador!", "clave": "Salvador" },
+    { "texto": "Y mientras el cielo se llenaba de alabanzas, ellos fueron a conocer al pequeño Jesús.", "clave": "alabanzas" },
+    { "texto": "Porque aquella noche, según la fe cristiana, Dios nos recordó que la grandeza no siempre llega rodeada de riquezas, sino de amor y humildad.", "clave": "humildad" },
+    { "texto": "Y ese es el verdadero corazón de la Navidad.", "clave": "Navidad" }
+  ]
+}

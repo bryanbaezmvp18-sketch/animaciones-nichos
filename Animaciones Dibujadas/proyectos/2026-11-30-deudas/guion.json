@@ -1,0 +1,20 @@
+{
+  "titulo": "Oración por las deudas",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "¿Alguna vez has tenido que sonreír delante de tu familia, mientras por dentro te preocupa no saber cómo pagar tus deudas?", "clave": "deudas", "hook": true },
+    { "texto": "Señor, hoy vengo ante ti con el corazón cansado y la mente llena de preocupaciones.", "clave": "preocupaciones" },
+    { "texto": "Tú conoces mis deudas, mis necesidades y esas cuentas que no sé cómo voy a pagar.", "clave": "cuentas" },
+    { "texto": "Sabes cuántas noches he perdido el sueño haciendo cálculos, buscando soluciones y preguntándome cómo saldré adelante.", "clave": "cálculos" },
+    { "texto": "Dios mío, no te pido riquezas ni una vida llena de lujos.", "clave": "riquezas" },
+    { "texto": "Solo te pido que no falte el alimento en mi mesa, la salud en mi familia y una oportunidad para salir de esta situación.", "clave": "alimento" },
+    { "texto": "Bendice mi trabajo, abre caminos honestos y dame sabiduría para administrar lo poco o mucho que tenga.", "clave": "trabajo" },
+    { "texto": "Cuando la desesperación quiera vencerme, recuérdame que mi situación económica no define mi valor.", "clave": "valor" },
+    { "texto": "Dame paciencia para avanzar, fuerzas para seguir luchando y fe para no perder la esperanza.", "clave": "esperanza" },
+    { "texto": "Señor, hoy pongo mis preocupaciones en tus manos, pero también me comprometo a hacer mi parte.", "clave": "manos" },
+    { "texto": "Porque mis deudas pueden ser grandes, pero mi confianza en ti es mayor.", "clave": "confianza" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

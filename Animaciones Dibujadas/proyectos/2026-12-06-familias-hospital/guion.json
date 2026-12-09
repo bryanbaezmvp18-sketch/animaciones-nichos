@@ -1,0 +1,20 @@
+{
+  "titulo": "Oración por las familias que esperan en el hospital",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "Hay personas que esta noche no están durmiendo en sus casas… están sentadas en una silla de hospital, esperando que alguien a quien aman se recupere.", "clave": "hospital", "hook": true },
+    { "texto": "Señor, hoy quiero hacer una oración por todas esas familias que están pasando por momentos difíciles.", "clave": "familias" },
+    { "texto": "Por esa madre que llora por su hijo, por ese padre preocupado y por quienes esperan una buena noticia.", "clave": "noticia" },
+    { "texto": "Dios mío, tú conoces el miedo que se siente al ver sufrir a alguien que amamos.", "clave": "miedo" },
+    { "texto": "Hoy te pido que acompañes a cada persona hospitalizada.", "clave": "hospitalizada" },
+    { "texto": "Dales fortaleza, calma sus dolores y llena sus corazones de esperanza.", "clave": "esperanza" },
+    { "texto": "Señor, guía las manos de los médicos y bendice a quienes dedican sus días a cuidar de los enfermos.", "clave": "médicos" },
+    { "texto": "Abraza también a esas familias que llevan noches sin dormir y que necesitan una palabra de aliento.", "clave": "aliento" },
+    { "texto": "Que nunca les falten la fe, la paciencia ni el apoyo de quienes los aman.", "clave": "fe" },
+    { "texto": "Dios mío, aunque hoy haya lágrimas y preocupación, ayúdanos a confiar y a seguir adelante.", "clave": "confiar" },
+    { "texto": "Que mañana llegue con buenas noticias, nuevas fuerzas y motivos para sonreír.", "clave": "sonreír" },
+    { "texto": "En el nombre de Jesús, amén.", "clave": "Jesús" }
+  ]
+}

@@ -1,0 +1,24 @@
+
+node_modules/
+.env
+.env.*
+
+# claves: nunca se suben
+PEGA-AQUI-TU-CLAVE-ELEVENLABS.txt
+**/PEGA-AQUI-TU-CLAVE*
+.claude/settings.local.json
+
+# lo que el motor vuelve a generar (hojas de revisión y trozos de render)
+**/revisar/
+**/.render/
+
+# lo pesado no va a GitHub: videos, voces y pistas que el motor rehace (se quedan en la computadora)
+*.mp4
+*.m4a
+*.zip
+audio elevenlabs/
+**/proyectos/**/voz/*.wav
+**/proyectos/**/voz/*.mp3
+**/proyectos/**/sonidos/*.wav
+**/ejemplo*/**/voz/*.wav
+**/ejemplo*/**/sonidos/*.wav

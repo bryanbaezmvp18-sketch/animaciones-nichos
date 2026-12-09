@@ -1,0 +1,87 @@
+﻿import { v } from "#voz";
+
+const e = [];
+const pon = (sonido, t, o = {}) => e.push({ sonido, t, ...o });
+const f = (n) => v.frase(n);
+
+// ---------------------------------------------------------------- un sonido amable en CADA transición (preferencias.md)
+const fundido = (t, que) => pon("sube", t - 0.25, { db: -18, vel: 0.7, lp: 5000, que: `transición: ${que}` });
+const sube = (t, que) => pon("aire", t - 0.12, { ancla: "empieza", db: -16, vel: 1.15, que: `transición: ${que}` });
+const baja = (t, que) => pon("desliza", t - 0.1, { db: -18, vel: 0.9, que: `transición: ${que}` });
+const barrido = (t, que) => pon("aire", t - 0.12, { ancla: "empieza", db: -15, vel: 1.0, que: `transición: ${que}` });
+const zoom = (t, que) => pon("sube", t - 0.05, { db: -14, vel: 0.85, que: `transición: ${que}` });
+const destello = (t, que) => { pon("toque", t, { db: -13, vel: 0.85, que: `transición: ${que}` }); pon("sube", t + 0.05, { db: -19, vel: 0.7, que: "su brillo" }); };
+zoom(f(1).t("poner") - 0.1, "en tus manos");
+fundido(f(2).inicio, "dificultades");
+baja(f(2).t("esas"), "resolver");
+destello(f(3).inicio, "no riquezas");
+fundido(f(3).t("solamente"), "paz");
+sube(f(4).inicio, "calma");
+fundido(f(4).t("y"), "soltar");
+zoom(f(5).inicio, "el hogar");
+fundido(f(5).t("y"), "los que amo");
+barrido(f(5).t("esten"), "lejos");
+fundido(f(6).inicio, "errores");
+fundido(f(6).t("dame"), "sabiduría");
+baja(f(7).inicio, "consuélame");
+destello(f(8).inicio, "bendiciones");
+fundido(f(9).inicio, "la almohada");
+fundido(f(10).inicio, "descansar");
+sube(f(10).t("y"), "renovado");
+fundido(f(11).inicio, "oportunidad");
+fundido(f(12).inicio, "buenas noches");
+barrido(f(12).t("gracias"), "gracias");
+destello(f(13).inicio, "amén");
+
+// ---------------------------------------------------------------- lo que pasa en cada escena
+pon("sube", 0.0, { db: -16, vel: 1.1, que: "la cámara entra al cuarto" });
+for (let t = 0.6; t < f(1).t("poner") - 0.3; t += 0.8) pon("tic", t, { db: -23, vel: 0.9, que: "el reloj" });
+pon("aire", f(1).t("tus"), { ancla: "empieza", db: -20, vel: 0.7, que: "suben las nubecitas" });
+for (let i = 0; i < 4; i++) pon("toque", f(1).t("preocupaciones") + 0.15 + i * 0.14, { db: -21, vel: 1.2, que: "se vuelven luz" });
+for (let i = 0; i < 4; i++) pon("tierra", f(2).inicio + 0.2 + i * 0.42, { db: -22, vel: 1.1, que: "sus pasos en la lluvia" });
+pon("aire", f(2).t("dificultades"), { ancla: "empieza", db: -21, vel: 0.6, que: "la lluvia" });
+for (let i = 0; i < 4; i++) pon("papel", f(2).t("esas") + 0.1 + i * 0.15, { db: -21, vel: 1.1, que: "caen los papeles" });
+pon("aire", f(2).t("todavia"), { ancla: "empieza", db: -22, vel: 0.8, que: "las preguntas" });
+pon("metal", f(3).t("riquezas"), { db: -21, vel: 1.2, que: "las monedas" });
+pon("aire", f(3).t("ni"), { ancla: "empieza", db: -21, vel: 1.1, que: "se van" });
+pon("toque", f(3).t("milagros"), { db: -21, vel: 1.1, que: "la estrella" });
+pon("aire", f(3).t("solamente") + 0.1, { ancla: "empieza", db: -20, vel: 1.2, que: "las alas de la paloma" });
+pon("toque", f(3).t("paz"), { db: -16, que: "PAZ" });
+pon("aire", f(4).t("mente"), { ancla: "empieza", db: -21, vel: 0.7, que: "se van los pensamientos" });
+pon("late", f(4).t("corazon"), { db: -15, que: "el corazón de luz" });
+pon("sube", f(4).t("dejar"), { db: -19, vel: 0.8, que: "sube el globo" });
+pon("toque", f(4).t("cambiar") + 0.2, { db: -23, vel: 1.2, que: "el globo entre las estrellas" });
+pon("sube", f(5).t("bendice") + 0.1, { db: -18, vel: 0.75, que: "baja la cúpula" });
+pon("toque", f(5).t("familia"), { db: -20, que: "la cúpula se cierra" });
+pon("late", f(5).t("personas"), { db: -18, que: "el abrazo" });
+for (let i = 0; i < 3; i++) pon("toque", f(5).t("esten") + 0.3 + i * 0.3, { db: -22, vel: 1.1, que: "viajan los corazones" });
+pon("cristal", f(6).t("cometi"), { db: -20, que: "se cae la taza" });
+pon("papel", f(6).t("errores"), { db: -20, que: "los papeles" });
+pon("sube", f(6).t("sabiduria") - 0.3, { db: -17, vel: 0.7, que: "baja la luz" });
+pon("toque", f(6).t("manana"), { db: -22, que: "brillan las páginas" });
+pon("sube", f(7).t("consuelame") - 0.3, { db: -18, vel: 0.7, que: "llega la luz" });
+pon("late", f(7).t("consuelame") + 0.3, { db: -17, que: "la mano en el hombro" });
+for (let i = 0; i < 3; i++) pon("toque", f(8).t("bendiciones") + i * 0.2, { db: -21, vel: 1.1, que: "suben corazones" });
+pon("late", f(8).t("agradecerlas"), { db: -18, que: "dan gracias" });
+pon("aire", f(9).t("llene") - 0.3, { ancla: "empieza", db: -20, vel: 0.7, que: "llegan las nubes" });
+for (let i = 0; i < 5; i++) pon("toque", f(9).t("sino") + 0.1 + i * 0.1, { db: -21, vel: 1.2, que: "se vuelven estrellas" });
+pon("sube", f(9).t("esperanza") - 0.2, { db: -20, vel: 0.7, que: "la luz cálida" });
+pon("aire", f(10).inicio + 0.3, { ancla: "empieza", db: -22, vel: 0.5, que: "respira dormido" });
+pon("sube", f(10).t("recuperar"), { db: -18, vel: 0.9, que: "se llena la batería" });
+pon("toque", f(10).t("fuerzas") + 0.3, { db: -19, que: "batería llena" });
+pon("sube", f(10).t("despertar"), { db: -19, vel: 0.8, que: "abre los brazos" });
+pon("late", f(10).t("renovado"), { db: -15, que: "el corazón renovado" });
+pon("sube", f(11).inicio + 0.1, { db: -19, vel: 0.6, que: "sale el sol" });
+pon("toque", f(11).t("oportunidad"), { db: -20, que: "el sol" });
+pon("sube", f(11).t("seguir") - 0.4, { db: -19, vel: 0.8, que: "llega la luz a su lado" });
+for (let i = 0; i < 3; i++) pon("tierra", f(11).t("adelante") + i * 0.35, { db: -22, vel: 1.1, que: "caminan juntos" });
+pon("clic", f(12).t("senor"), { db: -17, que: "apaga la lámpara" });
+pon("sube", f(12).t("gracias") + 0.1, { db: -19, vel: 0.7, que: "las manos sostienen la casa" });
+pon("late", f(12).t("familia"), { db: -17, que: "corazones" });
+pon("toque", f(13).t("jesus"), { db: -22, que: "la vela" });
+pon("clic", f(13).t("amen") + 0.03, { db: -16, que: "AMÉN" });
+
+pon("aire", f(4).t("pensar"), { ancla: "empieza", db: -22, vel: 0.8, que: "el globo se aleja" });
+pon("toque", f(6).t("para"), { db: -23, vel: 1.1, que: "brilla la luz" });
+
+export default e;

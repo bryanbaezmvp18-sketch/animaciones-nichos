@@ -1,0 +1,22 @@
+{
+  "titulo": "Señor, cuida a mis padres",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "Hay hijos que tienen dinero para enviar a casa, pero darían todo por poder abrazar hoy a sus padres.", "clave": "abrazar", "hook": true },
+    { "texto": "Porque hay algo que el dinero nunca podrá comprar… el tiempo que dejamos de compartir con quienes más amamos.", "clave": "tiempo" },
+    { "texto": "Señor, hoy quiero pedirte algo desde lo más profundo de mi corazón: cuida a mis padres mientras estoy lejos.", "clave": "padres" },
+    { "texto": "Tú sabes cuánto los extraño, cuánto quisiera sentarme nuevamente a su lado y escuchar sus voces sin tener una pantalla de por medio.", "clave": "pantalla" },
+    { "texto": "Dios mío, bendice su salud, protege sus pasos y acompáñalos en cada momento.", "clave": "salud" },
+    { "texto": "Cuando se sientan solos, abrázalos con tu amor.", "clave": "abrázalos" },
+    { "texto": "Cuando estén preocupados, llena sus corazones de paz.", "clave": "paz" },
+    { "texto": "Y cuando necesiten ayuda, pon buenas personas en su camino.", "clave": "ayuda" },
+    { "texto": "Señor, perdóname por las veces que el trabajo y las preocupaciones me han hecho olvidar llamarlos.", "clave": "perdóname" },
+    { "texto": "Recuérdame que ningún éxito vale más que el amor de mi familia.", "clave": "éxito" },
+    { "texto": "Y si está en tus planes, permíteme volver a abrazarlos y recuperar tantos momentos que la distancia nos ha quitado.", "clave": "distancia" },
+    { "texto": "Porque aunque mis brazos no puedan alcanzarlos hoy, confío en que mis oraciones pueden acompañarlos.", "clave": "oraciones" },
+    { "texto": "Señor, cuida a mis padres hasta el día en que pueda volver a abrazarlos.", "clave": "cuida" },
+    { "texto": "En el nombre de Jesús, amén.", "clave": "Jesús" }
+  ]
+}

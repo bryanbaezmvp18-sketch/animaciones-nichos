@@ -1,0 +1,20 @@
+{
+  "titulo": "Señor, bendice a los abuelitos que viven solos",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -15 },
+  "frases": [
+    { "texto": "Hay abuelitos que pasan todo el día esperando una llamada… y lo más triste es que, a veces, esa llamada nunca llega.", "clave": "llamada", "hook": true },
+    { "texto": "Personas que antes tenían la casa llena de hijos, risas y abrazos… y que hoy comen solos, mirando una silla vacía.", "clave": "silla" },
+    { "texto": "Señor, hoy quiero pedirte por esos abuelitos que el mundo parece haber olvidado.", "clave": "olvidado" },
+    { "texto": "Por esa abuelita que mira fotografías de sus nietos y por ese abuelo que dice estar bien, aunque extraña profundamente a su familia.", "clave": "extraña" },
+    { "texto": "Dios mío, acompáñalos en sus días de soledad.", "clave": "soledad" },
+    { "texto": "Que nunca les falte salud, alimento ni alguien que los escuche con cariño.", "clave": "cariño" },
+    { "texto": "Y a nosotros, Señor, recuérdanos que algún día también envejeceremos.", "clave": "envejeceremos" },
+    { "texto": "Enséñanos a llamarlos, visitarlos y abrazarlos mientras todavía podemos.", "clave": "abrazarlos" },
+    { "texto": "Porque esas manos que hoy tiemblan fueron las mismas que un día nos sostuvieron.", "clave": "manos" },
+    { "texto": "Señor, llena sus corazones de paz y sus hogares de amor.", "clave": "paz" },
+    { "texto": "Y si tienes un abuelito con vida, llámalo hoy… quizás tu voz sea la alegría que lleva días esperando.", "clave": "llámalo" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

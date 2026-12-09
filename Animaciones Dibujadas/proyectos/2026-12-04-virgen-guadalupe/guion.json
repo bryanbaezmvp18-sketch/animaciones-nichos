@@ -1,0 +1,21 @@
+{
+  "titulo": "Virgencita de Guadalupe, consuela mi corazón",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "¿Alguna vez has llorado en silencio, deseando que alguien te abrace y te diga que todo estará bien?", "clave": "abrace", "hook": true },
+    { "texto": "Hoy quiero hablar contigo, Virgencita de Guadalupe, porque mi corazón necesita consuelo.", "clave": "Guadalupe" },
+    { "texto": "Madrecita mía, tú conoces mis preocupaciones, mis noches de tristeza y esas lágrimas que nadie más ha visto.", "clave": "lágrimas" },
+    { "texto": "Virgencita hermosa, hoy no vengo a pedirte riquezas ni cosas materiales.", "clave": "riquezas" },
+    { "texto": "Te pido que intercedas ante tu Hijo Jesús por mi familia, por nuestra salud y por la paz que tanto necesitamos.", "clave": "familia" },
+    { "texto": "Cuando mis fuerzas se terminen, ayúdame a mantener viva la esperanza.", "clave": "esperanza" },
+    { "texto": "Madrecita de Guadalupe, cubre con tu manto a quienes hoy están sufriendo.", "clave": "manto" },
+    { "texto": "Consuela a las madres preocupadas, acompaña a los enfermos y fortalece a quienes sienten que ya no pueden más.", "clave": "enfermos" },
+    { "texto": "Enséñame a confiar en Dios, incluso cuando no comprenda sus caminos.", "clave": "confiar" },
+    { "texto": "Y cuando la tristeza vuelva a mi corazón, recuérdame que todavía existen motivos para sonreír.", "clave": "sonreír" },
+    { "texto": "Hoy dejo mis preocupaciones en manos del Señor, confiando en tu amor maternal.", "clave": "manos" },
+    { "texto": "Virgencita de Guadalupe, acompaña a mi familia y a todos los que necesitan consuelo.", "clave": "consuelo" },
+    { "texto": "En el nombre de Jesús, amén.", "clave": "Jesús" }
+  ]
+}

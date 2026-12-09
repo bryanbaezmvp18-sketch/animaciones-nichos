@@ -1,0 +1,23 @@
+{
+  "titulo": "Después de una traición",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "¿Sabes qué es lo más doloroso de una traición?", "clave": "traición", "hook": true },
+    { "texto": "No es solamente que alguien te haya fallado… es que después comienzas a culparte por haber confiado.", "clave": "culparte" },
+    { "texto": "Te preguntas cómo no viste las señales, cómo pudiste entregar tanto a alguien que terminó lastimándote.", "clave": "señales" },
+    { "texto": "Pero hoy quiero recordarte algo…", "clave": "recordarte" },
+    { "texto": "No te castigues por haber tenido un corazón sincero.", "clave": "corazón" },
+    { "texto": "Tú actuaste con amor, con buenas intenciones y con la esperanza de recibir lo mismo.", "clave": "amor" },
+    { "texto": "Y aunque esa persona no supo valorar tu confianza, eso no significa que hayas sido débil.", "clave": "débil" },
+    { "texto": "Dios conoce tu corazón y sabe que tus intenciones fueron sinceras.", "clave": "conoce" },
+    { "texto": "No permitas que una mala experiencia transforme tu bondad en amargura.", "clave": "amargura" },
+    { "texto": "Aprende de lo sucedido, establece límites y sigue adelante.", "clave": "límites" },
+    { "texto": "Porque perdonar no significa olvidar lo aprendido, ni volver a permitir que te lastimen.", "clave": "perdonar" },
+    { "texto": "Recuerda esto: que alguien haya traicionado tu confianza habla de sus decisiones, no de tu valor como persona.", "clave": "valor" },
+    { "texto": "Entrégale a Dios ese dolor y permite que tu corazón sane.", "clave": "sane" },
+    { "texto": "Porque la persona equivocada puede haberte dejado una herida, pero no tiene por qué quitarte la capacidad de volver a confiar.", "clave": "confiar" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

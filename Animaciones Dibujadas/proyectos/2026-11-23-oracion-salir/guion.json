@@ -1,0 +1,17 @@
+{
+  "titulo": "Oración antes de salir de casa",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    { "texto": "Antes de salir de casa hoy… detente un momento y escucha esta oración.", "clave": "oración", "hook": true },
+    { "texto": "Señor, hoy pongo mi vida y la de mi familia en tus manos.", "clave": "manos" },
+    { "texto": "No sé qué me espera allá afuera, pero confío en que tú caminarás conmigo.", "clave": "conmigo" },
+    { "texto": "Protégeme de todo peligro, de los accidentes y de las malas intenciones.", "clave": "protégeme" },
+    { "texto": "Bendice cada paso que dé, cada decisión que tome y cada puerta que deba cruzar.", "clave": "bendice" },
+    { "texto": "Si hoy encuentro dificultades, dame fuerzas para superarlas.", "clave": "fuerzas" },
+    { "texto": "Si siento miedo, recuérdame que no estoy solo.", "clave": "solo" },
+    { "texto": "Y cuando termine este día, permíteme regresar a casa sano y salvo, junto a quienes amo.", "clave": "casa" },
+    { "texto": "Señor, que nunca me falte tu presencia, tu paz y tu bendición.", "clave": "bendición" },
+    { "texto": "En el nombre de Jesús, amén.", "clave": "amén" }
+  ]
+}

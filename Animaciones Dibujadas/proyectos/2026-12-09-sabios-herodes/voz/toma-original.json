@@ -1,0 +1,849 @@
+{
+  "firma": "3e529357803e",
+  "proveedor": "audio-del-creador",
+  "ajustes": {
+    "id": "htFfPSZGJwjBv1CL0aMD",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1
+  },
+  "palabras": [
+    {
+      "texto": "Pero",
+      "inicio": 0,
+      "fin": 0.18
+    },
+    {
+      "texto": "la",
+      "inicio": 0.18,
+      "fin": 0.3
+    },
+    {
+      "texto": "historia",
+      "inicio": 0.3,
+      "fin": 0.58
+    },
+    {
+      "texto": "del",
+      "inicio": 0.58,
+      "fin": 0.84
+    },
+    {
+      "texto": "nacimiento",
+      "inicio": 0.84,
+      "fin": 1.26
+    },
+    {
+      "texto": "de",
+      "inicio": 1.26,
+      "fin": 1.42
+    },
+    {
+      "texto": "Jesús",
+      "inicio": 1.42,
+      "fin": 1.74
+    },
+    {
+      "texto": "no",
+      "inicio": 1.74,
+      "fin": 2.26
+    },
+    {
+      "texto": "terminó",
+      "inicio": 2.26,
+      "fin": 2.72
+    },
+    {
+      "texto": "aquella",
+      "inicio": 2.72,
+      "fin": 3
+    },
+    {
+      "texto": "noche…",
+      "inicio": 3,
+      "fin": 3.28
+    },
+    {
+      "texto": "porque",
+      "inicio": 3.88,
+      "fin": 4.1
+    },
+    {
+      "texto": "mientras",
+      "inicio": 4.1,
+      "fin": 4.42
+    },
+    {
+      "texto": "unos",
+      "inicio": 4.42,
+      "fin": 4.87
+    },
+    {
+      "texto": "celebraban",
+      "inicio": 4.87,
+      "fin": 5.32
+    },
+    {
+      "texto": "su",
+      "inicio": 5.32,
+      "fin": 5.42
+    },
+    {
+      "texto": "llegada,",
+      "inicio": 5.42,
+      "fin": 5.86
+    },
+    {
+      "texto": "un",
+      "inicio": 6.32,
+      "fin": 6.46
+    },
+    {
+      "texto": "poderoso",
+      "inicio": 6.46,
+      "fin": 7.06
+    },
+    {
+      "texto": "rey",
+      "inicio": 7.06,
+      "fin": 7.4
+    },
+    {
+      "texto": "comenzaba",
+      "inicio": 7.4,
+      "fin": 7.96
+    },
+    {
+      "texto": "a",
+      "inicio": 7.96,
+      "fin": 8.08
+    },
+    {
+      "texto": "sentir",
+      "inicio": 8.08,
+      "fin": 8.28
+    },
+    {
+      "texto": "miedo.",
+      "inicio": 8.28,
+      "fin": 8.7
+    },
+    {
+      "texto": "Lejos",
+      "inicio": 9.44,
+      "fin": 9.8
+    },
+    {
+      "texto": "de",
+      "inicio": 9.8,
+      "fin": 9.98
+    },
+    {
+      "texto": "Belén,",
+      "inicio": 9.98,
+      "fin": 10.3
+    },
+    {
+      "texto": "unos",
+      "inicio": 10.66,
+      "fin": 10.78
+    },
+    {
+      "texto": "sabios",
+      "inicio": 10.78,
+      "fin": 11.12
+    },
+    {
+      "texto": "de",
+      "inicio": 11.12,
+      "fin": 11.26
+    },
+    {
+      "texto": "Oriente",
+      "inicio": 11.26,
+      "fin": 11.6
+    },
+    {
+      "texto": "habían",
+      "inicio": 11.6,
+      "fin": 11.82
+    },
+    {
+      "texto": "visto",
+      "inicio": 11.82,
+      "fin": 12.18
+    },
+    {
+      "texto": "una",
+      "inicio": 12.18,
+      "fin": 12.36
+    },
+    {
+      "texto": "estrella",
+      "inicio": 12.36,
+      "fin": 12.74
+    },
+    {
+      "texto": "extraordinaria.",
+      "inicio": 12.74,
+      "fin": 13.64
+    },
+    {
+      "texto": "Convencidos",
+      "inicio": 14.08,
+      "fin": 14.64
+    },
+    {
+      "texto": "de",
+      "inicio": 14.64,
+      "fin": 14.86
+    },
+    {
+      "texto": "que",
+      "inicio": 14.86,
+      "fin": 14.92
+    },
+    {
+      "texto": "anunciaba",
+      "inicio": 14.92,
+      "fin": 15.32
+    },
+    {
+      "texto": "el",
+      "inicio": 15.32,
+      "fin": 15.44
+    },
+    {
+      "texto": "nacimiento",
+      "inicio": 15.44,
+      "fin": 15.84
+    },
+    {
+      "texto": "de",
+      "inicio": 15.84,
+      "fin": 16.04
+    },
+    {
+      "texto": "un",
+      "inicio": 16.04,
+      "fin": 16.14
+    },
+    {
+      "texto": "rey,",
+      "inicio": 16.14,
+      "fin": 16.64
+    },
+    {
+      "texto": "emprendieron",
+      "inicio": 16.68,
+      "fin": 17.14
+    },
+    {
+      "texto": "un",
+      "inicio": 17.14,
+      "fin": 17.38
+    },
+    {
+      "texto": "largo",
+      "inicio": 17.38,
+      "fin": 17.68
+    },
+    {
+      "texto": "viaje",
+      "inicio": 17.68,
+      "fin": 18.12
+    },
+    {
+      "texto": "hasta",
+      "inicio": 18.12,
+      "fin": 18.32
+    },
+    {
+      "texto": "Jerusalén.",
+      "inicio": 18.32,
+      "fin": 18.86
+    },
+    {
+      "texto": "Allí",
+      "inicio": 19.42,
+      "fin": 19.74
+    },
+    {
+      "texto": "preguntaron",
+      "inicio": 19.74,
+      "fin": 20.36
+    },
+    {
+      "texto": "por",
+      "inicio": 20.36,
+      "fin": 20.54
+    },
+    {
+      "texto": "el",
+      "inicio": 20.54,
+      "fin": 20.66
+    },
+    {
+      "texto": "recién",
+      "inicio": 20.66,
+      "fin": 21.06
+    },
+    {
+      "texto": "nacido",
+      "inicio": 21.06,
+      "fin": 21.44
+    },
+    {
+      "texto": "rey",
+      "inicio": 21.44,
+      "fin": 21.74
+    },
+    {
+      "texto": "de",
+      "inicio": 21.74,
+      "fin": 21.8
+    },
+    {
+      "texto": "los",
+      "inicio": 21.8,
+      "fin": 21.92
+    },
+    {
+      "texto": "judíos.",
+      "inicio": 21.92,
+      "fin": 22.4
+    },
+    {
+      "texto": "¡Pero",
+      "inicio": 22.86,
+      "fin": 23.02
+    },
+    {
+      "texto": "aquella",
+      "inicio": 23.02,
+      "fin": 23.34
+    },
+    {
+      "texto": "pregunta",
+      "inicio": 23.34,
+      "fin": 23.78
+    },
+    {
+      "texto": "llegó",
+      "inicio": 23.78,
+      "fin": 24.08
+    },
+    {
+      "texto": "a",
+      "inicio": 24.08,
+      "fin": 24.24
+    },
+    {
+      "texto": "oídos",
+      "inicio": 24.24,
+      "fin": 24.6
+    },
+    {
+      "texto": "del",
+      "inicio": 24.6,
+      "fin": 24.74
+    },
+    {
+      "texto": "rey",
+      "inicio": 24.74,
+      "fin": 25
+    },
+    {
+      "texto": "Herodes,",
+      "inicio": 25,
+      "fin": 25.28
+    },
+    {
+      "texto": "y",
+      "inicio": 25.74,
+      "fin": 25.84
+    },
+    {
+      "texto": "todo",
+      "inicio": 25.84,
+      "fin": 26.24
+    },
+    {
+      "texto": "cambió!",
+      "inicio": 26.24,
+      "fin": 26.7
+    },
+    {
+      "texto": "Temiendo",
+      "inicio": 26.7,
+      "fin": 27.48
+    },
+    {
+      "texto": "perder",
+      "inicio": 27.48,
+      "fin": 27.82
+    },
+    {
+      "texto": "su",
+      "inicio": 27.82,
+      "fin": 28
+    },
+    {
+      "texto": "poder,",
+      "inicio": 28,
+      "fin": 28.32
+    },
+    {
+      "texto": "Herodes",
+      "inicio": 28.68,
+      "fin": 28.9
+    },
+    {
+      "texto": "les",
+      "inicio": 28.9,
+      "fin": 29.16
+    },
+    {
+      "texto": "pidió",
+      "inicio": 29.16,
+      "fin": 29.48
+    },
+    {
+      "texto": "que",
+      "inicio": 29.48,
+      "fin": 29.58
+    },
+    {
+      "texto": "encontraran",
+      "inicio": 29.58,
+      "fin": 30.18
+    },
+    {
+      "texto": "al",
+      "inicio": 30.18,
+      "fin": 30.3
+    },
+    {
+      "texto": "niño",
+      "inicio": 30.3,
+      "fin": 30.6
+    },
+    {
+      "texto": "y",
+      "inicio": 30.6,
+      "fin": 30.8
+    },
+    {
+      "texto": "regresaran",
+      "inicio": 30.8,
+      "fin": 31.34
+    },
+    {
+      "texto": "a",
+      "inicio": 31.34,
+      "fin": 31.44
+    },
+    {
+      "texto": "informarle",
+      "inicio": 31.44,
+      "fin": 31.92
+    },
+    {
+      "texto": "dónde",
+      "inicio": 31.92,
+      "fin": 32.18
+    },
+    {
+      "texto": "estaba.",
+      "inicio": 32.18,
+      "fin": 32.6
+    },
+    {
+      "texto": "Los",
+      "inicio": 33.16,
+      "fin": 33.34
+    },
+    {
+      "texto": "sabios",
+      "inicio": 33.34,
+      "fin": 33.62
+    },
+    {
+      "texto": "continuaron",
+      "inicio": 33.62,
+      "fin": 34.16
+    },
+    {
+      "texto": "su",
+      "inicio": 34.16,
+      "fin": 34.34
+    },
+    {
+      "texto": "camino,",
+      "inicio": 34.34,
+      "fin": 34.6
+    },
+    {
+      "texto": "siguiendo",
+      "inicio": 35,
+      "fin": 35.38
+    },
+    {
+      "texto": "la",
+      "inicio": 35.38,
+      "fin": 35.5
+    },
+    {
+      "texto": "estrella",
+      "inicio": 35.5,
+      "fin": 35.92
+    },
+    {
+      "texto": "hasta",
+      "inicio": 35.92,
+      "fin": 36.1
+    },
+    {
+      "texto": "encontrar",
+      "inicio": 36.1,
+      "fin": 36.48
+    },
+    {
+      "texto": "a",
+      "inicio": 36.48,
+      "fin": 36.62
+    },
+    {
+      "texto": "Jesús",
+      "inicio": 36.62,
+      "fin": 36.92
+    },
+    {
+      "texto": "junto",
+      "inicio": 36.92,
+      "fin": 37.2
+    },
+    {
+      "texto": "a",
+      "inicio": 37.2,
+      "fin": 37.36
+    },
+    {
+      "texto": "María.",
+      "inicio": 37.36,
+      "fin": 37.54
+    },
+    {
+      "texto": "Se",
+      "inicio": 38.16,
+      "fin": 38.28
+    },
+    {
+      "texto": "arrodillaron",
+      "inicio": 38.28,
+      "fin": 38.82
+    },
+    {
+      "texto": "ante",
+      "inicio": 38.82,
+      "fin": 39.14
+    },
+    {
+      "texto": "él",
+      "inicio": 39.14,
+      "fin": 39.36
+    },
+    {
+      "texto": "y",
+      "inicio": 39.36,
+      "fin": 39.54
+    },
+    {
+      "texto": "le",
+      "inicio": 39.54,
+      "fin": 39.6
+    },
+    {
+      "texto": "ofrecieron",
+      "inicio": 39.6,
+      "fin": 40.02
+    },
+    {
+      "texto": "oro,",
+      "inicio": 40.02,
+      "fin": 40.44
+    },
+    {
+      "texto": "incienso",
+      "inicio": 40.82,
+      "fin": 41.44
+    },
+    {
+      "texto": "y",
+      "inicio": 41.44,
+      "fin": 41.72
+    },
+    {
+      "texto": "mirra.",
+      "inicio": 41.72,
+      "fin": 42.1
+    },
+    {
+      "texto": "Pero",
+      "inicio": 42.56,
+      "fin": 42.7
+    },
+    {
+      "texto": "aquella",
+      "inicio": 42.7,
+      "fin": 43.02
+    },
+    {
+      "texto": "noche",
+      "inicio": 43.02,
+      "fin": 43.28
+    },
+    {
+      "texto": "ocurrió",
+      "inicio": 43.28,
+      "fin": 43.74
+    },
+    {
+      "texto": "algo",
+      "inicio": 43.74,
+      "fin": 44
+    },
+    {
+      "texto": "inesperado.",
+      "inicio": 44,
+      "fin": 44.64
+    },
+    {
+      "texto": "En",
+      "inicio": 45.14,
+      "fin": 45.26
+    },
+    {
+      "texto": "un",
+      "inicio": 45.26,
+      "fin": 45.4
+    },
+    {
+      "texto": "sueño,",
+      "inicio": 45.4,
+      "fin": 45.8
+    },
+    {
+      "texto": "Dios",
+      "inicio": 46.14,
+      "fin": 46.38
+    },
+    {
+      "texto": "les",
+      "inicio": 46.38,
+      "fin": 46.56
+    },
+    {
+      "texto": "advirtió",
+      "inicio": 46.56,
+      "fin": 47.06
+    },
+    {
+      "texto": "que",
+      "inicio": 47.06,
+      "fin": 47.22
+    },
+    {
+      "texto": "no",
+      "inicio": 47.22,
+      "fin": 47.52
+    },
+    {
+      "texto": "regresaran",
+      "inicio": 47.52,
+      "fin": 48.12
+    },
+    {
+      "texto": "con",
+      "inicio": 48.12,
+      "fin": 48.28
+    },
+    {
+      "texto": "Herodes.",
+      "inicio": 48.28,
+      "fin": 48.62
+    },
+    {
+      "texto": "Y",
+      "inicio": 49.12,
+      "fin": 49.28
+    },
+    {
+      "texto": "mientras",
+      "inicio": 49.28,
+      "fin": 49.5
+    },
+    {
+      "texto": "los",
+      "inicio": 49.5,
+      "fin": 49.68
+    },
+    {
+      "texto": "sabios",
+      "inicio": 49.68,
+      "fin": 50
+    },
+    {
+      "texto": "volvían",
+      "inicio": 50,
+      "fin": 50.42
+    },
+    {
+      "texto": "por",
+      "inicio": 50.42,
+      "fin": 50.64
+    },
+    {
+      "texto": "otro",
+      "inicio": 50.64,
+      "fin": 50.8
+    },
+    {
+      "texto": "camino,",
+      "inicio": 50.8,
+      "fin": 51.14
+    },
+    {
+      "texto": "el",
+      "inicio": 51.54,
+      "fin": 51.68
+    },
+    {
+      "texto": "peligro",
+      "inicio": 51.68,
+      "fin": 52.1
+    },
+    {
+      "texto": "apenas",
+      "inicio": 52.1,
+      "fin": 52.5
+    },
+    {
+      "texto": "comenzaba.",
+      "inicio": 52.5,
+      "fin": 53.12
+    },
+    {
+      "texto": "Porque",
+      "inicio": 53.12,
+      "fin": 53.72
+    },
+    {
+      "texto": "José",
+      "inicio": 53.72,
+      "fin": 54.02
+    },
+    {
+      "texto": "recibiría",
+      "inicio": 54.02,
+      "fin": 54.68
+    },
+    {
+      "texto": "una",
+      "inicio": 54.68,
+      "fin": 54.8
+    },
+    {
+      "texto": "advertencia",
+      "inicio": 54.8,
+      "fin": 55.36
+    },
+    {
+      "texto": "que",
+      "inicio": 55.36,
+      "fin": 55.48
+    },
+    {
+      "texto": "cambiaría",
+      "inicio": 55.48,
+      "fin": 56.06
+    },
+    {
+      "texto": "el",
+      "inicio": 56.06,
+      "fin": 56.18
+    },
+    {
+      "texto": "destino",
+      "inicio": 56.18,
+      "fin": 56.62
+    },
+    {
+      "texto": "de",
+      "inicio": 56.62,
+      "fin": 56.72
+    },
+    {
+      "texto": "su",
+      "inicio": 56.72,
+      "fin": 56.84
+    },
+    {
+      "texto": "familia…",
+      "inicio": 56.84,
+      "fin": 57.24
+    },
+    {
+      "texto": "¡Tendrían",
+      "inicio": 57.62,
+      "fin": 58.04
+    },
+    {
+      "texto": "que",
+      "inicio": 58.04,
+      "fin": 58.18
+    },
+    {
+      "texto": "huir",
+      "inicio": 58.18,
+      "fin": 58.5
+    },
+    {
+      "texto": "para",
+      "inicio": 58.5,
+      "fin": 58.68
+    },
+    {
+      "texto": "salvar",
+      "inicio": 58.68,
+      "fin": 58.94
+    },
+    {
+      "texto": "la",
+      "inicio": 58.94,
+      "fin": 59.18
+    },
+    {
+      "texto": "vida",
+      "inicio": 59.18,
+      "fin": 59.42
+    },
+    {
+      "texto": "del",
+      "inicio": 59.42,
+      "fin": 59.62
+    },
+    {
+      "texto": "Niño",
+      "inicio": 59.62,
+      "fin": 59.94
+    },
+    {
+      "texto": "Jesús!",
+      "inicio": 59.94,
+      "fin": 60.18
+    }
+  ]
+}

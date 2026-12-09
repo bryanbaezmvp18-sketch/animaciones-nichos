@@ -1,0 +1,20 @@
+{
+  "titulo": "Oración de Navidad por quienes luchan en silencio",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "Esta Navidad, mientras algunos preparan regalos y celebraciones, hay personas que están luchando en silencio para no derrumbarse.", "clave": "silencio", "hook": true },
+    { "texto": "Hay padres preocupados porque no pueden comprar regalos, familias separadas por la distancia y corazones que extrañan a alguien que ya no está.", "clave": "extrañan" },
+    { "texto": "Señor, hoy quiero pedirte algo especial por todos ellos.", "clave": "especial" },
+    { "texto": "Que en cada hogar haya un motivo para sonreír, aunque la vida no esté siendo fácil.", "clave": "sonreír" },
+    { "texto": "Bendice a quienes trabajan sin descanso para llevar alimento a su mesa.", "clave": "alimento" },
+    { "texto": "Consuela a quienes pasarán estas fiestas lejos de las personas que aman.", "clave": "lejos" },
+    { "texto": "Dios mío, que ningún niño se sienta olvidado y que ninguna persona pierda la esperanza.", "clave": "esperanza" },
+    { "texto": "Enséñanos a compartir, a perdonar y a valorar lo que tenemos.", "clave": "compartir" },
+    { "texto": "Porque la Navidad no se mide por los regalos debajo del árbol, sino por el amor que somos capaces de entregar.", "clave": "amor" },
+    { "texto": "Señor, que este diciembre haya más abrazos sinceros, más corazones agradecidos y más hogares llenos de paz.", "clave": "abrazos" },
+    { "texto": "Y si alguien escucha esta oración con tristeza, regálale fuerzas para volver a sonreír.", "clave": "fuerzas" },
+    { "texto": "En el nombre de Jesús, amén.", "clave": "Jesús" }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "titulo": "Señor, que esta Navidad no falte la paz en mi hogar",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "Esta Navidad, hay personas que no desean regalos… solo sueñan con volver a sentarse a la mesa con su familia, sin discusiones, sin lágrimas y sin rencores.", "clave": "mesa", "hook": true },
+    { "texto": "Señor, hoy quiero pedirte algo que el dinero no puede comprar.", "clave": "dinero" },
+    { "texto": "Que esta Navidad no falte la paz en mi hogar.", "clave": "paz" },
+    { "texto": "Tú conoces las heridas que guardamos, las palabras que nos lastimaron y esos abrazos que el orgullo nos ha impedido dar.", "clave": "orgullo" },
+    { "texto": "Dios mío, sana las diferencias que nos han separado.", "clave": "sana" },
+    { "texto": "Enséñanos a pedir perdón, a escuchar con amor y a valorar a quienes todavía tenemos a nuestro lado.", "clave": "perdón" },
+    { "texto": "Señor, no te pido una mesa llena de lujos, sino una familia reunida con el corazón tranquilo.", "clave": "familia" },
+    { "texto": "Que en nuestra casa no falten la salud, el respeto y las ganas de permanecer unidos.", "clave": "unidos" },
+    { "texto": "Y si este año alguien ya no puede sentarse con nosotros, consuela nuestros corazones con los recuerdos de su amor.", "clave": "recuerdos" },
+    { "texto": "Porque la Navidad más hermosa no es la que tiene más regalos, sino aquella donde todavía podemos abrazarnos con sinceridad.", "clave": "abrazarnos" },
+    { "texto": "Señor, que esta Navidad el regalo más grande sea la paz de nuestra familia.", "clave": "paz" },
+    { "texto": "En el nombre de Jesús, amén.", "clave": "Jesús" }
+  ]
+}

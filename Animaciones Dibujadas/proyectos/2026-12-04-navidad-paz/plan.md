@@ -1,0 +1,29 @@
+# Plan: Señor, que esta Navidad no falte la paz en mi hogar
+
+- «Esta Navidad, hay personas que no desean regalos…» Desde el fotograma 0 la cámara vuela entre la nieve hacia el
+- «solo sueñan con volver a sentarse a la mesa con su familia,» Barrido al comedor de Navidad: él, solo a la mesa, mira
+- «sin discusiones,» Barrido a la sala: él y su hermano discuten, enojados, junto al árbol.
+- «sin lágrimas y sin rencores.» Barrido: su mamá llora sentada junto al árbol; detrás, sus dos hijos se dan la espalda.
+- «Señor, hoy quiero pedirte algo» Destello a la noche de Navidad: de rodillas bajo el cielo estrellado, ora; brilla la
+- «que el dinero no puede comprar.» Barrido: caen monedas de oro sobre la mesa; él levanta la mano diciendo que no y el
+- «Que esta Navidad no falte la paz en mi hogar.» Destello: su casa en Navidad, con luces y nieve; en «paz» una paloma
+- «Tú conoces las heridas que guardamos,» Barrido: la mano en el pecho; bajo ella, un corazón agrietado.
+- «las palabras que nos lastimaron y» Barrido: su papá y él, frente a frente; entre ellos vuelan palabras que hieren.
+- «esos abrazos que el orgullo nos ha impedido dar.» Barrido: él y su hermano empiezan a abrir los brazos… y en
+- «orgullo» se cruzan de brazos y se dan la vuelta.
+- «Dios mío, sana las diferencias que nos han separado.» Destello: entre los dos hermanos, una grieta en el suelo; en
+- «sana» se llena de luz y se cierra, y ellos se miran.
+- «Enséñanos a pedir perdón,» Barrido: él se acerca a su hermano con la mano extendida; el hermano sonríe y la toma.
+- «a escuchar con amor y» Barrido al comedor: su mamá le cuenta algo y él la escucha atento, sonriendo.
+- «a valorar a quienes todavía tenemos a nuestro lado.» Barrido: sus papás, sentados junto al árbol; él llega y los
+- «Señor, no te pido una mesa llena de lujos,» Barrido: una mesa con oro y regalos caros; en «lujos» todo pierde el color.
+- «sino una familia reunida con el corazón tranquilo.» Destello: la cena sencilla de Navidad, toda la familia reunida
+- «Que en nuestra casa no falten la salud,» Barrido a la sala: su hija baila junto al árbol; sus abuelos aplauden sanos y
+- «el respeto y las ganas de permanecer unidos.» Barrido: toda la familia, de la mano frente al árbol; en «unidos» suben
+- «Y si este año alguien ya no puede sentarse con nosotros,» Barrido a la mesa: una silla vacía con una vela encendida;
+- «consuela nuestros corazones con los recuerdos de su amor.» Destello al recuerdo: una Navidad de antes, la abuela que
+- «Porque la Navidad más hermosa no es la que tiene más regalos,» Barrido: una montaña de regalos que crece bajo el
+- «sino aquella donde todavía podemos abrazarnos con sinceridad.» Destello: los dos hermanos se abrazan junto al árbol;
+- «Señor, que esta Navidad el» Destello al cielo de Navidad: la estrella de Belén brilla sobre él, que mira arriba.
+- «regalo más grande sea la paz de nuestra familia.» Barrido: un regalo grande se abre en «paz»; de él sale la luz y
+- «En el nombre de Jesús, amén.» Zoom: la familia ora junta junto al árbol de Navidad; «AMÉN» en letras de luz.

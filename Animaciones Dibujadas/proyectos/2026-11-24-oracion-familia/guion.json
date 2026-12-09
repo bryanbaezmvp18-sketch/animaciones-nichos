@@ -1,0 +1,17 @@
+{
+  "titulo": "Oración por mi familia",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    { "texto": "¿Y si hoy fuera el último día que pudieras abrazar a alguien de tu familia?", "clave": "abrazar", "hook": true },
+    { "texto": "A veces olvidamos lo valioso que es tenerlos a nuestro lado…", "clave": "valioso" },
+    { "texto": "Por eso, hoy quiero hacer esta oración contigo.", "clave": "oración" },
+    { "texto": "Señor, te pido por mi familia y por todas las personas que amo.", "clave": "familia" },
+    { "texto": "Protégelos dondequiera que estén, cuida sus pasos y aléjalos de todo peligro.", "clave": "protégelos" },
+    { "texto": "Dales salud, paz y fuerzas para superar sus dificultades.", "clave": "salud" },
+    { "texto": "Que nunca les falte tu amor ni tu presencia.", "clave": "amor" },
+    { "texto": "Y si algún día no puedo estar cerca para cuidarlos, Señor, te pido que tú los acompañes.", "clave": "acompañes" },
+    { "texto": "Amén.", "clave": "Amén" },
+    { "texto": "Si amas a tu familia, comparte esta oración con alguien especial.", "clave": "comparte" }
+  ]
+}

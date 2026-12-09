@@ -1,0 +1,21 @@
+{
+  "titulo": "Volver a empezar",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "¿Alguna vez has sentido que la vida te golpeó tan fuerte que ya no sabes cómo volver a empezar?", "clave": "golpeó", "hook": true },
+    { "texto": "Quizás alguien destruyó tu confianza, perdiste algo que amabas o viviste una situación que te dejó el corazón hecho pedazos.", "clave": "pedazos" },
+    { "texto": "Y aunque sonríes delante de los demás, solo Dios sabe cuánto te cuesta seguir adelante.", "clave": "sonríes" },
+    { "texto": "Pero escucha esto…", "clave": "escucha" },
+    { "texto": "Dios puede ayudarte a reconstruir lo que el dolor dejó en ruinas.", "clave": "reconstruir" },
+    { "texto": "No importa cuántas veces hayas caído, ni cuántas lágrimas hayas derramado en silencio.", "clave": "lágrimas" },
+    { "texto": "Tu historia no termina en el capítulo donde más sufriste.", "clave": "capítulo" },
+    { "texto": "A veces, lo que se rompe no vuelve a ser como antes… pero eso no significa que no pueda convertirse en algo hermoso.", "clave": "hermoso" },
+    { "texto": "Dios puede darte nuevas fuerzas, sanar tus heridas y enseñarte a encontrar paz donde antes solo había dolor.", "clave": "paz" },
+    { "texto": "No tengas miedo de comenzar de nuevo.", "clave": "comenzar" },
+    { "texto": "No te avergüences de tus cicatrices, porque también cuentan la historia de todo lo que has superado.", "clave": "cicatrices" },
+    { "texto": "Recuerda esto: no eres las ruinas que dejó tu pasado, eres la persona que todavía puede levantarse y construir un nuevo futuro con la ayuda de Dios.", "clave": "levantarse" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

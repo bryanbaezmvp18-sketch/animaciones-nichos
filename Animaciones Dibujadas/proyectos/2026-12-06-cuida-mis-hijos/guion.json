@@ -1,0 +1,20 @@
+{
+  "titulo": "Virgencita de Guadalupe, cuida a mis hijos",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "El miedo más grande de muchas madres no es lo que pueda pasarles a ellas, sino lo que pueda sucederles a sus hijos.", "clave": "hijos", "hook": true },
+    { "texto": "Madrecita de Guadalupe, hoy vengo ante ti con una súplica que nace de mi corazón.", "clave": "súplica" },
+    { "texto": "Cuida a mis hijos cuando mis brazos ya no puedan protegerlos.", "clave": "brazos" },
+    { "texto": "Tú sabes cuánto los amo y cuántas noches he perdido el sueño preocupándome por ellos.", "clave": "noches" },
+    { "texto": "Virgencita hermosa, te pido que intercedas ante tu Hijo Jesús por sus vidas.", "clave": "Jesús" },
+    { "texto": "Protégelos de los peligros, acompáñalos en sus decisiones y guíalos cuando se sientan perdidos.", "clave": "guíalos" },
+    { "texto": "Y si algún día ya no estoy a su lado, que nunca les falte el amor de Dios.", "clave": "Dios" },
+    { "texto": "Que encuentren buenas personas en su camino y tengan fuerzas para superar sus dificultades.", "clave": "fuerzas" },
+    { "texto": "Madrecita, enséñame también a confiar y a no vivir dominada por el miedo.", "clave": "confiar" },
+    { "texto": "Porque mis hijos podrán crecer y alejarse de mis brazos, pero jamás dejarán de estar presentes en mis oraciones.", "clave": "oraciones" },
+    { "texto": "Virgencita de Guadalupe, acompáñalos hoy, mañana y siempre.", "clave": "siempre" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

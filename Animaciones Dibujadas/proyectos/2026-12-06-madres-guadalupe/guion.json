@@ -1,0 +1,20 @@
+{
+  "titulo": "Oración a la Virgen de Guadalupe por las madres que sufren por sus hijos",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "Hay madres que esta noche no pueden dormir… porque aunque sus hijos ya crecieron, sus preocupaciones por ellos nunca terminaron.", "clave": "dormir", "hook": true },
+    { "texto": "Madrecita de Guadalupe, hoy quiero pedirte por todas esas madres que lloran en silencio por sus hijos.", "clave": "silencio" },
+    { "texto": "Por aquellas que tienen un hijo enfermo, por las que lo tienen lejos y por quienes esperan una llamada para saber que está bien.", "clave": "llamada" },
+    { "texto": "Virgencita hermosa, tú conoces el corazón de una madre que sufre.", "clave": "corazón" },
+    { "texto": "Te pido que intercedas ante tu Hijo Jesús por cada una de ellas.", "clave": "Jesús" },
+    { "texto": "Dales fortaleza cuando sientan que ya no pueden más y tranquilidad cuando el miedo les robe el sueño.", "clave": "fortaleza" },
+    { "texto": "Cubre con tu manto a sus hijos, acompaña sus caminos y ayúdalos a regresar con bien a casa.", "clave": "manto" },
+    { "texto": "Y a esas madres que hoy lloran por un hijo que se ha alejado, devuélveles la esperanza.", "clave": "esperanza" },
+    { "texto": "Que nunca les falte alguien que las escuche y las abrace.", "clave": "abrace" },
+    { "texto": "Madrecita de Guadalupe, que ninguna madre sienta que está sola en su dolor.", "clave": "sola" },
+    { "texto": "Y que mañana sus lágrimas puedan convertirse en una sonrisa de esperanza.", "clave": "sonrisa" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

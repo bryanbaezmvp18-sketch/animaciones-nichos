@@ -1,0 +1,18 @@
+{
+  "titulo": "Gracias por otro viernes de vida",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "¡Es viernes! Y si esta semana te hizo llorar, escucha esta oración antes de terminar tu día.", "clave": "viernes", "hook": true },
+    { "texto": "Señor, gracias por permitirme llegar hasta aquí.", "clave": "gracias" },
+    { "texto": "Tú sabes que esta semana no fue fácil.", "clave": "fácil" },
+    { "texto": "Hubo preocupaciones, cansancio y momentos en los que sentí que no podía más.", "clave": "cansancio" },
+    { "texto": "Pero hoy estoy aquí, de pie, gracias a tu fortaleza.", "clave": "fortaleza" },
+    { "texto": "Perdona mis quejas y ayúdame a reconocer cada bendición.", "clave": "bendición" },
+    { "texto": "Cuida a mi familia, renueva mis fuerzas y llena mi corazón de paz.", "clave": "paz" },
+    { "texto": "Señor, quizás esta semana no conseguí todo lo que quería, pero tengo mucho que agradecer.", "clave": "agradecer" },
+    { "texto": "Gracias por otro viernes de vida.", "clave": "viernes" },
+    { "texto": "En el nombre de Jesús, amén.", "clave": "Jesús" }
+  ]
+}

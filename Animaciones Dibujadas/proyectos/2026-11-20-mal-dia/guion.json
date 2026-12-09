@@ -1,0 +1,17 @@
+{
+  "titulo": "Dios no se ha olvidado de ti",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    { "texto": "Si hoy estás teniendo un mal día… quiero que escuches esto.", "clave": "escuches", "hook": true },
+    { "texto": "Sé que estás cansado, que hay momentos en los que sonríes por fuera, pero por dentro estás luchando contra mil pensamientos.", "clave": "luchando" },
+    { "texto": "Quizás hoy lloraste en silencio, quizás sentiste que ya no podías más…", "clave": "silencio" },
+    { "texto": "Pero recuerda algo: Dios no se ha olvidado de ti.", "clave": "Dios" },
+    { "texto": "Él conoce tus lágrimas, tus preocupaciones y esas batallas que nadie más puede ver.", "clave": "lágrimas" },
+    { "texto": "No confundas un día difícil con una vida sin esperanza.", "clave": "esperanza" },
+    { "texto": "Lo que hoy te duele, mañana puede convertirse en tu testimonio.", "clave": "testimonio" },
+    { "texto": "Respira, ten fe y sigue adelante.", "clave": "fe" },
+    { "texto": "Porque aunque hoy no entiendas lo que está pasando, Dios sigue caminando contigo.", "clave": "contigo" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

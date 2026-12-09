@@ -1,0 +1,23 @@
+{
+  "titulo": "Señor, estoy cansado pero no quiero rendirme",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "Señor, estoy cansado, pero no quiero rendirme.", "clave": "rendirme", "hook": true },
+    { "texto": "Hoy vengo ante ti con el corazón lleno de preocupaciones y con muchas cosas que no sé cómo resolver.", "clave": "preocupaciones" },
+    { "texto": "Tú conoces las noches en las que he llorado en silencio y las veces que he dicho «estoy bien», cuando por dentro siento que todo se derrumba.", "clave": "derrumba" },
+    { "texto": "Señor, hay días en los que siento que ya no tengo fuerzas para continuar.", "clave": "fuerzas" },
+    { "texto": "Trabajo, lucho, me esfuerzo… pero a veces parece que nada sale como espero.", "clave": "lucho" },
+    { "texto": "Y aunque mi corazón esté cansado, todavía confío en ti.", "clave": "confío" },
+    { "texto": "Hoy no te pido que desaparezcan todos mis problemas, solo te pido fuerzas para enfrentarlos.", "clave": "enfrentarlos" },
+    { "texto": "Cuando sienta miedo, dame valentía.", "clave": "valentía" },
+    { "texto": "Cuando pierda la esperanza, renueva mi fe.", "clave": "fe" },
+    { "texto": "Y cuando sienta que estoy solo, recuérdame que tú sigues conmigo.", "clave": "conmigo" },
+    { "texto": "Dios mío, no permitas que las dificultades me hagan olvidar todas las veces que me has sostenido.", "clave": "sostenido" },
+    { "texto": "Porque aunque hoy me cueste sonreír, sé que todavía tengo motivos para agradecer.", "clave": "agradecer" },
+    { "texto": "Señor, si hoy no puedo con todo, ayúdame a dar un paso más.", "clave": "paso" },
+    { "texto": "Porque estoy cansado… pero contigo no quiero rendirme.", "clave": "contigo" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

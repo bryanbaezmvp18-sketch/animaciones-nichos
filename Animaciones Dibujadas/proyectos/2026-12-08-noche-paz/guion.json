@@ -1,0 +1,21 @@
+{
+  "titulo": "Buenas noches, Señor: solo te pido paz",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -15 },
+  "frases": [
+    { "texto": "Señor, hoy termino este día y quiero poner en tus manos todas mis preocupaciones.", "clave": "preocupaciones", "hook": true },
+    { "texto": "Tú sabes lo que viví, las dificultades que enfrenté y esas cosas que todavía no he podido resolver.", "clave": "dificultades" },
+    { "texto": "Dios mío, esta noche no te pido riquezas ni grandes milagros… solamente te pido paz.", "clave": "paz" },
+    { "texto": "Calma mi mente, tranquiliza mi corazón y ayúdame a dejar de pensar en aquello que no puedo cambiar.", "clave": "calma" },
+    { "texto": "Bendice mi hogar, protege a mi familia y cuida a las personas que amo, estén cerca o lejos.", "clave": "familia" },
+    { "texto": "Señor, si hoy cometí errores, dame sabiduría para corregirlos mañana.", "clave": "sabiduría" },
+    { "texto": "Si tuve motivos para llorar, consuélame.", "clave": "consuélame" },
+    { "texto": "Y si recibí bendiciones, enséñame a agradecerlas.", "clave": "bendiciones" },
+    { "texto": "Que esta noche mi almohada no se llene de preocupaciones, sino de tranquilidad y esperanza.", "clave": "esperanza" },
+    { "texto": "Permíteme descansar, recuperar mis fuerzas y despertar mañana con un corazón renovado.", "clave": "renovado" },
+    { "texto": "Porque mañana será una nueva oportunidad para seguir adelante de tu mano.", "clave": "oportunidad" },
+    { "texto": "Buenas noches, Señor. Gracias por cuidar de mí y de mi familia.", "clave": "Gracias" },
+    { "texto": "En el nombre de Jesús, amén.", "clave": "amén" }
+  ]
+}

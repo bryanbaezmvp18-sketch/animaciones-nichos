@@ -1,0 +1,21 @@
+{
+  "titulo": "No esperes a que sea tarde",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "¿Y si la última vez que abrazaste a esa persona que tanto amas… fue la última oportunidad que tenías de hacerlo?", "clave": "abrazaste", "hook": true },
+    { "texto": "Piénsalo por un momento…", "clave": "piénsalo" },
+    { "texto": "A veces vivimos tan ocupados con nuestros problemas, el trabajo y las preocupaciones, que olvidamos lo más importante: las personas que Dios ha puesto en nuestras vidas.", "clave": "personas" },
+    { "texto": "Dejamos para mañana esa llamada, ese abrazo o ese simple «te quiero».", "clave": "llamada" },
+    { "texto": "Creemos que siempre habrá tiempo… hasta que un día descubrimos que no todas las oportunidades regresan.", "clave": "tiempo" },
+    { "texto": "Pero escucha esto…", "clave": "escucha" },
+    { "texto": "No esperes a que una silla esté vacía para valorar a quien hoy se sienta en ella.", "clave": "silla" },
+    { "texto": "No esperes a extrañar una voz para darte cuenta de cuánto significaba para ti.", "clave": "voz" },
+    { "texto": "Dios nos recuerda que el amor no solo debe sentirse, también debe demostrarse.", "clave": "demostrarse" },
+    { "texto": "Así que hoy, mientras tengas la oportunidad, abraza a tus padres, llama a tus abuelos, perdona cuando sea posible y dile a esa persona especial cuánto la amas.", "clave": "abraza" },
+    { "texto": "Porque uno de los regalos más hermosos que Dios nos da es tener a alguien con quien compartir la vida.", "clave": "regalos" },
+    { "texto": "No esperes a que sea demasiado tarde para demostrar tu amor.", "clave": "tarde" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

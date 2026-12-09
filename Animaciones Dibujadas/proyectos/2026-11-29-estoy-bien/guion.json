@@ -1,0 +1,24 @@
+{
+  "titulo": "Cuántas veces más dirás estoy bien",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "¿Cuántas veces más tendrás que decir «estoy bien», cuando por dentro sientes que ya no puedes más?", "clave": "bien", "hook": true },
+    { "texto": "Señor, hoy vengo delante de ti con el corazón cansado y lleno de preocupaciones.", "clave": "cansado" },
+    { "texto": "Tú sabes cuántas veces he sonreído mientras por dentro estaba llorando.", "clave": "llorando" },
+    { "texto": "Conoces mis noches sin dormir y esas batallas que enfrento sin decirle nada a nadie.", "clave": "batallas" },
+    { "texto": "Señor, estoy cansado… pero no quiero rendirme.", "clave": "rendirme" },
+    { "texto": "Hay días en los que siento que mis esfuerzos no dan frutos, que los problemas se multiplican y que, por más que lo intento, nada parece cambiar.", "clave": "frutos" },
+    { "texto": "Pero aquí estoy, Dios mío, hablando contigo, porque todavía tengo fe.", "clave": "fe" },
+    { "texto": "No te pido una vida sin problemas, solamente te pido fortaleza para enfrentarlos.", "clave": "fortaleza" },
+    { "texto": "Cuando mis fuerzas se agoten, sostenme.", "clave": "sostenme" },
+    { "texto": "Cuando el miedo me paralice, dame valentía.", "clave": "valentía" },
+    { "texto": "Y cuando las lágrimas nublen mis ojos, recuérdame que no estoy solo.", "clave": "solo" },
+    { "texto": "Señor, si hoy no puedo avanzar mucho, ayúdame a dar aunque sea un pequeño paso.", "clave": "paso" },
+    { "texto": "Porque sé que, con tu ayuda, puedo volver a levantarme.", "clave": "levantarme" },
+    { "texto": "No permitas que las dificultades apaguen mi fe, ni que el cansancio me haga olvidar cuánto me amas.", "clave": "amas" },
+    { "texto": "En tus manos dejo mis preocupaciones, mi familia y mi futuro.", "clave": "manos" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

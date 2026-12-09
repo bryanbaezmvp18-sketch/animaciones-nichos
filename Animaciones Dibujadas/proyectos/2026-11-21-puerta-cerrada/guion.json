@@ -1,0 +1,18 @@
+{
+  "titulo": "No todas las puertas cerradas son un castigo",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    { "texto": "¿Alguna vez lloraste porque una puerta se cerró justo cuando más deseabas que se abriera?", "clave": "cerró", "hook": true },
+    { "texto": "Perdiste una oportunidad, alguien se alejó de tu vida o algo que tanto pediste simplemente no sucedió.", "clave": "alejó" },
+    { "texto": "Y entre lágrimas te preguntaste: «Dios, ¿por qué me pasa esto a mí?».", "clave": "por qué" },
+    { "texto": "Pero escucha esto…", "clave": "escucha" },
+    { "texto": "No todas las puertas cerradas son un castigo. Algunas son una forma de protección.", "clave": "protección" },
+    { "texto": "A veces, Dios puede estar alejándote de aquello que tú deseas, pero que no te conviene.", "clave": "conviene" },
+    { "texto": "Hoy quizás no entiendas por qué sucedió.", "clave": "entiendas" },
+    { "texto": "Pero algún día podrías mirar atrás y agradecer por aquello que no se dio.", "clave": "agradecer" },
+    { "texto": "Porque lo que hoy llamas rechazo, mañana podrías llamarlo bendición.", "clave": "bendición" },
+    { "texto": "Confía en Dios, incluso cuando sus planes sean diferentes a los tuyos.", "clave": "confía" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

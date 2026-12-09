@@ -1,0 +1,22 @@
+{
+  "titulo": "Gracias, Señor, por traerme hasta diciembre",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "¡Llegamos a diciembre! Y antes de pedirle algo más a Dios, quiero que recuerdes todas las veces que pensaste que no podrías continuar… y aun así, aquí estás.", "clave": "diciembre", "hook": true },
+    { "texto": "Señor, hoy no vengo a pedirte cosas materiales. Hoy solamente quiero darte las gracias.", "clave": "gracias" },
+    { "texto": "Gracias por permitirme llegar al último mes de este año.", "clave": "último" },
+    { "texto": "Tú sabes que no fue fácil.", "clave": "fácil" },
+    { "texto": "Hubo días de lágrimas, noches de preocupación y momentos en los que sentí que mis fuerzas se acababan.", "clave": "lágrimas" },
+    { "texto": "Perdí oportunidades, enfrenté dificultades y hubo oraciones cuya respuesta todavía estoy esperando.", "clave": "esperando" },
+    { "texto": "Pero, Dios mío, a pesar de todo, aquí estoy… y eso también es una bendición.", "clave": "bendición" },
+    { "texto": "Gracias por cada puerta que se abrió, por las personas que permanecieron a mi lado y por las fuerzas que encontré cuando más las necesitaba.", "clave": "puerta" },
+    { "texto": "Señor, en este último mes del año, sana lo que todavía duele, renueva mi esperanza y bendice a mi familia.", "clave": "sana" },
+    { "texto": "Que diciembre llegue con paz a nuestros hogares y gratitud a nuestros corazones.", "clave": "paz" },
+    { "texto": "Porque quizás este año no fue como lo soñé, pero todavía tengo motivos para agradecer.", "clave": "agradecer" },
+    { "texto": "Y si alguien escucha esta oración con el corazón cansado, recuérdale que aún puede comenzar de nuevo.", "clave": "nuevo" },
+    { "texto": "Gracias, Señor, por traerme hasta aquí.", "clave": "aquí" },
+    { "texto": "En el nombre de Jesús, amén.", "clave": "Jesús" }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "titulo": "Ayúdame a controlar mi carácter",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "¿Cuántas veces has lastimado a alguien con palabras que dijiste en un momento de enojo?", "clave": "enojo", "hook": true },
+    { "texto": "A veces hablamos sin pensar, levantamos la voz y terminamos hiriendo precisamente a las personas que más amamos.", "clave": "voz" },
+    { "texto": "Y cuando llega la calma, también llega el arrepentimiento.", "clave": "arrepentimiento" },
+    { "texto": "Señor, hoy quiero pedirte algo diferente… ayúdame a controlar mi carácter.", "clave": "carácter" },
+    { "texto": "Tú conoces mis debilidades, mis impulsos y esas veces en las que permito que la rabia sea más fuerte que mi paciencia.", "clave": "rabia" },
+    { "texto": "Dios mío, enséñame a guardar silencio cuando mis palabras puedan lastimar.", "clave": "silencio" },
+    { "texto": "Dame sabiduría para escuchar antes de responder y humildad para reconocer cuando me equivoco.", "clave": "escuchar" },
+    { "texto": "No permitas que un momento de enojo destruya una relación que tardé años en construir.", "clave": "relación" },
+    { "texto": "Cambia mi manera de reaccionar, Señor.", "clave": "reaccionar" },
+    { "texto": "Que mis palabras lleven paz y no heridas, que mi corazón aprenda a perdonar y que mi orgullo nunca sea más grande que mi amor.", "clave": "paz" },
+    { "texto": "Porque no quiero tener siempre la razón… quiero aprender a ser una mejor persona.", "clave": "razón" },
+    { "texto": "Y si hoy he lastimado a alguien, dame el valor para pedir perdón.", "clave": "perdón" },
+    { "texto": "Señor, transforma mi carácter sin apagar mi esencia, y haz de mí alguien que transmita tu amor.", "clave": "amor" },
+    { "texto": "En el nombre de Jesús, amén.", "clave": "Jesús" }
+  ]
+}

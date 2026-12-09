@@ -1,0 +1,21 @@
+{
+  "titulo": "Una oración para quien sufre en silencio",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "Si esta semana lloraste a escondidas, te secaste las lágrimas y saliste a sonreír como si nada hubiera pasado… esta oración es para ti.", "clave": "lágrimas", "hook": true },
+    { "texto": "Señor, hoy quiero pedirte por esa persona que está sufriendo en silencio.", "clave": "silencio" },
+    { "texto": "Por quien se acuesta con mil preocupaciones y se levanta cada mañana fingiendo que todo está bien.", "clave": "fingiendo" },
+    { "texto": "Dios mío, tú conoces esas lágrimas que nadie vio y esas batallas que nadie conoce.", "clave": "batallas" },
+    { "texto": "Abraza su corazón cansado, calma sus pensamientos y dale fuerzas para seguir adelante.", "clave": "fuerzas" },
+    { "texto": "Señor, si esta semana sintió que ya no podía más, recuérdale que no tiene que cargar con todo a solas.", "clave": "solas" },
+    { "texto": "Que donde hubo tristeza, vuelva a encontrar motivos para sonreír.", "clave": "sonreír" },
+    { "texto": "Donde hubo miedo, regálale tranquilidad.", "clave": "tranquilidad" },
+    { "texto": "Y donde hubo lágrimas, permite que poco a poco florezca la esperanza.", "clave": "esperanza" },
+    { "texto": "Porque una semana difícil no significa que toda su vida será igual.", "clave": "vida" },
+    { "texto": "Señor, bendice a quien está escuchando esta oración.", "clave": "bendice" },
+    { "texto": "Que esta noche pueda descansar con paz y despertar mañana con nuevas fuerzas.", "clave": "paz" },
+    { "texto": "En el nombre de Jesús, amén.", "clave": "Jesús" }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "titulo": "Feliz viernes, estoy orgulloso de ti",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "¡Es viernes! Y aunque nadie te lo haya dicho esta semana… quiero decirte algo: estoy orgulloso de ti.", "clave": "orgulloso", "hook": true },
+    { "texto": "Sí, de ti… que estás viendo este video.", "clave": "video" },
+    { "texto": "Porque quizás nadie sabe cuántas veces tuviste que levantarte sin ganas, sonreír cuando querías llorar y seguir adelante cuando sentías que ya no podías más.", "clave": "levantarte" },
+    { "texto": "Tal vez esta semana no conseguiste todo lo que esperabas.", "clave": "semana" },
+    { "texto": "Quizás las preocupaciones fueron más grandes que tus alegrías, y hubo momentos en los que pensaste en rendirte.", "clave": "rendirte" },
+    { "texto": "Pero mírate… ¡aquí estás!", "clave": "aquí" },
+    { "texto": "Superaste días difíciles, enfrentaste problemas y encontraste fuerzas para continuar.", "clave": "fuerzas" },
+    { "texto": "Y aunque nadie haya reconocido tu esfuerzo, recuerda algo…", "clave": "esfuerzo" },
+    { "texto": "Dios conoce cada batalla que has librado en silencio.", "clave": "batalla" },
+    { "texto": "Él sabe cuánto te ha costado llegar hasta aquí.", "clave": "costado" },
+    { "texto": "Así que este viernes deja de castigarte por lo que no lograste y comienza a agradecer por todo lo que has superado.", "clave": "agradecer" },
+    { "texto": "Porque no necesitas tener una vida perfecta para reconocer que Dios ha sido bueno contigo.", "clave": "bueno" },
+    { "texto": "Descansa, sonríe y recupera tus fuerzas.", "clave": "descansa" },
+    { "texto": "La semana termina, pero las oportunidades que Dios puede darte apenas comienzan.", "clave": "comienzan" },
+    { "texto": "¡Feliz viernes! Que Dios te bendiga a ti y a tu familia. Amén.", "clave": "viernes" }
+  ]
+}

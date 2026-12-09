@@ -1,0 +1,684 @@
+{
+  "firma": "f3e9e26e79a0",
+  "proveedor": "audio-del-creador",
+  "ajustes": {
+    "id": "htFfPSZGJwjBv1CL0aMD",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1
+  },
+  "palabras": [
+    {
+      "texto": "Antes",
+      "inicio": 0,
+      "fin": 0.28
+    },
+    {
+      "texto": "de",
+      "inicio": 0.28,
+      "fin": 0.46
+    },
+    {
+      "texto": "tomar",
+      "inicio": 0.46,
+      "fin": 0.66
+    },
+    {
+      "texto": "esa",
+      "inicio": 0.66,
+      "fin": 0.9
+    },
+    {
+      "texto": "decisión",
+      "inicio": 0.9,
+      "fin": 1.42
+    },
+    {
+      "texto": "que",
+      "inicio": 1.42,
+      "fin": 1.6
+    },
+    {
+      "texto": "puede",
+      "inicio": 1.6,
+      "fin": 1.96
+    },
+    {
+      "texto": "cambiar",
+      "inicio": 1.96,
+      "fin": 2.3
+    },
+    {
+      "texto": "tu",
+      "inicio": 2.3,
+      "fin": 2.6
+    },
+    {
+      "texto": "vida…",
+      "inicio": 2.6,
+      "fin": 2.88
+    },
+    {
+      "texto": "detente",
+      "inicio": 3.46,
+      "fin": 3.9
+    },
+    {
+      "texto": "un",
+      "inicio": 3.9,
+      "fin": 4.08
+    },
+    {
+      "texto": "momento",
+      "inicio": 4.08,
+      "fin": 4.44
+    },
+    {
+      "texto": "y",
+      "inicio": 4.44,
+      "fin": 4.84
+    },
+    {
+      "texto": "habla",
+      "inicio": 4.84,
+      "fin": 5.08
+    },
+    {
+      "texto": "con",
+      "inicio": 5.08,
+      "fin": 5.28
+    },
+    {
+      "texto": "Dios.",
+      "inicio": 5.28,
+      "fin": 5.48
+    },
+    {
+      "texto": "A",
+      "inicio": 6.22,
+      "fin": 6.38
+    },
+    {
+      "texto": "veces,",
+      "inicio": 6.38,
+      "fin": 6.64
+    },
+    {
+      "texto": "por",
+      "inicio": 7.02,
+      "fin": 7.16
+    },
+    {
+      "texto": "miedo",
+      "inicio": 7.16,
+      "fin": 7.34
+    },
+    {
+      "texto": "a",
+      "inicio": 7.34,
+      "fin": 7.48
+    },
+    {
+      "texto": "perder",
+      "inicio": 7.48,
+      "fin": 7.68
+    },
+    {
+      "texto": "una",
+      "inicio": 7.68,
+      "fin": 7.88
+    },
+    {
+      "texto": "oportunidad,",
+      "inicio": 7.88,
+      "fin": 8.42
+    },
+    {
+      "texto": "tomamos",
+      "inicio": 8.78,
+      "fin": 9.06
+    },
+    {
+      "texto": "decisiones",
+      "inicio": 9.06,
+      "fin": 9.64
+    },
+    {
+      "texto": "apresuradas.",
+      "inicio": 9.64,
+      "fin": 10.24
+    },
+    {
+      "texto": "Elegimos",
+      "inicio": 10.84,
+      "fin": 11.18
+    },
+    {
+      "texto": "caminos",
+      "inicio": 11.18,
+      "fin": 11.62
+    },
+    {
+      "texto": "sin",
+      "inicio": 11.62,
+      "fin": 11.88
+    },
+    {
+      "texto": "saber",
+      "inicio": 11.88,
+      "fin": 12.16
+    },
+    {
+      "texto": "a",
+      "inicio": 12.16,
+      "fin": 12.3
+    },
+    {
+      "texto": "dónde",
+      "inicio": 12.3,
+      "fin": 12.48
+    },
+    {
+      "texto": "nos",
+      "inicio": 12.48,
+      "fin": 12.72
+    },
+    {
+      "texto": "llevarán",
+      "inicio": 12.72,
+      "fin": 13.18
+    },
+    {
+      "texto": "y",
+      "inicio": 13.18,
+      "fin": 13.56
+    },
+    {
+      "texto": "después",
+      "inicio": 13.56,
+      "fin": 13.8
+    },
+    {
+      "texto": "nos",
+      "inicio": 13.8,
+      "fin": 13.98
+    },
+    {
+      "texto": "preguntamos",
+      "inicio": 13.98,
+      "fin": 14.54
+    },
+    {
+      "texto": "por",
+      "inicio": 14.54,
+      "fin": 14.88
+    },
+    {
+      "texto": "qué",
+      "inicio": 14.88,
+      "fin": 15.1
+    },
+    {
+      "texto": "las",
+      "inicio": 15.1,
+      "fin": 15.3
+    },
+    {
+      "texto": "cosas",
+      "inicio": 15.3,
+      "fin": 15.54
+    },
+    {
+      "texto": "salieron",
+      "inicio": 15.54,
+      "fin": 15.94
+    },
+    {
+      "texto": "mal.",
+      "inicio": 15.94,
+      "fin": 16.2
+    },
+    {
+      "texto": "Pero",
+      "inicio": 16.8,
+      "fin": 16.94
+    },
+    {
+      "texto": "escucha",
+      "inicio": 16.94,
+      "fin": 17.34
+    },
+    {
+      "texto": "esto…",
+      "inicio": 17.34,
+      "fin": 18.22
+    },
+    {
+      "texto": "No",
+      "inicio": 18.22,
+      "fin": 18.34
+    },
+    {
+      "texto": "tomes",
+      "inicio": 18.34,
+      "fin": 18.64
+    },
+    {
+      "texto": "decisiones",
+      "inicio": 18.64,
+      "fin": 19.16
+    },
+    {
+      "texto": "importantes",
+      "inicio": 19.16,
+      "fin": 19.72
+    },
+    {
+      "texto": "sin",
+      "inicio": 19.72,
+      "fin": 20.16
+    },
+    {
+      "texto": "antes",
+      "inicio": 20.16,
+      "fin": 20.48
+    },
+    {
+      "texto": "buscar",
+      "inicio": 20.48,
+      "fin": 20.82
+    },
+    {
+      "texto": "la",
+      "inicio": 20.82,
+      "fin": 21.02
+    },
+    {
+      "texto": "dirección",
+      "inicio": 21.02,
+      "fin": 21.44
+    },
+    {
+      "texto": "de",
+      "inicio": 21.44,
+      "fin": 21.62
+    },
+    {
+      "texto": "Dios.",
+      "inicio": 21.62,
+      "fin": 21.86
+    },
+    {
+      "texto": "Pídele",
+      "inicio": 22.36,
+      "fin": 22.64
+    },
+    {
+      "texto": "sabiduría",
+      "inicio": 22.64,
+      "fin": 23.24
+    },
+    {
+      "texto": "para",
+      "inicio": 23.24,
+      "fin": 23.44
+    },
+    {
+      "texto": "reconocer",
+      "inicio": 23.44,
+      "fin": 24.04
+    },
+    {
+      "texto": "lo",
+      "inicio": 24.04,
+      "fin": 24.16
+    },
+    {
+      "texto": "que",
+      "inicio": 24.16,
+      "fin": 24.26
+    },
+    {
+      "texto": "te",
+      "inicio": 24.26,
+      "fin": 24.36
+    },
+    {
+      "texto": "conviene,",
+      "inicio": 24.36,
+      "fin": 24.78
+    },
+    {
+      "texto": "paciencia",
+      "inicio": 25.24,
+      "fin": 25.8
+    },
+    {
+      "texto": "para",
+      "inicio": 25.8,
+      "fin": 26.06
+    },
+    {
+      "texto": "esperar",
+      "inicio": 26.06,
+      "fin": 26.36
+    },
+    {
+      "texto": "y",
+      "inicio": 26.36,
+      "fin": 26.6
+    },
+    {
+      "texto": "valentía",
+      "inicio": 26.6,
+      "fin": 27.56
+    },
+    {
+      "texto": "para",
+      "inicio": 27.56,
+      "fin": 27.76
+    },
+    {
+      "texto": "aceptar",
+      "inicio": 27.76,
+      "fin": 28.22
+    },
+    {
+      "texto": "lo",
+      "inicio": 28.22,
+      "fin": 28.34
+    },
+    {
+      "texto": "que",
+      "inicio": 28.34,
+      "fin": 28.46
+    },
+    {
+      "texto": "no",
+      "inicio": 28.46,
+      "fin": 28.68
+    },
+    {
+      "texto": "puedes",
+      "inicio": 28.68,
+      "fin": 28.98
+    },
+    {
+      "texto": "cambiar.",
+      "inicio": 28.98,
+      "fin": 29.36
+    },
+    {
+      "texto": "Porque",
+      "inicio": 29.78,
+      "fin": 29.98
+    },
+    {
+      "texto": "no",
+      "inicio": 29.98,
+      "fin": 30.28
+    },
+    {
+      "texto": "todo",
+      "inicio": 30.28,
+      "fin": 30.58
+    },
+    {
+      "texto": "lo",
+      "inicio": 30.58,
+      "fin": 30.74
+    },
+    {
+      "texto": "que",
+      "inicio": 30.74,
+      "fin": 30.84
+    },
+    {
+      "texto": "parece",
+      "inicio": 30.84,
+      "fin": 31.1
+    },
+    {
+      "texto": "bueno",
+      "inicio": 31.1,
+      "fin": 31.4
+    },
+    {
+      "texto": "para",
+      "inicio": 31.4,
+      "fin": 31.62
+    },
+    {
+      "texto": "ti",
+      "inicio": 31.62,
+      "fin": 31.86
+    },
+    {
+      "texto": "necesariamente",
+      "inicio": 31.86,
+      "fin": 32.86
+    },
+    {
+      "texto": "te",
+      "inicio": 32.86,
+      "fin": 33.14
+    },
+    {
+      "texto": "dará",
+      "inicio": 33.14,
+      "fin": 33.38
+    },
+    {
+      "texto": "paz.",
+      "inicio": 33.38,
+      "fin": 33.6
+    },
+    {
+      "texto": "Recuerda:",
+      "inicio": 34.2,
+      "fin": 34.7
+    },
+    {
+      "texto": "una",
+      "inicio": 35.06,
+      "fin": 35.24
+    },
+    {
+      "texto": "decisión",
+      "inicio": 35.24,
+      "fin": 35.7
+    },
+    {
+      "texto": "tomada",
+      "inicio": 35.7,
+      "fin": 36.04
+    },
+    {
+      "texto": "con",
+      "inicio": 36.04,
+      "fin": 36.26
+    },
+    {
+      "texto": "fe,",
+      "inicio": 36.26,
+      "fin": 36.52
+    },
+    {
+      "texto": "sabiduría",
+      "inicio": 36.84,
+      "fin": 37.48
+    },
+    {
+      "texto": "y",
+      "inicio": 37.48,
+      "fin": 37.62
+    },
+    {
+      "texto": "tranquilidad",
+      "inicio": 37.62,
+      "fin": 38.26
+    },
+    {
+      "texto": "puede",
+      "inicio": 38.26,
+      "fin": 38.72
+    },
+    {
+      "texto": "cambiar",
+      "inicio": 38.72,
+      "fin": 39.12
+    },
+    {
+      "texto": "tu",
+      "inicio": 39.12,
+      "fin": 39.38
+    },
+    {
+      "texto": "historia.",
+      "inicio": 39.38,
+      "fin": 39.8
+    },
+    {
+      "texto": "Antes",
+      "inicio": 40.2,
+      "fin": 40.46
+    },
+    {
+      "texto": "de",
+      "inicio": 40.46,
+      "fin": 40.64
+    },
+    {
+      "texto": "dar",
+      "inicio": 40.64,
+      "fin": 40.78
+    },
+    {
+      "texto": "el",
+      "inicio": 40.78,
+      "fin": 40.92
+    },
+    {
+      "texto": "próximo",
+      "inicio": 40.92,
+      "fin": 41.14
+    },
+    {
+      "texto": "paso,",
+      "inicio": 41.14,
+      "fin": 41.56
+    },
+    {
+      "texto": "ora,",
+      "inicio": 41.98,
+      "fin": 42.28
+    },
+    {
+      "texto": "reflexiona",
+      "inicio": 42.68,
+      "fin": 43.28
+    },
+    {
+      "texto": "y",
+      "inicio": 43.28,
+      "fin": 43.64
+    },
+    {
+      "texto": "confía.",
+      "inicio": 43.64,
+      "fin": 44.16
+    },
+    {
+      "texto": "Porque",
+      "inicio": 44.58,
+      "fin": 44.74
+    },
+    {
+      "texto": "cuando",
+      "inicio": 44.74,
+      "fin": 44.94
+    },
+    {
+      "texto": "pones",
+      "inicio": 44.94,
+      "fin": 45.36
+    },
+    {
+      "texto": "tus",
+      "inicio": 45.36,
+      "fin": 45.5
+    },
+    {
+      "texto": "decisiones",
+      "inicio": 45.5,
+      "fin": 46.12
+    },
+    {
+      "texto": "en",
+      "inicio": 46.12,
+      "fin": 46.22
+    },
+    {
+      "texto": "manos",
+      "inicio": 46.22,
+      "fin": 46.44
+    },
+    {
+      "texto": "de",
+      "inicio": 46.44,
+      "fin": 46.62
+    },
+    {
+      "texto": "Dios,",
+      "inicio": 46.62,
+      "fin": 46.86
+    },
+    {
+      "texto": "no",
+      "inicio": 47.24,
+      "fin": 47.4
+    },
+    {
+      "texto": "tienes",
+      "inicio": 47.4,
+      "fin": 47.86
+    },
+    {
+      "texto": "que",
+      "inicio": 47.86,
+      "fin": 47.94
+    },
+    {
+      "texto": "caminar",
+      "inicio": 47.94,
+      "fin": 48.34
+    },
+    {
+      "texto": "dominado",
+      "inicio": 48.34,
+      "fin": 48.84
+    },
+    {
+      "texto": "por",
+      "inicio": 48.84,
+      "fin": 49
+    },
+    {
+      "texto": "el",
+      "inicio": 49,
+      "fin": 49.12
+    },
+    {
+      "texto": "miedo.",
+      "inicio": 49.12,
+      "fin": 49.32
+    },
+    {
+      "texto": "Amén.",
+      "inicio": 49.88,
+      "fin": 50.22
+    }
+  ]
+}

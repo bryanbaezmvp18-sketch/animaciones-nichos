@@ -1,0 +1,19 @@
+{
+  "titulo": "Lo que pierdes deja espacio para algo mejor",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    { "texto": "¿Y si eso que tanto lloraste por perder… en realidad fue Dios protegiéndote?", "clave": "protegiéndote", "hook": true },
+    { "texto": "A veces perdemos personas, oportunidades y sueños que creíamos que eran para siempre.", "clave": "sueños" },
+    { "texto": "Y nos preguntamos entre lágrimas: «Señor, ¿por qué permitiste que esto me pasara?».", "clave": "permitiste" },
+    { "texto": "Pero escucha esto…", "clave": "escucha" },
+    { "texto": "No todo lo que pierdes es una pérdida.", "clave": "pérdida" },
+    { "texto": "A veces, perder algo significa recuperar tu paz, tu tranquilidad y hasta tu propia felicidad.", "clave": "felicidad" },
+    { "texto": "Quizás hoy no entiendas por qué esa puerta se cerró o por qué alguien se alejó de tu vida.", "clave": "puerta" },
+    { "texto": "Pero confía…", "clave": "confía" },
+    { "texto": "Dios puede transformar tus despedidas en nuevos comienzos.", "clave": "comienzos" },
+    { "texto": "No te aferres a lo que ya se fue.", "clave": "aferres" },
+    { "texto": "Porque a veces, lo que Dios permite que salga de tu vida deja espacio para algo mucho mejor.", "clave": "mejor" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

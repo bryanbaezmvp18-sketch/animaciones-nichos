@@ -1,0 +1,20 @@
+{
+  "titulo": "Tu propio proceso",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "¿Y si te dijera que estás perdiendo tu felicidad por comparar tu vida con la de los demás?", "clave": "comparar", "hook": true },
+    { "texto": "Ves a otros cumpliendo sus sueños, comprando casas, formando familias y alcanzando metas…", "clave": "metas" },
+    { "texto": "Mientras tú te preguntas: «Dios, ¿por qué yo todavía no?».", "clave": "todavía" },
+    { "texto": "Pero escucha esto…", "clave": "escucha" },
+    { "texto": "No estás atrasado. No estás fracasando. Simplemente estás viviendo tu propio proceso.", "clave": "proceso" },
+    { "texto": "No todas las flores florecen al mismo tiempo, y eso no significa que unas valgan menos que otras.", "clave": "flores" },
+    { "texto": "Dios no te creó para vivir la historia de alguien más.", "clave": "historia" },
+    { "texto": "Deja de mirar cuánto han avanzado los demás y comienza a valorar tus pequeños logros.", "clave": "logros" },
+    { "texto": "Porque mientras tú admiras las bendiciones de otros, podrías estar olvidando las tuyas.", "clave": "tuyas" },
+    { "texto": "Confía en Dios, sigue trabajando y ten paciencia.", "clave": "paciencia" },
+    { "texto": "Tu camino también merece ser celebrado.", "clave": "celebrado" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

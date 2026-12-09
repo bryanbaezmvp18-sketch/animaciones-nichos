@@ -1,0 +1,18 @@
+{
+  "titulo": "A veces perder a alguien es volver a encontrarte",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    { "texto": "¿Y si esa persona que tanto lloraste… en realidad necesitaba salir de tu vida?", "clave": "salir", "hook": true },
+    { "texto": "Sé que duele perder a alguien que imaginabas a tu lado para siempre.", "clave": "siempre" },
+    { "texto": "Duele recordar los momentos, las promesas y todo lo que soñaron juntos.", "clave": "promesas" },
+    { "texto": "Pero escucha esto…", "clave": "escucha" },
+    { "texto": "A veces, Dios permite que alguien se aleje, no para castigarte, sino para darte la oportunidad de sanar.", "clave": "sanar" },
+    { "texto": "Porque no todas las personas que amas están destinadas a quedarse.", "clave": "quedarse" },
+    { "texto": "Y aunque hoy su ausencia te duela, algún día podrías comprender que también merecías paz.", "clave": "paz" },
+    { "texto": "No te aferres a quien ya decidió marcharse.", "clave": "aferres" },
+    { "texto": "Deja que Dios sane tu corazón.", "clave": "corazón" },
+    { "texto": "Porque a veces, perder a alguien es el primer paso para volver a encontrarte contigo mismo.", "clave": "encontrarte" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "titulo": "Oración del lunes",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": { "db": -14 },
+  "frases": [
+    { "texto": "¡Es lunes! Y antes de comenzar esta semana, quiero pedirle a Dios algo muy especial por ti y por tu familia.", "clave": "lunes", "hook": true },
+    { "texto": "Señor, hoy comienza una nueva semana, y quiero poner en tus manos cada uno de mis pasos.", "clave": "pasos" },
+    { "texto": "No sé qué dificultades encontraré, ni qué sorpresas traerán estos días, pero confío en que tú caminarás conmigo.", "clave": "caminarás" },
+    { "texto": "Dios mío, bendice mi trabajo, mi hogar y cada esfuerzo que haga para salir adelante.", "clave": "bendice" },
+    { "texto": "Abre puertas de oportunidades, dame sabiduría para tomar buenas decisiones y fuerzas para enfrentar los momentos difíciles.", "clave": "puertas" },
+    { "texto": "Si esta semana llegan problemas, que no me falte la paciencia.", "clave": "paciencia" },
+    { "texto": "Si llegan bendiciones, que nunca me falte la gratitud.", "clave": "gratitud" },
+    { "texto": "Señor, cuida a mi familia, protege a quienes salen cada mañana a trabajar y acompaña a quienes hoy necesitan una oportunidad.", "clave": "familia" },
+    { "texto": "Que este lunes no comience con miedo, sino con esperanza.", "clave": "esperanza" },
+    { "texto": "Ayúdame a dejar atrás las preocupaciones de ayer y a recibir este nuevo comienzo con alegría.", "clave": "alegría" },
+    { "texto": "Porque no importa cómo terminó la semana pasada, hoy tengo una nueva oportunidad para levantarme, luchar y seguir creyendo.", "clave": "levantarme" },
+    { "texto": "Señor, bendice esta semana, mis caminos y los de cada persona que escucha esta oración.", "clave": "oración" },
+    { "texto": "En el nombre de Jesús, amén.", "clave": "Jesús" }
+  ]
+}

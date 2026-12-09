@@ -1,0 +1,18 @@
+{
+  "titulo": "Aunque todos se alejen, Dios nunca dejará de amarte",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    { "texto": "¿Alguna vez te has preguntado por qué, de repente, todos parecen alejarse de tu vida?", "clave": "alejarse", "hook": true },
+    { "texto": "Personas que prometieron estar siempre contigo… hoy ni siquiera preguntan cómo estás.", "clave": "prometieron" },
+    { "texto": "Y en medio de tanta soledad, te preguntas: «Dios, ¿por qué me dejaste solo?».", "clave": "solo" },
+    { "texto": "Pero escucha esto…", "clave": "escucha" },
+    { "texto": "A veces, Dios permite el silencio a tu alrededor para que puedas escuchar su voz dentro de tu corazón.", "clave": "silencio" },
+    { "texto": "Porque cuando el mundo deja de hablarte, puedes encontrar un momento para acercarte más a Él.", "clave": "acercarte" },
+    { "texto": "No confundas la soledad con el abandono.", "clave": "abandono" },
+    { "texto": "Quizás esta etapa no sea para perder personas, sino para reencontrarte con Dios y contigo mismo.", "clave": "reencontrarte" },
+    { "texto": "Recuerda…", "clave": "recuerda" },
+    { "texto": "Aunque todos se alejen, Dios nunca dejará de amarte.", "clave": "amarte" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

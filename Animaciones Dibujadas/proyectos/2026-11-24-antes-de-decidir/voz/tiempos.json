@@ -1,0 +1,1023 @@
+{
+  "firma": "f3e9e26e79a0",
+  "duracion": 49.09,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "Antes de tomar esa decisión que puede cambiar tu vida… detente un momento y habla con Dios.",
+      "clave": "detente",
+      "inicio": 0,
+      "fin": 5.22
+    },
+    {
+      "n": 2,
+      "texto": "A veces, por miedo a perder una oportunidad, tomamos decisiones apresuradas.",
+      "clave": "apresuradas",
+      "inicio": 5.62,
+      "fin": 9.64
+    },
+    {
+      "n": 3,
+      "texto": "Elegimos caminos sin saber a dónde nos llevarán y después nos preguntamos por qué las cosas salieron mal.",
+      "clave": "caminos",
+      "inicio": 10.06,
+      "fin": 15.42
+    },
+    {
+      "n": 4,
+      "texto": "Pero escucha esto…",
+      "clave": "escucha",
+      "inicio": 15.78,
+      "fin": 16.99
+    },
+    {
+      "n": 5,
+      "texto": "No tomes decisiones importantes sin antes buscar la dirección de Dios.",
+      "clave": "dirección",
+      "inicio": 16.99,
+      "fin": 20.63
+    },
+    {
+      "n": 6,
+      "texto": "Pídele sabiduría para reconocer lo que te conviene, paciencia para esperar y valentía para aceptar lo que no puedes cambiar.",
+      "clave": "sabiduría",
+      "inicio": 21.13,
+      "fin": 27.95
+    },
+    {
+      "n": 7,
+      "texto": "Porque no todo lo que parece bueno para ti necesariamente te dará paz.",
+      "clave": "paz",
+      "inicio": 28.37,
+      "fin": 32.19
+    },
+    {
+      "n": 8,
+      "texto": "Recuerda: una decisión tomada con fe, sabiduría y tranquilidad puede cambiar tu historia.",
+      "clave": "historia",
+      "inicio": 32.61,
+      "fin": 38.21
+    },
+    {
+      "n": 9,
+      "texto": "Antes de dar el próximo paso, ora, reflexiona y confía.",
+      "clave": "confía",
+      "inicio": 38.47,
+      "fin": 42.43
+    },
+    {
+      "n": 10,
+      "texto": "Porque cuando pones tus decisiones en manos de Dios, no tienes que caminar dominado por el miedo.",
+      "clave": "miedo",
+      "inicio": 42.85,
+      "fin": 47.59
+    },
+    {
+      "n": 11,
+      "texto": "Amén.",
+      "clave": "Amén",
+      "inicio": 47.95,
+      "fin": 48.29
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "Antes",
+      "inicio": 0,
+      "fin": 0.28,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 0.28,
+      "fin": 0.46,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "tomar",
+      "inicio": 0.46,
+      "fin": 0.66,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "esa",
+      "inicio": 0.66,
+      "fin": 0.9,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "decisión",
+      "inicio": 0.9,
+      "fin": 1.42,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 1.42,
+      "fin": 1.6,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "puede",
+      "inicio": 1.6,
+      "fin": 1.96,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "cambiar",
+      "inicio": 1.96,
+      "fin": 2.3,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "tu",
+      "inicio": 2.3,
+      "fin": 2.6,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "vida…",
+      "inicio": 2.6,
+      "fin": 2.88,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "detente",
+      "inicio": 3.2,
+      "fin": 3.64,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "un",
+      "inicio": 3.64,
+      "fin": 3.82,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "momento",
+      "inicio": 3.82,
+      "fin": 4.18,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 4.18,
+      "fin": 4.58,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "habla",
+      "inicio": 4.58,
+      "fin": 4.82,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "con",
+      "inicio": 4.82,
+      "fin": 5.02,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Dios.",
+      "inicio": 5.02,
+      "fin": 5.22,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "A",
+      "inicio": 5.62,
+      "fin": 5.78,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "veces,",
+      "inicio": 5.78,
+      "fin": 6.04,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 6.42,
+      "fin": 6.56,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "miedo",
+      "inicio": 6.56,
+      "fin": 6.74,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 6.74,
+      "fin": 6.88,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "perder",
+      "inicio": 6.88,
+      "fin": 7.08,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 7.08,
+      "fin": 7.28,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "oportunidad,",
+      "inicio": 7.28,
+      "fin": 7.82,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "tomamos",
+      "inicio": 8.18,
+      "fin": 8.46,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "decisiones",
+      "inicio": 8.46,
+      "fin": 9.04,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "apresuradas.",
+      "inicio": 9.04,
+      "fin": 9.64,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "Elegimos",
+      "inicio": 10.06,
+      "fin": 10.4,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "caminos",
+      "inicio": 10.4,
+      "fin": 10.84,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "sin",
+      "inicio": 10.84,
+      "fin": 11.1,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "saber",
+      "inicio": 11.1,
+      "fin": 11.38,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 11.38,
+      "fin": 11.52,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "dónde",
+      "inicio": 11.52,
+      "fin": 11.7,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "nos",
+      "inicio": 11.7,
+      "fin": 11.94,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "llevarán",
+      "inicio": 11.94,
+      "fin": 12.4,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 12.4,
+      "fin": 12.78,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "después",
+      "inicio": 12.78,
+      "fin": 13.02,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "nos",
+      "inicio": 13.02,
+      "fin": 13.2,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "preguntamos",
+      "inicio": 13.2,
+      "fin": 13.76,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 13.76,
+      "fin": 14.1,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "qué",
+      "inicio": 14.1,
+      "fin": 14.32,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 14.32,
+      "fin": 14.52,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "cosas",
+      "inicio": 14.52,
+      "fin": 14.76,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "salieron",
+      "inicio": 14.76,
+      "fin": 15.16,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "mal.",
+      "inicio": 15.16,
+      "fin": 15.42,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Pero",
+      "inicio": 15.78,
+      "fin": 15.92,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "escucha",
+      "inicio": 15.92,
+      "fin": 16.32,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "esto…",
+      "inicio": 16.32,
+      "fin": 16.99,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "No",
+      "inicio": 16.99,
+      "fin": 17.11,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "tomes",
+      "inicio": 17.11,
+      "fin": 17.41,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "decisiones",
+      "inicio": 17.41,
+      "fin": 17.93,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "importantes",
+      "inicio": 17.93,
+      "fin": 18.49,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "sin",
+      "inicio": 18.49,
+      "fin": 18.93,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "antes",
+      "inicio": 18.93,
+      "fin": 19.25,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "buscar",
+      "inicio": 19.25,
+      "fin": 19.59,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 19.59,
+      "fin": 19.79,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "dirección",
+      "inicio": 19.79,
+      "fin": 20.21,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 20.21,
+      "fin": 20.39,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Dios.",
+      "inicio": 20.39,
+      "fin": 20.63,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Pídele",
+      "inicio": 21.13,
+      "fin": 21.41,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "sabiduría",
+      "inicio": 21.41,
+      "fin": 22.01,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "para",
+      "inicio": 22.01,
+      "fin": 22.21,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "reconocer",
+      "inicio": 22.21,
+      "fin": 22.81,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 22.81,
+      "fin": 22.93,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 22.93,
+      "fin": 23.03,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 23.03,
+      "fin": 23.13,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "conviene,",
+      "inicio": 23.13,
+      "fin": 23.55,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "paciencia",
+      "inicio": 23.83,
+      "fin": 24.39,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "para",
+      "inicio": 24.39,
+      "fin": 24.65,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "esperar",
+      "inicio": 24.65,
+      "fin": 24.95,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 24.95,
+      "fin": 25.19,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "valentía",
+      "inicio": 25.19,
+      "fin": 26.15,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "para",
+      "inicio": 26.15,
+      "fin": 26.35,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "aceptar",
+      "inicio": 26.35,
+      "fin": 26.81,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 26.81,
+      "fin": 26.93,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 26.93,
+      "fin": 27.05,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 27.05,
+      "fin": 27.27,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "puedes",
+      "inicio": 27.27,
+      "fin": 27.57,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "cambiar.",
+      "inicio": 27.57,
+      "fin": 27.95,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Porque",
+      "inicio": 28.37,
+      "fin": 28.57,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 28.57,
+      "fin": 28.87,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "todo",
+      "inicio": 28.87,
+      "fin": 29.17,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 29.17,
+      "fin": 29.33,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 29.33,
+      "fin": 29.43,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "parece",
+      "inicio": 29.43,
+      "fin": 29.69,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "bueno",
+      "inicio": 29.69,
+      "fin": 29.99,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "para",
+      "inicio": 29.99,
+      "fin": 30.21,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "ti",
+      "inicio": 30.21,
+      "fin": 30.45,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "necesariamente",
+      "inicio": 30.45,
+      "fin": 31.45,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 31.45,
+      "fin": 31.73,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "dará",
+      "inicio": 31.73,
+      "fin": 31.97,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "paz.",
+      "inicio": 31.97,
+      "fin": 32.19,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "Recuerda:",
+      "inicio": 32.61,
+      "fin": 33.11,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 33.47,
+      "fin": 33.65,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "decisión",
+      "inicio": 33.65,
+      "fin": 34.11,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "tomada",
+      "inicio": 34.11,
+      "fin": 34.45,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "con",
+      "inicio": 34.45,
+      "fin": 34.67,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "fe,",
+      "inicio": 34.67,
+      "fin": 34.93,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "sabiduría",
+      "inicio": 35.25,
+      "fin": 35.89,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 35.89,
+      "fin": 36.03,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "tranquilidad",
+      "inicio": 36.03,
+      "fin": 36.67,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "puede",
+      "inicio": 36.67,
+      "fin": 37.13,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "cambiar",
+      "inicio": 37.13,
+      "fin": 37.53,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "tu",
+      "inicio": 37.53,
+      "fin": 37.79,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "historia.",
+      "inicio": 37.79,
+      "fin": 38.21,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "Antes",
+      "inicio": 38.47,
+      "fin": 38.73,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 38.73,
+      "fin": 38.91,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "dar",
+      "inicio": 38.91,
+      "fin": 39.05,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 39.05,
+      "fin": 39.19,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "próximo",
+      "inicio": 39.19,
+      "fin": 39.41,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "paso,",
+      "inicio": 39.41,
+      "fin": 39.83,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "ora,",
+      "inicio": 40.25,
+      "fin": 40.55,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "reflexiona",
+      "inicio": 40.95,
+      "fin": 41.55,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 41.55,
+      "fin": 41.91,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "confía.",
+      "inicio": 41.91,
+      "fin": 42.43,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "Porque",
+      "inicio": 42.85,
+      "fin": 43.01,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "cuando",
+      "inicio": 43.01,
+      "fin": 43.21,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "pones",
+      "inicio": 43.21,
+      "fin": 43.63,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "tus",
+      "inicio": 43.63,
+      "fin": 43.77,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "decisiones",
+      "inicio": 43.77,
+      "fin": 44.39,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 44.39,
+      "fin": 44.49,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "manos",
+      "inicio": 44.49,
+      "fin": 44.71,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 44.71,
+      "fin": 44.89,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "Dios,",
+      "inicio": 44.89,
+      "fin": 45.13,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 45.51,
+      "fin": 45.67,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "tienes",
+      "inicio": 45.67,
+      "fin": 46.13,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 46.13,
+      "fin": 46.21,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "caminar",
+      "inicio": 46.21,
+      "fin": 46.61,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "dominado",
+      "inicio": 46.61,
+      "fin": 47.11,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 47.11,
+      "fin": 47.27,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 47.27,
+      "fin": 47.39,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "miedo.",
+      "inicio": 47.39,
+      "fin": 47.59,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "Amén.",
+      "inicio": 47.95,
+      "fin": 48.29,
+      "frase": 11,
+      "clave": true
+    }
+  ]
+}

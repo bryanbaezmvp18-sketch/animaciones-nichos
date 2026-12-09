@@ -1,0 +1,17 @@
+{
+  "titulo": "Dios vio cómo te trataron",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    { "texto": "¿Sabes qué es lo más triste? Que muchas veces quienes más daño te hicieron… son los que menos saben cuánto sufriste.", "clave": "sufriste", "hook": true },
+    { "texto": "Te quedaste callado, tragaste tus lágrimas y fingiste que todo estaba bien.", "clave": "fingiste" },
+    { "texto": "Pero escucha esto…", "clave": "escucha" },
+    { "texto": "Dios vio cómo te trataron, aunque tú nunca dijiste nada.", "clave": "vio" },
+    { "texto": "Él conoce cada lágrima que derramaste a escondidas y cada noche en la que lloraste en silencio.", "clave": "lágrima" },
+    { "texto": "No necesitas demostrarle a nadie cuánto te lastimaron.", "clave": "demostrarle" },
+    { "texto": "Dios conoce tu corazón y sabe la verdad.", "clave": "corazón" },
+    { "texto": "Así que suelta ese dolor, deja de cargar con lo que te hicieron y permite que Dios sane tus heridas.", "clave": "sane" },
+    { "texto": "Porque lo que otros rompieron en ti, con la ayuda de Dios, puede volver a florecer.", "clave": "florecer" },
+    { "texto": "Amén.", "clave": "Amén" }
+  ]
+}

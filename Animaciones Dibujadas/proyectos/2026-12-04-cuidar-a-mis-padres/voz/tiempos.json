@@ -1,0 +1,1429 @@
+{
+  "firma": "c2ed844a791f",
+  "duracion": 66.83,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "Un día descubrirás que las manos que te cuidaron cuando eras pequeño también necesitan que alguien las cuide.",
+      "clave": "manos",
+      "inicio": 0,
+      "fin": 5.76
+    },
+    {
+      "n": 2,
+      "texto": "Y entonces comprenderás que el tiempo con nuestros padres es uno de los regalos más valiosos de la vida.",
+      "clave": "tiempo",
+      "inicio": 5.96,
+      "fin": 11.55
+    },
+    {
+      "n": 3,
+      "texto": "Señor, hoy quiero pedirte algo desde lo más profundo de mi corazón.",
+      "clave": "corazón",
+      "inicio": 11.88,
+      "fin": 15.81
+    },
+    {
+      "n": 4,
+      "texto": "No permitas que mis padres se vayan de este mundo sin saber cuánto los amo.",
+      "clave": "amo",
+      "inicio": 16.19,
+      "fin": 20.27
+    },
+    {
+      "n": 5,
+      "texto": "Perdóname por las veces que estuve demasiado ocupado para llamarlos, por los abrazos que dejé para después y por los momentos que no supe valorar.",
+      "clave": "abrazos",
+      "inicio": 20.57,
+      "fin": 28.44
+    },
+    {
+      "n": 6,
+      "texto": "Dios mío, bendice sus vidas, cuida su salud y acompáñalos siempre.",
+      "clave": "salud",
+      "inicio": 28.56,
+      "fin": 33.21
+    },
+    {
+      "n": 7,
+      "texto": "Si sus fuerzas comienzan a faltar, dame paciencia para cuidarlos como ellos me cuidaron a mí.",
+      "clave": "paciencia",
+      "inicio": 33.62,
+      "fin": 38.64
+    },
+    {
+      "n": 8,
+      "texto": "Señor, enséñame a demostrarles mi amor mientras todavía tengo la oportunidad.",
+      "clave": "amor",
+      "inicio": 38.92,
+      "fin": 43.3
+    },
+    {
+      "n": 9,
+      "texto": "Que nunca me falte tiempo para escucharlos, abrazarlos y agradecerles todo lo que hicieron por mí.",
+      "clave": "abrazarlos",
+      "inicio": 43.71,
+      "fin": 49.13
+    },
+    {
+      "n": 10,
+      "texto": "Porque algún día extrañaremos esos pequeños momentos que hoy parecen eternos.",
+      "clave": "eternos",
+      "inicio": 49.39,
+      "fin": 53.87
+    },
+    {
+      "n": 11,
+      "texto": "Y si tú todavía tienes a tus padres, no esperes a mañana para decirles cuánto los amas.",
+      "clave": "mañana",
+      "inicio": 54.13,
+      "fin": 59.15
+    },
+    {
+      "n": 12,
+      "texto": "Señor, dame muchos años para cuidar a quienes dedicaron los suyos a cuidarme.",
+      "clave": "años",
+      "inicio": 59.44,
+      "fin": 63.9
+    },
+    {
+      "n": 13,
+      "texto": "En el nombre de Jesús, amén.",
+      "clave": "Jesús",
+      "inicio": 64.21,
+      "fin": 66.03
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "Un",
+      "inicio": 0,
+      "fin": 0.18,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "día",
+      "inicio": 0.18,
+      "fin": 0.42,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "descubrirás",
+      "inicio": 0.66,
+      "fin": 1.28,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 1.28,
+      "fin": 1.4,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 1.4,
+      "fin": 1.54,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "manos",
+      "inicio": 1.54,
+      "fin": 1.82,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "que",
+      "inicio": 1.82,
+      "fin": 2,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 2,
+      "fin": 2.12,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "cuidaron",
+      "inicio": 2.12,
+      "fin": 2.54,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "cuando",
+      "inicio": 2.54,
+      "fin": 2.72,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "eras",
+      "inicio": 2.72,
+      "fin": 3.02,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "pequeño",
+      "inicio": 3.02,
+      "fin": 3.38,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "también",
+      "inicio": 3.38,
+      "fin": 4.12,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "necesitan",
+      "inicio": 4.12,
+      "fin": 4.82,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 4.82,
+      "fin": 4.98,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "alguien",
+      "inicio": 4.98,
+      "fin": 5.22,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 5.22,
+      "fin": 5.42,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "cuide.",
+      "inicio": 5.42,
+      "fin": 5.76,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Y",
+      "inicio": 5.96,
+      "fin": 6.19,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "entonces",
+      "inicio": 6.19,
+      "fin": 6.55,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "comprenderás",
+      "inicio": 6.83,
+      "fin": 7.35,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 7.35,
+      "fin": 7.49,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 7.49,
+      "fin": 7.59,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "tiempo",
+      "inicio": 7.59,
+      "fin": 7.89,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "con",
+      "inicio": 7.89,
+      "fin": 8.09,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "nuestros",
+      "inicio": 8.09,
+      "fin": 8.31,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "padres",
+      "inicio": 8.31,
+      "fin": 8.75,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "es",
+      "inicio": 8.75,
+      "fin": 9.25,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "uno",
+      "inicio": 9.25,
+      "fin": 9.41,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 9.41,
+      "fin": 9.53,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 9.53,
+      "fin": 9.65,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "regalos",
+      "inicio": 9.65,
+      "fin": 10.15,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 10.15,
+      "fin": 10.53,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "valiosos",
+      "inicio": 10.53,
+      "fin": 11.13,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 11.13,
+      "fin": 11.23,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 11.23,
+      "fin": 11.31,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "vida.",
+      "inicio": 11.31,
+      "fin": 11.55,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Señor,",
+      "inicio": 11.88,
+      "fin": 12.2,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "hoy",
+      "inicio": 12.73,
+      "fin": 12.91,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "quiero",
+      "inicio": 12.91,
+      "fin": 13.13,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "pedirte",
+      "inicio": 13.13,
+      "fin": 13.59,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "algo",
+      "inicio": 13.59,
+      "fin": 13.85,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "desde",
+      "inicio": 13.85,
+      "fin": 14.09,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 14.09,
+      "fin": 14.29,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 14.29,
+      "fin": 14.61,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "profundo",
+      "inicio": 14.61,
+      "fin": 15.17,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 15.17,
+      "fin": 15.33,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 15.33,
+      "fin": 15.45,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "corazón.",
+      "inicio": 15.45,
+      "fin": 15.81,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "No",
+      "inicio": 16.19,
+      "fin": 16.41,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "permitas",
+      "inicio": 16.41,
+      "fin": 16.91,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 16.91,
+      "fin": 17.03,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "mis",
+      "inicio": 17.03,
+      "fin": 17.19,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "padres",
+      "inicio": 17.19,
+      "fin": 17.43,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 17.43,
+      "fin": 17.69,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "vayan",
+      "inicio": 17.69,
+      "fin": 17.91,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 17.91,
+      "fin": 18.11,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "este",
+      "inicio": 18.11,
+      "fin": 18.29,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "mundo",
+      "inicio": 18.29,
+      "fin": 18.65,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "sin",
+      "inicio": 18.65,
+      "fin": 19.01,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "saber",
+      "inicio": 19.01,
+      "fin": 19.31,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "cuánto",
+      "inicio": 19.31,
+      "fin": 19.85,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 19.85,
+      "fin": 19.99,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "amo.",
+      "inicio": 19.99,
+      "fin": 20.27,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "Perdóname",
+      "inicio": 20.57,
+      "fin": 21.03,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 21.03,
+      "fin": 21.25,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 21.25,
+      "fin": 21.39,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "veces",
+      "inicio": 21.39,
+      "fin": 21.61,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 21.61,
+      "fin": 21.81,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "estuve",
+      "inicio": 21.81,
+      "fin": 22.07,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "demasiado",
+      "inicio": 22.07,
+      "fin": 22.57,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "ocupado",
+      "inicio": 22.57,
+      "fin": 23.19,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "para",
+      "inicio": 23.19,
+      "fin": 23.41,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "llamarlos,",
+      "inicio": 23.41,
+      "fin": 23.95,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 23.95,
+      "fin": 24.4,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 24.4,
+      "fin": 24.56,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "abrazos",
+      "inicio": 24.56,
+      "fin": 24.98,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "que",
+      "inicio": 24.98,
+      "fin": 25.14,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "dejé",
+      "inicio": 25.14,
+      "fin": 25.44,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "para",
+      "inicio": 25.44,
+      "fin": 25.56,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "después",
+      "inicio": 25.56,
+      "fin": 25.94,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 25.94,
+      "fin": 26.5,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 26.5,
+      "fin": 26.66,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 26.66,
+      "fin": 26.78,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "momentos",
+      "inicio": 26.78,
+      "fin": 27.16,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 27.16,
+      "fin": 27.4,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 27.4,
+      "fin": 27.62,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "supe",
+      "inicio": 27.62,
+      "fin": 27.94,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "valorar.",
+      "inicio": 27.94,
+      "fin": 28.44,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Dios",
+      "inicio": 28.56,
+      "fin": 28.83,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "mío,",
+      "inicio": 28.83,
+      "fin": 29.25,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "bendice",
+      "inicio": 29.65,
+      "fin": 29.99,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "sus",
+      "inicio": 29.99,
+      "fin": 30.21,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "vidas,",
+      "inicio": 30.21,
+      "fin": 30.67,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "cuida",
+      "inicio": 31.05,
+      "fin": 31.31,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "su",
+      "inicio": 31.31,
+      "fin": 31.47,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "salud",
+      "inicio": 31.47,
+      "fin": 31.85,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "y",
+      "inicio": 31.85,
+      "fin": 32.13,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "acompáñalos",
+      "inicio": 32.13,
+      "fin": 32.77,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "siempre.",
+      "inicio": 32.77,
+      "fin": 33.21,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Si",
+      "inicio": 33.62,
+      "fin": 33.72,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "sus",
+      "inicio": 33.72,
+      "fin": 33.92,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "fuerzas",
+      "inicio": 33.92,
+      "fin": 34.2,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "comienzan",
+      "inicio": 34.2,
+      "fin": 34.68,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 34.68,
+      "fin": 34.8,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "faltar,",
+      "inicio": 34.8,
+      "fin": 35.26,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "dame",
+      "inicio": 35.68,
+      "fin": 35.82,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "paciencia",
+      "inicio": 35.82,
+      "fin": 36.4,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "para",
+      "inicio": 36.4,
+      "fin": 36.62,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "cuidarlos",
+      "inicio": 36.62,
+      "fin": 37.16,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "como",
+      "inicio": 37.16,
+      "fin": 37.46,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "ellos",
+      "inicio": 37.46,
+      "fin": 37.78,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "me",
+      "inicio": 37.78,
+      "fin": 37.96,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "cuidaron",
+      "inicio": 37.96,
+      "fin": 38.36,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 38.36,
+      "fin": 38.52,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "mí.",
+      "inicio": 38.52,
+      "fin": 38.64,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Señor,",
+      "inicio": 38.92,
+      "fin": 39.26,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "enséñame",
+      "inicio": 39.84,
+      "fin": 40.4,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 40.4,
+      "fin": 40.52,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "demostrarles",
+      "inicio": 40.52,
+      "fin": 41.1,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 41.1,
+      "fin": 41.24,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "amor",
+      "inicio": 41.24,
+      "fin": 41.52,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "mientras",
+      "inicio": 41.52,
+      "fin": 41.76,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "todavía",
+      "inicio": 41.76,
+      "fin": 42.36,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "tengo",
+      "inicio": 42.36,
+      "fin": 42.68,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 42.68,
+      "fin": 42.82,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "oportunidad.",
+      "inicio": 42.82,
+      "fin": 43.3,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "Que",
+      "inicio": 43.71,
+      "fin": 43.81,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "nunca",
+      "inicio": 43.81,
+      "fin": 44.11,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "me",
+      "inicio": 44.11,
+      "fin": 44.39,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "falte",
+      "inicio": 44.39,
+      "fin": 44.67,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "tiempo",
+      "inicio": 44.67,
+      "fin": 45.03,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "para",
+      "inicio": 45.03,
+      "fin": 45.21,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "escucharlos,",
+      "inicio": 45.21,
+      "fin": 45.89,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "abrazarlos",
+      "inicio": 46.17,
+      "fin": 46.85,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "y",
+      "inicio": 46.85,
+      "fin": 47.13,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "agradecerles",
+      "inicio": 47.13,
+      "fin": 47.81,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "todo",
+      "inicio": 47.81,
+      "fin": 48.15,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 48.15,
+      "fin": 48.35,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 48.35,
+      "fin": 48.45,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "hicieron",
+      "inicio": 48.45,
+      "fin": 48.77,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 48.77,
+      "fin": 48.95,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "mí.",
+      "inicio": 48.95,
+      "fin": 49.13,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "Porque",
+      "inicio": 49.39,
+      "fin": 49.61,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "algún",
+      "inicio": 49.61,
+      "fin": 49.87,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "día",
+      "inicio": 49.87,
+      "fin": 50.15,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "extrañaremos",
+      "inicio": 50.15,
+      "fin": 51.03,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "esos",
+      "inicio": 51.03,
+      "fin": 51.25,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "pequeños",
+      "inicio": 51.25,
+      "fin": 51.93,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "momentos",
+      "inicio": 51.93,
+      "fin": 52.31,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 52.31,
+      "fin": 52.63,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "hoy",
+      "inicio": 52.63,
+      "fin": 52.85,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "parecen",
+      "inicio": 52.85,
+      "fin": 53.25,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "eternos.",
+      "inicio": 53.25,
+      "fin": 53.87,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "Y",
+      "inicio": 54.13,
+      "fin": 54.21,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "si",
+      "inicio": 54.21,
+      "fin": 54.33,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "tú",
+      "inicio": 54.33,
+      "fin": 54.57,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "todavía",
+      "inicio": 54.57,
+      "fin": 54.89,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "tienes",
+      "inicio": 54.89,
+      "fin": 55.29,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 55.29,
+      "fin": 55.45,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "tus",
+      "inicio": 55.45,
+      "fin": 55.57,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "padres,",
+      "inicio": 55.57,
+      "fin": 55.91,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 56.37,
+      "fin": 56.47,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "esperes",
+      "inicio": 56.47,
+      "fin": 56.89,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 56.89,
+      "fin": 56.97,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "mañana",
+      "inicio": 56.97,
+      "fin": 57.27,
+      "frase": 11,
+      "clave": true
+    },
+    {
+      "texto": "para",
+      "inicio": 57.27,
+      "fin": 57.53,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "decirles",
+      "inicio": 57.53,
+      "fin": 58.03,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "cuánto",
+      "inicio": 58.03,
+      "fin": 58.57,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 58.57,
+      "fin": 58.69,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "amas.",
+      "inicio": 58.69,
+      "fin": 59.15,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "Señor,",
+      "inicio": 59.44,
+      "fin": 59.66,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "dame",
+      "inicio": 60.3,
+      "fin": 60.48,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "muchos",
+      "inicio": 60.48,
+      "fin": 60.84,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "años",
+      "inicio": 60.84,
+      "fin": 61.26,
+      "frase": 12,
+      "clave": true
+    },
+    {
+      "texto": "para",
+      "inicio": 61.26,
+      "fin": 61.52,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "cuidar",
+      "inicio": 61.52,
+      "fin": 61.94,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 61.94,
+      "fin": 62.02,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "quienes",
+      "inicio": 62.02,
+      "fin": 62.14,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "dedicaron",
+      "inicio": 62.14,
+      "fin": 62.74,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 62.74,
+      "fin": 62.92,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "suyos",
+      "inicio": 62.92,
+      "fin": 63.34,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 63.34,
+      "fin": 63.44,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "cuidarme.",
+      "inicio": 63.44,
+      "fin": 63.9,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "En",
+      "inicio": 64.21,
+      "fin": 64.35,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 64.35,
+      "fin": 64.47,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "nombre",
+      "inicio": 64.47,
+      "fin": 64.73,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 64.73,
+      "fin": 64.91,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "Jesús,",
+      "inicio": 64.91,
+      "fin": 65.23,
+      "frase": 13,
+      "clave": true
+    },
+    {
+      "texto": "amén.",
+      "inicio": 65.73,
+      "fin": 66.03,
+      "frase": 13,
+      "clave": false
+    }
+  ]
+}

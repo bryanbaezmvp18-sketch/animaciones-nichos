@@ -1,0 +1,820 @@
+{
+  "firma": "23e5f7575bba",
+  "duracion": 36.346,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "¿Y si hoy fuera el último día que pudieras abrazar a alguien de tu familia?",
+      "clave": "abrazar",
+      "inicio": 0,
+      "fin": 3.62
+    },
+    {
+      "n": 2,
+      "texto": "A veces olvidamos lo valioso que es tenerlos a nuestro lado…",
+      "clave": "valioso",
+      "inicio": 3.98,
+      "fin": 6.84
+    },
+    {
+      "n": 3,
+      "texto": "Por eso, hoy quiero hacer esta oración contigo.",
+      "clave": "oración",
+      "inicio": 7.15,
+      "fin": 9.49
+    },
+    {
+      "n": 4,
+      "texto": "Señor, te pido por mi familia y por todas las personas que amo.",
+      "clave": "familia",
+      "inicio": 9.78,
+      "fin": 13.64
+    },
+    {
+      "n": 5,
+      "texto": "Protégelos dondequiera que estén, cuida sus pasos y aléjalos de todo peligro.",
+      "clave": "protégelos",
+      "inicio": 13.99,
+      "fin": 18.71
+    },
+    {
+      "n": 6,
+      "texto": "Dales salud, paz y fuerzas para superar sus dificultades.",
+      "clave": "salud",
+      "inicio": 18.71,
+      "fin": 22.73
+    },
+    {
+      "n": 7,
+      "texto": "Que nunca les falte tu amor ni tu presencia.",
+      "clave": "amor",
+      "inicio": 23.17,
+      "fin": 25.61
+    },
+    {
+      "n": 8,
+      "texto": "Y si algún día no puedo estar cerca para cuidarlos, Señor, te pido que tú los acompañes.",
+      "clave": "acompañes",
+      "inicio": 25.61,
+      "fin": 31.14
+    },
+    {
+      "n": 9,
+      "texto": "Amén.",
+      "clave": "Amén",
+      "inicio": 31.35,
+      "fin": 31.75
+    },
+    {
+      "n": 10,
+      "texto": "Si amas a tu familia, comparte esta oración con alguien especial.",
+      "clave": "comparte",
+      "inicio": 32.01,
+      "fin": 35.03
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "¿Y",
+      "inicio": 0,
+      "fin": 0.16,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "si",
+      "inicio": 0.16,
+      "fin": 0.32,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "hoy",
+      "inicio": 0.32,
+      "fin": 0.46,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "fuera",
+      "inicio": 0.46,
+      "fin": 0.72,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 0.72,
+      "fin": 0.9,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "último",
+      "inicio": 0.9,
+      "fin": 1.36,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "día",
+      "inicio": 1.36,
+      "fin": 1.72,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 1.72,
+      "fin": 1.88,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "pudieras",
+      "inicio": 1.88,
+      "fin": 2.28,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "abrazar",
+      "inicio": 2.28,
+      "fin": 2.66,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "a",
+      "inicio": 2.66,
+      "fin": 2.8,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "alguien",
+      "inicio": 2.8,
+      "fin": 3,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 3,
+      "fin": 3.16,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "tu",
+      "inicio": 3.16,
+      "fin": 3.26,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "familia?",
+      "inicio": 3.26,
+      "fin": 3.62,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "A",
+      "inicio": 3.98,
+      "fin": 4.12,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "veces",
+      "inicio": 4.12,
+      "fin": 4.28,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "olvidamos",
+      "inicio": 4.28,
+      "fin": 4.78,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 4.78,
+      "fin": 5,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "valioso",
+      "inicio": 5,
+      "fin": 5.44,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "que",
+      "inicio": 5.44,
+      "fin": 5.7,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "es",
+      "inicio": 5.7,
+      "fin": 5.86,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "tenerlos",
+      "inicio": 5.86,
+      "fin": 6.22,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 6.22,
+      "fin": 6.32,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "nuestro",
+      "inicio": 6.32,
+      "fin": 6.44,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "lado…",
+      "inicio": 6.44,
+      "fin": 6.84,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Por",
+      "inicio": 7.15,
+      "fin": 7.31,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "eso,",
+      "inicio": 7.31,
+      "fin": 7.53,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "hoy",
+      "inicio": 7.95,
+      "fin": 8.07,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "quiero",
+      "inicio": 8.07,
+      "fin": 8.25,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "hacer",
+      "inicio": 8.25,
+      "fin": 8.47,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "esta",
+      "inicio": 8.47,
+      "fin": 8.71,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "oración",
+      "inicio": 8.71,
+      "fin": 8.99,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "contigo.",
+      "inicio": 8.99,
+      "fin": 9.49,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Señor,",
+      "inicio": 9.78,
+      "fin": 10.12,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 10.44,
+      "fin": 10.66,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "pido",
+      "inicio": 10.66,
+      "fin": 10.88,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 10.88,
+      "fin": 11.08,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 11.08,
+      "fin": 11.2,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "familia",
+      "inicio": 11.2,
+      "fin": 11.7,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "y",
+      "inicio": 11.7,
+      "fin": 12.02,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 12.02,
+      "fin": 12.18,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "todas",
+      "inicio": 12.18,
+      "fin": 12.62,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 12.62,
+      "fin": 12.78,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "personas",
+      "inicio": 12.78,
+      "fin": 13.14,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 13.14,
+      "fin": 13.42,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "amo.",
+      "inicio": 13.42,
+      "fin": 13.64,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "Protégelos",
+      "inicio": 13.99,
+      "fin": 14.55,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "dondequiera",
+      "inicio": 14.55,
+      "fin": 15.11,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 15.11,
+      "fin": 15.31,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "estén,",
+      "inicio": 15.31,
+      "fin": 15.61,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "cuida",
+      "inicio": 15.99,
+      "fin": 16.21,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "sus",
+      "inicio": 16.21,
+      "fin": 16.39,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "pasos",
+      "inicio": 16.39,
+      "fin": 16.89,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 16.89,
+      "fin": 17.19,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "aléjalos",
+      "inicio": 17.19,
+      "fin": 17.69,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 17.69,
+      "fin": 17.85,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "todo",
+      "inicio": 17.85,
+      "fin": 18.17,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "peligro.",
+      "inicio": 18.17,
+      "fin": 18.71,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Dales",
+      "inicio": 18.71,
+      "fin": 19.17,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "salud,",
+      "inicio": 19.17,
+      "fin": 19.61,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "paz",
+      "inicio": 20.09,
+      "fin": 20.37,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 20.37,
+      "fin": 20.77,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "fuerzas",
+      "inicio": 20.77,
+      "fin": 21.23,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "para",
+      "inicio": 21.23,
+      "fin": 21.47,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "superar",
+      "inicio": 21.47,
+      "fin": 21.89,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "sus",
+      "inicio": 21.89,
+      "fin": 22.03,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "dificultades.",
+      "inicio": 22.03,
+      "fin": 22.73,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Que",
+      "inicio": 23.17,
+      "fin": 23.33,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "nunca",
+      "inicio": 23.33,
+      "fin": 23.73,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "les",
+      "inicio": 23.73,
+      "fin": 23.95,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "falte",
+      "inicio": 23.95,
+      "fin": 24.25,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "tu",
+      "inicio": 24.25,
+      "fin": 24.39,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "amor",
+      "inicio": 24.39,
+      "fin": 24.73,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "ni",
+      "inicio": 24.73,
+      "fin": 24.97,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "tu",
+      "inicio": 24.97,
+      "fin": 25.09,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "presencia.",
+      "inicio": 25.09,
+      "fin": 25.61,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Y",
+      "inicio": 25.61,
+      "fin": 26.03,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "si",
+      "inicio": 26.03,
+      "fin": 26.15,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "algún",
+      "inicio": 26.15,
+      "fin": 26.35,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "día",
+      "inicio": 26.35,
+      "fin": 26.59,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 26.59,
+      "fin": 26.85,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "puedo",
+      "inicio": 26.85,
+      "fin": 27.09,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "estar",
+      "inicio": 27.09,
+      "fin": 27.29,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "cerca",
+      "inicio": 27.29,
+      "fin": 27.67,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "para",
+      "inicio": 27.67,
+      "fin": 27.87,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "cuidarlos,",
+      "inicio": 27.87,
+      "fin": 28.45,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "Señor,",
+      "inicio": 28.77,
+      "fin": 29.03,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 29.48,
+      "fin": 29.6,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "pido",
+      "inicio": 29.6,
+      "fin": 29.86,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 29.86,
+      "fin": 30,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "tú",
+      "inicio": 30,
+      "fin": 30.26,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 30.26,
+      "fin": 30.4,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "acompañes.",
+      "inicio": 30.4,
+      "fin": 31.14,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "Amén.",
+      "inicio": 31.35,
+      "fin": 31.75,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "Si",
+      "inicio": 32.01,
+      "fin": 32.21,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "amas",
+      "inicio": 32.21,
+      "fin": 32.47,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 32.47,
+      "fin": 32.55,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "tu",
+      "inicio": 32.55,
+      "fin": 32.63,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "familia,",
+      "inicio": 32.63,
+      "fin": 33.01,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "comparte",
+      "inicio": 33.43,
+      "fin": 33.73,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "esta",
+      "inicio": 33.73,
+      "fin": 33.93,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "oración",
+      "inicio": 33.93,
+      "fin": 34.27,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "con",
+      "inicio": 34.27,
+      "fin": 34.49,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "alguien",
+      "inicio": 34.49,
+      "fin": 34.73,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "especial.",
+      "inicio": 34.73,
+      "fin": 35.03,
+      "frase": 10,
+      "clave": false
+    }
+  ]
+}
