@@ -22,3 +22,6 @@ audio elevenlabs/
 **/proyectos/**/sonidos/*.wav
 **/ejemplo*/**/voz/*.wav
 **/ejemplo*/**/sonidos/*.wav
+
+# copias para enviar al creador
+entrega/
