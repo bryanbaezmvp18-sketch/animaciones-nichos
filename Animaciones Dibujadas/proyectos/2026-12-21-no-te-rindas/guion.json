@@ -1,0 +1,45 @@
+{
+  "titulo": "Espera, no te rindas todavía",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    {
+      "texto": "¡Espera!",
+      "clave": "Espera",
+      "hook": true
+    },
+    {
+      "texto": "No te rindas todavía.",
+      "clave": "rindas",
+      "hook": true
+    },
+    {
+      "texto": "Tal vez esta oración llegó a ti justo cuando más la necesitabas.",
+      "clave": "necesitabas"
+    },
+    {
+      "texto": "Señor, hoy pongo en tus manos a esa persona que sonríe por fuera, pero llora en silencio.",
+      "clave": "silencio"
+    },
+    {
+      "texto": "Tú conoces sus batallas, sus preocupaciones y las noches en las que ha sentido que no puede más.",
+      "clave": "batallas"
+    },
+    {
+      "texto": "Dale fuerzas cuando quiera rendirse, paz cuando su mente no encuentre descanso y esperanza cuando todo parezca perdido.",
+      "clave": "esperanza"
+    },
+    {
+      "texto": "Recuérdale que no está sola, porque Tú caminas a su lado.",
+      "clave": "sola"
+    },
+    {
+      "texto": "En el nombre de Jesús, amén.",
+      "clave": "amén"
+    }
+  ],
+  "musica": {
+    "db": -15
+  },
+  "subtitulosEstilo": "color"
+}

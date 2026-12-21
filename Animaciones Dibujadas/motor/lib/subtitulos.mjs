@@ -81,8 +81,9 @@ function caja(g, s, u) {
   g.restore();
 }
 
-export function dibujarSubtitulos(g, t, bs, modo = "arriba") {
+export function dibujarSubtitulos(g, t, bs, modo = "arriba", estilo = "casa") {
   if (modo === "no") return;
+  if (estilo === "color") return subtitulosColor(g, t, bs, modo);
   const b = bs.find((x) => t >= x.inicio && t < x.fin);
   if (!b) return;
   const sitio = colocar(g, b, modo);
@@ -102,6 +103,79 @@ export function dibujarSubtitulos(g, t, bs, modo = "arriba") {
     g.shadowColor = "rgba(0,0,0,0.55)"; g.shadowBlur = 14; g.shadowOffsetY = 2;
     g.fillStyle = dicha ? E.dicha : E.tinta;
     g.fillText(w.texto, s.x + (s.w - ancho) / 2, s.y + E.linea / 2);
+  });
+  g.restore();
+}
+
+// ── Estilo «color» (guion.json: "subtitulosEstilo": "color") ─────────────────────────────────────────────────────────
+// Letra gruesa con contorno oscuro y brillo. La palabra que suena se enciende con el color de su bloque (cada bloque
+// tiene el suyo: oro, rosa, celeste, lila, menta, coral) y crece un poco; las ya dichas quedan en blanco cálido. La
+// palabra clave lleva un degradado que va cambiando de color, con su resplandor.
+const PALETA = [
+  ["#FFE27A", "#FFB21E"], ["#FF9CCB", "#FF4F9A"], ["#8FE3FF", "#2FA8FF"],
+  ["#D6B8FF", "#9A5CFF"], ["#9CFFD2", "#25D08C"], ["#FFB59A", "#FF6A3D"],
+];
+const ARCO = ["#FFD84A", "#FF8A3D", "#FF5FA2", "#B57BFF", "#4FC3FF", "#5FF0B0"];
+const CE = { tam: 78, linea: 92, hueco: 20 };
+function colocarColor(g, b, modo) {
+  if (b.sitioC) return b.sitioC;
+  g.font = `800 ${CE.tam}px Figtree`;
+  const anchos = b.palabras.map((w) => g.measureText(w.texto).width);
+  const lineas = [[]]; let usado = 0;
+  b.palabras.forEach((w, i) => {
+    const extra = (lineas[lineas.length - 1].length ? CE.hueco : 0) + anchos[i];
+    if (usado + extra > E.ancho + 40 && lineas[lineas.length - 1].length) { lineas.push([]); usado = 0; }
+    usado += (lineas[lineas.length - 1].length ? CE.hueco : 0) + anchos[i];
+    lineas[lineas.length - 1].push(i);
+  });
+  const arriba = modo === "abajo" ? E.abajo : E.arriba, sitio = [];
+  lineas.forEach((l, j) => {
+    const total = l.reduce((s, i, k) => s + anchos[i] + (k ? CE.hueco : 0), 0);
+    let x = 540 - total / 2;
+    for (const i of l) { sitio[i] = { x, w: anchos[i], y: arriba + j * CE.linea }; x += anchos[i] + CE.hueco; }
+  });
+  return (b.sitioC = sitio);
+}
+function subtitulosColor(g, t, bs, modo) {
+  const bi = bs.findIndex((x) => t >= x.inicio && t < x.fin);
+  if (bi < 0) return;
+  const b = bs[bi], sitio = colocarColor(g, b, modo), [c1, c2] = PALETA[bi % PALETA.length];
+  g.save();
+  g.setTransform(1, 0, 0, 1, 0, 0);
+  g.globalCompositeOperation = "source-over";
+  g.textBaseline = "middle"; g.lineJoin = "round";
+  // el bloque entra subiendo un poco y sale desvaneciéndose
+  const sube = 18 * (1 - salir(tramo(t, b.inicio, b.inicio + 0.18))), sale = 1 - tramo(t, b.fin - 0.12, b.fin);
+  b.palabras.forEach((w, i) => {
+    const ap = w.inicio - E.anticipo, u = tramo(t, ap, ap + 0.12);
+    if (u <= 0) return;
+    const s = sitio[i], sig = b.palabras[i + 1], activa = !(sig && t >= sig.inicio - E.anticipo) && t < w.fin + 0.25;
+    const pop = activa ? 1 + 0.14 * Math.sin(Math.PI * Math.min(1, tramo(t, ap, ap + 0.28))) + 0.04 : 1;
+    const esc = (0.55 + 0.45 * rebote(u)) * pop;
+    const cx = s.x + s.w / 2, cy = s.y + CE.linea / 2 + sube;
+    g.save();
+    g.globalAlpha = Math.min(1, u * 1.5) * sale;
+    g.translate(cx, cy); g.scale(esc, esc); g.rotate(activa ? -0.025 : 0);
+    g.font = `800 ${CE.tam}px Figtree`;
+    const x0 = -s.w / 2;
+    // contorno y sombra
+    g.shadowColor = "rgba(0,0,0,0.6)"; g.shadowBlur = 18; g.shadowOffsetY = 4;
+    g.strokeStyle = "rgba(20,12,30,0.92)"; g.lineWidth = 14; g.strokeText(w.texto, x0, 0);
+    g.shadowColor = "rgba(0,0,0,0)"; g.shadowBlur = 0; g.shadowOffsetY = 0;
+    let relleno;
+    if (w.clave) {
+      // degradado que corre por los colores del arco
+      const fase = t * 0.9, gr = g.createLinearGradient(x0, -CE.tam / 2, x0 + s.w, CE.tam / 2);
+      for (let k = 0; k <= 3; k++) { const q = (fase + k / 3) % 1, idx = Math.floor(q * ARCO.length); gr.addColorStop(k / 3, ARCO[idx]); }
+      relleno = gr;
+      g.shadowColor = ARCO[Math.floor((fase * ARCO.length)) % ARCO.length]; g.shadowBlur = 34;
+    } else if (activa) {
+      const gr = g.createLinearGradient(0, -CE.tam / 2, 0, CE.tam / 2); gr.addColorStop(0, c1); gr.addColorStop(1, c2);
+      relleno = gr; g.shadowColor = c2; g.shadowBlur = 28;
+    } else relleno = "#FFF8EC";
+    g.fillStyle = relleno; g.fillText(w.texto, x0, 0);
+    if (w.clave || activa) { g.shadowBlur = 0; g.globalAlpha *= 0.35; g.fillStyle = "#ffffff"; g.save(); g.beginPath(); g.rect(x0 - 10, -CE.tam, s.w + 20, CE.tam * 0.55); g.clip(); g.fillText(w.texto, x0, 0); g.restore(); }
+    g.restore();
   });
   g.restore();
 }

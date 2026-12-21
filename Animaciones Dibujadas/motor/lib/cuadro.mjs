@@ -13,8 +13,8 @@ export function preparar(proy) {
   const aparte = nuevo(), otra = nuevo(), tmp = nuevo(), tmp2 = nuevo();
   const subA = [nuevo(), nuevo(), nuevo()], subB = [nuevo(), nuevo(), nuevo()];
   const subs = bloques(proy.v.palabras, proy.duracion);
-  const modo = proy.guion.subtitulos || "arriba";
-  return { lienzo, g, aparte, otra, tmp, tmp2, subA, subB, subs, modo };
+  const modo = proy.guion.subtitulos || "arriba", estilo = proy.guion.subtitulosEstilo || "casa";
+  return { lienzo, g, aparte, otra, tmp, tmp2, subA, subB, subs, modo, estilo };
 }
 
 export function planoEn(proy, t) {
@@ -126,7 +126,7 @@ export function dibujar(proy, est, t, opciones = {}) {
     planoMovido(proy.planos[tr.i - 1], est.aparte.getContext("2d"), t, est);
     planoMovido(proy.planos[tr.i], est.otra.getContext("2d"), t, est, est.subB);
     componer(est, est.aparte, est.otra, tr.tipo, tr.u);
-    if (opciones.subtitulos !== false) dibujarSubtitulos(est.g, t, est.subs, est.modo);
+    if (opciones.subtitulos !== false) dibujarSubtitulos(est.g, t, est.subs, est.modo, est.estilo);
     return est.lienzo;
   }
   planoMovido(p, est.g, t, est);
@@ -137,7 +137,7 @@ export function dibujar(proy, est, t, opciones = {}) {
     // lo de antes encima, apagándose
     est.g.globalAlpha = 1 - k; est.g.drawImage(est.aparte, 0, 0); est.g.globalAlpha = 1;
   }
-  if (opciones.subtitulos !== false) dibujarSubtitulos(est.g, t, est.subs, est.modo);
+  if (opciones.subtitulos !== false) dibujarSubtitulos(est.g, t, est.subs, est.modo, est.estilo);
   return est.lienzo;
 }
 
