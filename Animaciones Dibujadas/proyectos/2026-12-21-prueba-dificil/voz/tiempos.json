@@ -1,0 +1,666 @@
+{
+  "firma": "8e09ff4bac0e",
+  "duracion": 32.53,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "¡Detente un segundo!",
+      "clave": "Detente",
+      "inicio": 0.06,
+      "fin": 0.99
+    },
+    {
+      "n": 2,
+      "texto": "Antes de seguir luchando en silencio, escucha esta oración.",
+      "clave": "oración",
+      "inicio": 1.26,
+      "fin": 4.32
+    },
+    {
+      "n": 3,
+      "texto": "Padre celestial, hoy te pido por la persona que está pasando por una prueba difícil.",
+      "clave": "prueba",
+      "inicio": 4.56,
+      "fin": 8.71
+    },
+    {
+      "n": 4,
+      "texto": "Quizás tiene deudas, problemas familiares o un corazón lleno de tristeza.",
+      "clave": "tristeza",
+      "inicio": 8.97,
+      "fin": 13.33
+    },
+    {
+      "n": 5,
+      "texto": "Señor, donde haya angustia, lleva tu paz.",
+      "clave": "paz",
+      "inicio": 13.58,
+      "fin": 16.45
+    },
+    {
+      "n": 6,
+      "texto": "Donde haya puertas cerradas, abre caminos conforme a tu voluntad.",
+      "clave": "caminos",
+      "inicio": 16.69,
+      "fin": 20.21
+    },
+    {
+      "n": 7,
+      "texto": "Donde falten fuerzas, renueva su espíritu.",
+      "clave": "fuerzas",
+      "inicio": 20.44,
+      "fin": 22.97
+    },
+    {
+      "n": 8,
+      "texto": "Que nunca olvide que una temporada difícil no significa una vida derrotada.",
+      "clave": "derrotada",
+      "inicio": 23.19,
+      "fin": 27.32
+    },
+    {
+      "n": 9,
+      "texto": "Ayúdale a confiar, incluso cuando todavía no vea la respuesta.",
+      "clave": "confiar",
+      "inicio": 27.55,
+      "fin": 31.15
+    },
+    {
+      "n": 10,
+      "texto": "Amén.",
+      "clave": "Amén",
+      "inicio": 31.4,
+      "fin": 31.73
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "¡Detente",
+      "inicio": 0.06,
+      "fin": 0.459,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "un",
+      "inicio": 0.459,
+      "fin": 0.591,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "segundo!",
+      "inicio": 0.591,
+      "fin": 0.99,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Antes",
+      "inicio": 1.26,
+      "fin": 1.55,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 1.55,
+      "fin": 1.695,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "seguir",
+      "inicio": 1.695,
+      "fin": 1.985,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "luchando",
+      "inicio": 1.985,
+      "fin": 2.42,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 2.42,
+      "fin": 2.565,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "silencio,",
+      "inicio": 2.565,
+      "fin": 3,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "escucha",
+      "inicio": 3.21,
+      "fin": 3.626,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "esta",
+      "inicio": 3.626,
+      "fin": 3.904,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "oración.",
+      "inicio": 3.904,
+      "fin": 4.32,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "Padre",
+      "inicio": 4.56,
+      "fin": 4.884,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "celestial,",
+      "inicio": 4.884,
+      "fin": 5.37,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "hoy",
+      "inicio": 5.63,
+      "fin": 5.764,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 5.764,
+      "fin": 5.898,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "pido",
+      "inicio": 5.898,
+      "fin": 6.166,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 6.166,
+      "fin": 6.3,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 6.3,
+      "fin": 6.433,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "persona",
+      "inicio": 6.433,
+      "fin": 6.835,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 6.835,
+      "fin": 6.969,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "está",
+      "inicio": 6.969,
+      "fin": 7.237,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "pasando",
+      "inicio": 7.237,
+      "fin": 7.639,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 7.639,
+      "fin": 7.773,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 7.773,
+      "fin": 8.04,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "prueba",
+      "inicio": 8.04,
+      "fin": 8.308,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "difícil.",
+      "inicio": 8.308,
+      "fin": 8.71,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Quizás",
+      "inicio": 8.97,
+      "fin": 9.393,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "tiene",
+      "inicio": 9.393,
+      "fin": 9.817,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "deudas,",
+      "inicio": 9.817,
+      "fin": 10.24,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "problemas",
+      "inicio": 10.44,
+      "fin": 10.856,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "familiares",
+      "inicio": 10.856,
+      "fin": 11.411,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "o",
+      "inicio": 11.411,
+      "fin": 11.55,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 11.79,
+      "fin": 11.944,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "corazón",
+      "inicio": 11.944,
+      "fin": 12.406,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "lleno",
+      "inicio": 12.406,
+      "fin": 12.714,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 12.714,
+      "fin": 12.868,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "tristeza.",
+      "inicio": 12.868,
+      "fin": 13.33,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "Señor,",
+      "inicio": 13.58,
+      "fin": 13.99,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "donde",
+      "inicio": 14.26,
+      "fin": 14.589,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "haya",
+      "inicio": 14.589,
+      "fin": 14.917,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "angustia,",
+      "inicio": 14.917,
+      "fin": 15.41,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "lleva",
+      "inicio": 15.61,
+      "fin": 16.03,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "tu",
+      "inicio": 16.03,
+      "fin": 16.24,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "paz.",
+      "inicio": 16.24,
+      "fin": 16.45,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "Donde",
+      "inicio": 16.69,
+      "fin": 16.999,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "haya",
+      "inicio": 16.999,
+      "fin": 17.308,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "puertas",
+      "inicio": 17.308,
+      "fin": 17.617,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "cerradas,",
+      "inicio": 17.617,
+      "fin": 18.08,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "abre",
+      "inicio": 18.31,
+      "fin": 18.553,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "caminos",
+      "inicio": 18.553,
+      "fin": 18.916,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "conforme",
+      "inicio": 18.916,
+      "fin": 19.28,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 19.37,
+      "fin": 19.538,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "tu",
+      "inicio": 19.538,
+      "fin": 19.706,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "voluntad.",
+      "inicio": 19.706,
+      "fin": 20.21,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "Donde",
+      "inicio": 20.44,
+      "fin": 20.72,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "falten",
+      "inicio": 20.72,
+      "fin": 21,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "fuerzas,",
+      "inicio": 21.08,
+      "fin": 21.52,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "renueva",
+      "inicio": 21.77,
+      "fin": 22.22,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "su",
+      "inicio": 22.22,
+      "fin": 22.37,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "espíritu.",
+      "inicio": 22.37,
+      "fin": 22.97,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Que",
+      "inicio": 23.19,
+      "fin": 23.332,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "nunca",
+      "inicio": 23.332,
+      "fin": 23.617,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "olvide",
+      "inicio": 23.617,
+      "fin": 24.044,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 24.044,
+      "fin": 24.187,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 24.187,
+      "fin": 24.472,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "temporada",
+      "inicio": 24.472,
+      "fin": 25.041,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "difícil",
+      "inicio": 25.041,
+      "fin": 25.469,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 25.469,
+      "fin": 25.611,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "significa",
+      "inicio": 25.611,
+      "fin": 26.181,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 26.181,
+      "fin": 26.466,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "vida",
+      "inicio": 26.466,
+      "fin": 26.75,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "derrotada.",
+      "inicio": 26.75,
+      "fin": 27.32,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "Ayúdale",
+      "inicio": 27.55,
+      "fin": 28.087,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 28.087,
+      "fin": 28.221,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "confiar,",
+      "inicio": 28.221,
+      "fin": 28.49,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "incluso",
+      "inicio": 28.78,
+      "fin": 29.224,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "cuando",
+      "inicio": 29.224,
+      "fin": 29.521,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "todavía",
+      "inicio": 29.521,
+      "fin": 30.113,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 30.113,
+      "fin": 30.261,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "vea",
+      "inicio": 30.261,
+      "fin": 30.558,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 30.558,
+      "fin": 30.706,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "respuesta.",
+      "inicio": 30.706,
+      "fin": 31.15,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "Amén.",
+      "inicio": 31.4,
+      "fin": 31.73,
+      "frase": 10,
+      "clave": true
+    }
+  ]
+}

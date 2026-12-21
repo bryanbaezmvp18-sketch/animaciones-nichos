@@ -1,0 +1,53 @@
+{
+  "titulo": "Detente un segundo: escucha esta oración",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    {
+      "texto": "¡Detente un segundo!",
+      "clave": "Detente",
+      "hook": true
+    },
+    {
+      "texto": "Antes de seguir luchando en silencio, escucha esta oración.",
+      "clave": "oración",
+      "hook": true
+    },
+    {
+      "texto": "Padre celestial, hoy te pido por la persona que está pasando por una prueba difícil.",
+      "clave": "prueba"
+    },
+    {
+      "texto": "Quizás tiene deudas, problemas familiares o un corazón lleno de tristeza.",
+      "clave": "tristeza"
+    },
+    {
+      "texto": "Señor, donde haya angustia, lleva tu paz.",
+      "clave": "paz"
+    },
+    {
+      "texto": "Donde haya puertas cerradas, abre caminos conforme a tu voluntad.",
+      "clave": "caminos"
+    },
+    {
+      "texto": "Donde falten fuerzas, renueva su espíritu.",
+      "clave": "fuerzas"
+    },
+    {
+      "texto": "Que nunca olvide que una temporada difícil no significa una vida derrotada.",
+      "clave": "derrotada"
+    },
+    {
+      "texto": "Ayúdale a confiar, incluso cuando todavía no vea la respuesta.",
+      "clave": "confiar"
+    },
+    {
+      "texto": "Amén.",
+      "clave": "Amén"
+    }
+  ],
+  "musica": {
+    "db": -15
+  },
+  "subtitulosEstilo": "color"
+}

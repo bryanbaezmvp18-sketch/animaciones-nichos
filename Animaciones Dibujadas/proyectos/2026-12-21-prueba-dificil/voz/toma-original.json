@@ -1,0 +1,434 @@
+{
+  "firma": "8e09ff4bac0e",
+  "proveedor": "audio-del-creador",
+  "ajustes": {
+    "id": "htFfPSZGJwjBv1CL0aMD",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1
+  },
+  "palabras": [
+    {
+      "texto": "¡Detente",
+      "inicio": 0.07,
+      "fin": 0.469
+    },
+    {
+      "texto": "un",
+      "inicio": 0.469,
+      "fin": 0.601
+    },
+    {
+      "texto": "segundo!",
+      "inicio": 0.601,
+      "fin": 1
+    },
+    {
+      "texto": "Antes",
+      "inicio": 1.55,
+      "fin": 1.84
+    },
+    {
+      "texto": "de",
+      "inicio": 1.84,
+      "fin": 1.985
+    },
+    {
+      "texto": "seguir",
+      "inicio": 1.985,
+      "fin": 2.275
+    },
+    {
+      "texto": "luchando",
+      "inicio": 2.275,
+      "fin": 2.71
+    },
+    {
+      "texto": "en",
+      "inicio": 2.71,
+      "fin": 2.855
+    },
+    {
+      "texto": "silencio,",
+      "inicio": 2.855,
+      "fin": 3.29
+    },
+    {
+      "texto": "escucha",
+      "inicio": 3.5,
+      "fin": 3.916
+    },
+    {
+      "texto": "esta",
+      "inicio": 3.916,
+      "fin": 4.194
+    },
+    {
+      "texto": "oración.",
+      "inicio": 4.194,
+      "fin": 4.61
+    },
+    {
+      "texto": "Padre",
+      "inicio": 5.32,
+      "fin": 5.644
+    },
+    {
+      "texto": "celestial,",
+      "inicio": 5.644,
+      "fin": 6.13
+    },
+    {
+      "texto": "hoy",
+      "inicio": 6.68,
+      "fin": 6.814
+    },
+    {
+      "texto": "te",
+      "inicio": 6.814,
+      "fin": 6.948
+    },
+    {
+      "texto": "pido",
+      "inicio": 6.948,
+      "fin": 7.216
+    },
+    {
+      "texto": "por",
+      "inicio": 7.216,
+      "fin": 7.35
+    },
+    {
+      "texto": "la",
+      "inicio": 7.35,
+      "fin": 7.483
+    },
+    {
+      "texto": "persona",
+      "inicio": 7.483,
+      "fin": 7.885
+    },
+    {
+      "texto": "que",
+      "inicio": 7.885,
+      "fin": 8.019
+    },
+    {
+      "texto": "está",
+      "inicio": 8.019,
+      "fin": 8.287
+    },
+    {
+      "texto": "pasando",
+      "inicio": 8.287,
+      "fin": 8.689
+    },
+    {
+      "texto": "por",
+      "inicio": 8.689,
+      "fin": 8.823
+    },
+    {
+      "texto": "una",
+      "inicio": 8.823,
+      "fin": 9.09
+    },
+    {
+      "texto": "prueba",
+      "inicio": 9.09,
+      "fin": 9.358
+    },
+    {
+      "texto": "difícil.",
+      "inicio": 9.358,
+      "fin": 9.76
+    },
+    {
+      "texto": "Quizás",
+      "inicio": 10.36,
+      "fin": 10.783
+    },
+    {
+      "texto": "tiene",
+      "inicio": 10.783,
+      "fin": 11.207
+    },
+    {
+      "texto": "deudas,",
+      "inicio": 11.207,
+      "fin": 11.63
+    },
+    {
+      "texto": "problemas",
+      "inicio": 11.83,
+      "fin": 12.246
+    },
+    {
+      "texto": "familiares",
+      "inicio": 12.246,
+      "fin": 12.801
+    },
+    {
+      "texto": "o",
+      "inicio": 12.801,
+      "fin": 12.94
+    },
+    {
+      "texto": "un",
+      "inicio": 13.18,
+      "fin": 13.334
+    },
+    {
+      "texto": "corazón",
+      "inicio": 13.334,
+      "fin": 13.796
+    },
+    {
+      "texto": "lleno",
+      "inicio": 13.796,
+      "fin": 14.104
+    },
+    {
+      "texto": "de",
+      "inicio": 14.104,
+      "fin": 14.258
+    },
+    {
+      "texto": "tristeza.",
+      "inicio": 14.258,
+      "fin": 14.72
+    },
+    {
+      "texto": "Señor,",
+      "inicio": 15.35,
+      "fin": 15.76
+    },
+    {
+      "texto": "donde",
+      "inicio": 16.13,
+      "fin": 16.459
+    },
+    {
+      "texto": "haya",
+      "inicio": 16.459,
+      "fin": 16.787
+    },
+    {
+      "texto": "angustia,",
+      "inicio": 16.787,
+      "fin": 17.28
+    },
+    {
+      "texto": "lleva",
+      "inicio": 17.48,
+      "fin": 17.9
+    },
+    {
+      "texto": "tu",
+      "inicio": 17.9,
+      "fin": 18.11
+    },
+    {
+      "texto": "paz.",
+      "inicio": 18.11,
+      "fin": 18.32
+    },
+    {
+      "texto": "Donde",
+      "inicio": 18.82,
+      "fin": 19.129
+    },
+    {
+      "texto": "haya",
+      "inicio": 19.129,
+      "fin": 19.438
+    },
+    {
+      "texto": "puertas",
+      "inicio": 19.438,
+      "fin": 19.747
+    },
+    {
+      "texto": "cerradas,",
+      "inicio": 19.747,
+      "fin": 20.21
+    },
+    {
+      "texto": "abre",
+      "inicio": 20.44,
+      "fin": 20.683
+    },
+    {
+      "texto": "caminos",
+      "inicio": 20.683,
+      "fin": 21.046
+    },
+    {
+      "texto": "conforme",
+      "inicio": 21.046,
+      "fin": 21.41
+    },
+    {
+      "texto": "a",
+      "inicio": 21.5,
+      "fin": 21.668
+    },
+    {
+      "texto": "tu",
+      "inicio": 21.668,
+      "fin": 21.836
+    },
+    {
+      "texto": "voluntad.",
+      "inicio": 21.836,
+      "fin": 22.34
+    },
+    {
+      "texto": "Donde",
+      "inicio": 22.88,
+      "fin": 23.16
+    },
+    {
+      "texto": "falten",
+      "inicio": 23.16,
+      "fin": 23.44
+    },
+    {
+      "texto": "fuerzas,",
+      "inicio": 23.52,
+      "fin": 23.96
+    },
+    {
+      "texto": "renueva",
+      "inicio": 24.21,
+      "fin": 24.66
+    },
+    {
+      "texto": "su",
+      "inicio": 24.66,
+      "fin": 24.81
+    },
+    {
+      "texto": "espíritu.",
+      "inicio": 24.81,
+      "fin": 25.41
+    },
+    {
+      "texto": "Que",
+      "inicio": 25.87,
+      "fin": 26.012
+    },
+    {
+      "texto": "nunca",
+      "inicio": 26.012,
+      "fin": 26.297
+    },
+    {
+      "texto": "olvide",
+      "inicio": 26.297,
+      "fin": 26.724
+    },
+    {
+      "texto": "que",
+      "inicio": 26.724,
+      "fin": 26.867
+    },
+    {
+      "texto": "una",
+      "inicio": 26.867,
+      "fin": 27.152
+    },
+    {
+      "texto": "temporada",
+      "inicio": 27.152,
+      "fin": 27.721
+    },
+    {
+      "texto": "difícil",
+      "inicio": 27.721,
+      "fin": 28.149
+    },
+    {
+      "texto": "no",
+      "inicio": 28.149,
+      "fin": 28.291
+    },
+    {
+      "texto": "significa",
+      "inicio": 28.291,
+      "fin": 28.861
+    },
+    {
+      "texto": "una",
+      "inicio": 28.861,
+      "fin": 29.146
+    },
+    {
+      "texto": "vida",
+      "inicio": 29.146,
+      "fin": 29.43
+    },
+    {
+      "texto": "derrotada.",
+      "inicio": 29.43,
+      "fin": 30
+    },
+    {
+      "texto": "Ayúdale",
+      "inicio": 30.43,
+      "fin": 30.967
+    },
+    {
+      "texto": "a",
+      "inicio": 30.967,
+      "fin": 31.101
+    },
+    {
+      "texto": "confiar,",
+      "inicio": 31.101,
+      "fin": 31.37
+    },
+    {
+      "texto": "incluso",
+      "inicio": 31.66,
+      "fin": 32.104
+    },
+    {
+      "texto": "cuando",
+      "inicio": 32.104,
+      "fin": 32.401
+    },
+    {
+      "texto": "todavía",
+      "inicio": 32.401,
+      "fin": 32.993
+    },
+    {
+      "texto": "no",
+      "inicio": 32.993,
+      "fin": 33.141
+    },
+    {
+      "texto": "vea",
+      "inicio": 33.141,
+      "fin": 33.438
+    },
+    {
+      "texto": "la",
+      "inicio": 33.438,
+      "fin": 33.586
+    },
+    {
+      "texto": "respuesta.",
+      "inicio": 33.586,
+      "fin": 34.03
+    },
+    {
+      "texto": "Amén.",
+      "inicio": 34.56,
+      "fin": 34.89
+    }
+  ]
+}
