@@ -44,3 +44,4 @@
 - Los sabios, la estrella y el rey Herodes, Parte 2 de Navidad (2026-12-09)
 - ¡Espera! No te rindas todavía (2026-12-21)
 - Detente un segundo: oración por quien pasa una prueba difícil (2026-12-21)
+- Oración de Navidad por los corazones tristes (2026-12-22)

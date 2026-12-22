@@ -1,0 +1,89 @@
+{
+  "titulo": "Oración de Navidad por los corazones tristes",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "frases": [
+    {
+      "texto": "Señor, en esta Navidad, antes de pedirte regalos o bendiciones, quiero pedirte por aquellas personas que hoy tienen el corazón lleno de tristeza.",
+      "clave": "tristeza",
+      "hook": true
+    },
+    {
+      "texto": "Por quienes tienen una silla vacía en su mesa, por quienes extrañan a alguien que ya no está,",
+      "clave": "silla"
+    },
+    {
+      "texto": "por quienes están enfermos y por quienes no tienen nada que ofrecerles a sus hijos.",
+      "clave": "hijos"
+    },
+    {
+      "texto": "Padre amado, visita esos hogares donde faltan las sonrisas, donde las preocupaciones son más grandes que las celebraciones.",
+      "clave": "hogares"
+    },
+    {
+      "texto": "Y a esas personas que hoy lloran en silencio, abrázalas con tu infinito amor.",
+      "clave": "abrázalas"
+    },
+    {
+      "texto": "Amén.",
+      "clave": "Amén"
+    },
+    {
+      "texto": "Hoy quiero recordarte algo…",
+      "clave": "recordarte"
+    },
+    {
+      "texto": "La Navidad no se trata de tener la mesa más llena, el regalo más costoso o la casa mejor decorada.",
+      "clave": "regalo"
+    },
+    {
+      "texto": "La Navidad nos recuerda el nacimiento de Jesús, quien vino al mundo para traer luz y esperanza.",
+      "clave": "Jesús"
+    },
+    {
+      "texto": "Quizás este año fue difícil para ti.",
+      "clave": "difícil"
+    },
+    {
+      "texto": "Quizás perdiste a alguien, enfrentaste una enfermedad o estás luchando con problemas que nadie conoce.",
+      "clave": "perdiste"
+    },
+    {
+      "texto": "Pero recuerda lo que dice la palabra de Dios:",
+      "clave": "palabra"
+    },
+    {
+      "texto": "“Porque os ha nacido hoy, en la ciudad de David, un Salvador, que es CRISTO el Señor”.",
+      "clave": "Salvador"
+    },
+    {
+      "texto": "Lucas 2:11.",
+      "clave": "Lucas",
+      "dicho": "Lucas dos once."
+    },
+    {
+      "texto": "Que esta Navidad no te falte lo más importante: la paz de Dios en tu corazón.",
+      "clave": "paz"
+    },
+    {
+      "texto": "Y aunque hoy tengas motivos para llorar, que también encuentres una pequeña razón para volver a sonreír.",
+      "clave": "sonreír"
+    },
+    {
+      "texto": "Porque el regalo más hermoso de la Navidad no está debajo de un árbol…",
+      "clave": "regalo"
+    },
+    {
+      "texto": "Está en el amor de Dios, que nunca nos abandona.",
+      "clave": "amor"
+    },
+    {
+      "texto": "Amén.",
+      "clave": "Amén"
+    }
+  ],
+  "musica": {
+    "db": -15
+  },
+  "subtitulosEstilo": "color"
+}

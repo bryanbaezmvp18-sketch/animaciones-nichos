@@ -1,0 +1,1209 @@
+{
+  "firma": "78d85c981da3",
+  "proveedor": "audio-del-creador",
+  "ajustes": {
+    "id": "htFfPSZGJwjBv1CL0aMD",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1
+  },
+  "palabras": [
+    {
+      "texto": "Señor,",
+      "inicio": 0.05,
+      "fin": 0.48
+    },
+    {
+      "texto": "en",
+      "inicio": 0.99,
+      "fin": 1.123
+    },
+    {
+      "texto": "esta",
+      "inicio": 1.123,
+      "fin": 1.39
+    },
+    {
+      "texto": "Navidad,",
+      "inicio": 1.39,
+      "fin": 1.79
+    },
+    {
+      "texto": "antes",
+      "inicio": 2.25,
+      "fin": 2.561
+    },
+    {
+      "texto": "de",
+      "inicio": 2.561,
+      "fin": 2.717
+    },
+    {
+      "texto": "pedirte",
+      "inicio": 2.717,
+      "fin": 3.184
+    },
+    {
+      "texto": "regalos",
+      "inicio": 3.184,
+      "fin": 3.651
+    },
+    {
+      "texto": "o",
+      "inicio": 3.651,
+      "fin": 3.807
+    },
+    {
+      "texto": "bendiciones,",
+      "inicio": 3.807,
+      "fin": 4.43
+    },
+    {
+      "texto": "quiero",
+      "inicio": 4.9,
+      "fin": 5.323
+    },
+    {
+      "texto": "pedirte",
+      "inicio": 5.323,
+      "fin": 5.747
+    },
+    {
+      "texto": "por",
+      "inicio": 5.747,
+      "fin": 5.888
+    },
+    {
+      "texto": "aquellas",
+      "inicio": 5.888,
+      "fin": 6.311
+    },
+    {
+      "texto": "personas",
+      "inicio": 6.311,
+      "fin": 6.734
+    },
+    {
+      "texto": "que",
+      "inicio": 6.734,
+      "fin": 6.876
+    },
+    {
+      "texto": "hoy",
+      "inicio": 6.876,
+      "fin": 7.017
+    },
+    {
+      "texto": "tienen",
+      "inicio": 7.017,
+      "fin": 7.299
+    },
+    {
+      "texto": "el",
+      "inicio": 7.299,
+      "fin": 7.44
+    },
+    {
+      "texto": "corazón",
+      "inicio": 7.44,
+      "fin": 7.863
+    },
+    {
+      "texto": "lleno",
+      "inicio": 7.863,
+      "fin": 8.146
+    },
+    {
+      "texto": "de",
+      "inicio": 8.146,
+      "fin": 8.287
+    },
+    {
+      "texto": "tristeza.",
+      "inicio": 8.287,
+      "fin": 8.71
+    },
+    {
+      "texto": "Por",
+      "inicio": 9.16,
+      "fin": 9.282
+    },
+    {
+      "texto": "quienes",
+      "inicio": 9.282,
+      "fin": 9.649
+    },
+    {
+      "texto": "tienen",
+      "inicio": 9.649,
+      "fin": 9.894
+    },
+    {
+      "texto": "una",
+      "inicio": 9.894,
+      "fin": 10.139
+    },
+    {
+      "texto": "silla",
+      "inicio": 10.139,
+      "fin": 10.384
+    },
+    {
+      "texto": "vacía",
+      "inicio": 10.384,
+      "fin": 10.751
+    },
+    {
+      "texto": "en",
+      "inicio": 10.751,
+      "fin": 10.873
+    },
+    {
+      "texto": "su",
+      "inicio": 10.873,
+      "fin": 10.995
+    },
+    {
+      "texto": "mesa,",
+      "inicio": 10.995,
+      "fin": 11.24
+    },
+    {
+      "texto": "por",
+      "inicio": 11.68,
+      "fin": 11.806
+    },
+    {
+      "texto": "quienes",
+      "inicio": 11.806,
+      "fin": 12.182
+    },
+    {
+      "texto": "extrañan",
+      "inicio": 12.182,
+      "fin": 12.559
+    },
+    {
+      "texto": "a",
+      "inicio": 12.559,
+      "fin": 12.685
+    },
+    {
+      "texto": "alguien",
+      "inicio": 12.685,
+      "fin": 13.062
+    },
+    {
+      "texto": "que",
+      "inicio": 13.062,
+      "fin": 13.187
+    },
+    {
+      "texto": "ya",
+      "inicio": 13.187,
+      "fin": 13.313
+    },
+    {
+      "texto": "no",
+      "inicio": 13.313,
+      "fin": 13.439
+    },
+    {
+      "texto": "está,",
+      "inicio": 13.439,
+      "fin": 13.69
+    },
+    {
+      "texto": "por",
+      "inicio": 14.16,
+      "fin": 14.285
+    },
+    {
+      "texto": "quienes",
+      "inicio": 14.285,
+      "fin": 14.66
+    },
+    {
+      "texto": "están",
+      "inicio": 14.66,
+      "fin": 14.91
+    },
+    {
+      "texto": "enfermos",
+      "inicio": 14.99,
+      "fin": 15.42
+    },
+    {
+      "texto": "y",
+      "inicio": 15.76,
+      "fin": 15.894
+    },
+    {
+      "texto": "por",
+      "inicio": 15.894,
+      "fin": 16.027
+    },
+    {
+      "texto": "quienes",
+      "inicio": 16.027,
+      "fin": 16.428
+    },
+    {
+      "texto": "no",
+      "inicio": 16.428,
+      "fin": 16.562
+    },
+    {
+      "texto": "tienen",
+      "inicio": 16.562,
+      "fin": 16.829
+    },
+    {
+      "texto": "nada",
+      "inicio": 16.829,
+      "fin": 17.097
+    },
+    {
+      "texto": "que",
+      "inicio": 17.097,
+      "fin": 17.231
+    },
+    {
+      "texto": "ofrecerles",
+      "inicio": 17.231,
+      "fin": 17.765
+    },
+    {
+      "texto": "a",
+      "inicio": 17.765,
+      "fin": 17.899
+    },
+    {
+      "texto": "sus",
+      "inicio": 17.899,
+      "fin": 18.033
+    },
+    {
+      "texto": "hijos.",
+      "inicio": 18.033,
+      "fin": 18.3
+    },
+    {
+      "texto": "Padre",
+      "inicio": 18.88,
+      "fin": 19.128
+    },
+    {
+      "texto": "amado,",
+      "inicio": 19.128,
+      "fin": 19.5
+    },
+    {
+      "texto": "visita",
+      "inicio": 19.83,
+      "fin": 20.247
+    },
+    {
+      "texto": "esos",
+      "inicio": 20.247,
+      "fin": 20.525
+    },
+    {
+      "texto": "hogares",
+      "inicio": 20.525,
+      "fin": 20.942
+    },
+    {
+      "texto": "donde",
+      "inicio": 20.942,
+      "fin": 21.22
+    },
+    {
+      "texto": "faltan",
+      "inicio": 21.3,
+      "fin": 21.62
+    },
+    {
+      "texto": "las",
+      "inicio": 21.62,
+      "fin": 21.78
+    },
+    {
+      "texto": "sonrisas,",
+      "inicio": 21.78,
+      "fin": 22.26
+    },
+    {
+      "texto": "donde",
+      "inicio": 22.66,
+      "fin": 22.944
+    },
+    {
+      "texto": "las",
+      "inicio": 22.944,
+      "fin": 23.086
+    },
+    {
+      "texto": "preocupaciones",
+      "inicio": 23.086,
+      "fin": 23.938
+    },
+    {
+      "texto": "son",
+      "inicio": 23.938,
+      "fin": 24.08
+    },
+    {
+      "texto": "más",
+      "inicio": 24.08,
+      "fin": 24.222
+    },
+    {
+      "texto": "grandes",
+      "inicio": 24.222,
+      "fin": 24.506
+    },
+    {
+      "texto": "que",
+      "inicio": 24.506,
+      "fin": 24.648
+    },
+    {
+      "texto": "las",
+      "inicio": 24.648,
+      "fin": 24.79
+    },
+    {
+      "texto": "celebraciones.",
+      "inicio": 24.79,
+      "fin": 25.5
+    },
+    {
+      "texto": "Y",
+      "inicio": 25.91,
+      "fin": 26.056
+    },
+    {
+      "texto": "a",
+      "inicio": 26.056,
+      "fin": 26.202
+    },
+    {
+      "texto": "esas",
+      "inicio": 26.202,
+      "fin": 26.494
+    },
+    {
+      "texto": "personas",
+      "inicio": 26.494,
+      "fin": 26.932
+    },
+    {
+      "texto": "que",
+      "inicio": 26.932,
+      "fin": 27.078
+    },
+    {
+      "texto": "hoy",
+      "inicio": 27.078,
+      "fin": 27.224
+    },
+    {
+      "texto": "lloran",
+      "inicio": 27.224,
+      "fin": 27.516
+    },
+    {
+      "texto": "en",
+      "inicio": 27.516,
+      "fin": 27.662
+    },
+    {
+      "texto": "silencio,",
+      "inicio": 27.662,
+      "fin": 28.1
+    },
+    {
+      "texto": "abrázalas",
+      "inicio": 28.44,
+      "fin": 29.007
+    },
+    {
+      "texto": "con",
+      "inicio": 29.007,
+      "fin": 29.148
+    },
+    {
+      "texto": "tu",
+      "inicio": 29.148,
+      "fin": 29.29
+    },
+    {
+      "texto": "infinito",
+      "inicio": 29.29,
+      "fin": 29.857
+    },
+    {
+      "texto": "amor.",
+      "inicio": 29.857,
+      "fin": 30.14
+    },
+    {
+      "texto": "Amén.",
+      "inicio": 30.69,
+      "fin": 31
+    },
+    {
+      "texto": "Hoy",
+      "inicio": 32.13,
+      "fin": 32.257
+    },
+    {
+      "texto": "quiero",
+      "inicio": 32.257,
+      "fin": 32.638
+    },
+    {
+      "texto": "recordarte",
+      "inicio": 32.638,
+      "fin": 33.146
+    },
+    {
+      "texto": "algo…",
+      "inicio": 33.146,
+      "fin": 33.4
+    },
+    {
+      "texto": "La",
+      "inicio": 34,
+      "fin": 34.148
+    },
+    {
+      "texto": "Navidad",
+      "inicio": 34.148,
+      "fin": 34.59
+    },
+    {
+      "texto": "no",
+      "inicio": 34.67,
+      "fin": 34.828
+    },
+    {
+      "texto": "se",
+      "inicio": 34.828,
+      "fin": 34.985
+    },
+    {
+      "texto": "trata",
+      "inicio": 34.985,
+      "fin": 35.301
+    },
+    {
+      "texto": "de",
+      "inicio": 35.301,
+      "fin": 35.458
+    },
+    {
+      "texto": "tener",
+      "inicio": 35.458,
+      "fin": 35.774
+    },
+    {
+      "texto": "la",
+      "inicio": 35.774,
+      "fin": 35.932
+    },
+    {
+      "texto": "mesa",
+      "inicio": 35.932,
+      "fin": 36.247
+    },
+    {
+      "texto": "más",
+      "inicio": 36.247,
+      "fin": 36.405
+    },
+    {
+      "texto": "llena,",
+      "inicio": 36.405,
+      "fin": 36.72
+    },
+    {
+      "texto": "el",
+      "inicio": 36.97,
+      "fin": 37.121
+    },
+    {
+      "texto": "regalo",
+      "inicio": 37.121,
+      "fin": 37.574
+    },
+    {
+      "texto": "más",
+      "inicio": 37.574,
+      "fin": 37.726
+    },
+    {
+      "texto": "costoso",
+      "inicio": 37.726,
+      "fin": 38.179
+    },
+    {
+      "texto": "o",
+      "inicio": 38.179,
+      "fin": 38.33
+    },
+    {
+      "texto": "la",
+      "inicio": 38.33,
+      "fin": 38.481
+    },
+    {
+      "texto": "casa",
+      "inicio": 38.481,
+      "fin": 38.783
+    },
+    {
+      "texto": "mejor",
+      "inicio": 38.783,
+      "fin": 39.086
+    },
+    {
+      "texto": "decorada.",
+      "inicio": 39.086,
+      "fin": 39.69
+    },
+    {
+      "texto": "La",
+      "inicio": 40.13,
+      "fin": 40.283
+    },
+    {
+      "texto": "Navidad",
+      "inicio": 40.283,
+      "fin": 40.743
+    },
+    {
+      "texto": "nos",
+      "inicio": 40.743,
+      "fin": 40.896
+    },
+    {
+      "texto": "recuerda",
+      "inicio": 40.896,
+      "fin": 41.355
+    },
+    {
+      "texto": "el",
+      "inicio": 41.355,
+      "fin": 41.508
+    },
+    {
+      "texto": "nacimiento",
+      "inicio": 41.508,
+      "fin": 42.121
+    },
+    {
+      "texto": "de",
+      "inicio": 42.121,
+      "fin": 42.274
+    },
+    {
+      "texto": "Jesús,",
+      "inicio": 42.274,
+      "fin": 42.58
+    },
+    {
+      "texto": "quien",
+      "inicio": 42.89,
+      "fin": 43.174
+    },
+    {
+      "texto": "vino",
+      "inicio": 43.174,
+      "fin": 43.457
+    },
+    {
+      "texto": "al",
+      "inicio": 43.457,
+      "fin": 43.599
+    },
+    {
+      "texto": "mundo",
+      "inicio": 43.599,
+      "fin": 43.882
+    },
+    {
+      "texto": "para",
+      "inicio": 43.882,
+      "fin": 44.166
+    },
+    {
+      "texto": "traer",
+      "inicio": 44.166,
+      "fin": 44.449
+    },
+    {
+      "texto": "luz",
+      "inicio": 44.449,
+      "fin": 44.591
+    },
+    {
+      "texto": "y",
+      "inicio": 44.591,
+      "fin": 44.733
+    },
+    {
+      "texto": "esperanza.",
+      "inicio": 44.733,
+      "fin": 45.3
+    },
+    {
+      "texto": "Quizás",
+      "inicio": 45.8,
+      "fin": 46.08
+    },
+    {
+      "texto": "este",
+      "inicio": 46.08,
+      "fin": 46.36
+    },
+    {
+      "texto": "año",
+      "inicio": 46.36,
+      "fin": 46.64
+    },
+    {
+      "texto": "fue",
+      "inicio": 46.64,
+      "fin": 46.78
+    },
+    {
+      "texto": "difícil",
+      "inicio": 46.78,
+      "fin": 47.2
+    },
+    {
+      "texto": "para",
+      "inicio": 47.2,
+      "fin": 47.48
+    },
+    {
+      "texto": "ti.",
+      "inicio": 47.48,
+      "fin": 47.62
+    },
+    {
+      "texto": "Quizás",
+      "inicio": 47.96,
+      "fin": 48.238
+    },
+    {
+      "texto": "perdiste",
+      "inicio": 48.238,
+      "fin": 48.654
+    },
+    {
+      "texto": "a",
+      "inicio": 48.654,
+      "fin": 48.793
+    },
+    {
+      "texto": "alguien,",
+      "inicio": 48.793,
+      "fin": 49.21
+    },
+    {
+      "texto": "enfrentaste",
+      "inicio": 49.34,
+      "fin": 49.84
+    },
+    {
+      "texto": "una",
+      "inicio": 49.84,
+      "fin": 50.09
+    },
+    {
+      "texto": "enfermedad",
+      "inicio": 50.09,
+      "fin": 50.59
+    },
+    {
+      "texto": "o",
+      "inicio": 50.84,
+      "fin": 50.987
+    },
+    {
+      "texto": "estás",
+      "inicio": 50.987,
+      "fin": 51.281
+    },
+    {
+      "texto": "luchando",
+      "inicio": 51.281,
+      "fin": 51.721
+    },
+    {
+      "texto": "con",
+      "inicio": 51.721,
+      "fin": 51.868
+    },
+    {
+      "texto": "problemas",
+      "inicio": 51.868,
+      "fin": 52.309
+    },
+    {
+      "texto": "que",
+      "inicio": 52.309,
+      "fin": 52.456
+    },
+    {
+      "texto": "nadie",
+      "inicio": 52.456,
+      "fin": 52.749
+    },
+    {
+      "texto": "conoce.",
+      "inicio": 52.749,
+      "fin": 53.19
+    },
+    {
+      "texto": "Pero",
+      "inicio": 53.6,
+      "fin": 53.88
+    },
+    {
+      "texto": "recuerda",
+      "inicio": 53.88,
+      "fin": 54.3
+    },
+    {
+      "texto": "lo",
+      "inicio": 54.3,
+      "fin": 54.44
+    },
+    {
+      "texto": "que",
+      "inicio": 54.44,
+      "fin": 54.58
+    },
+    {
+      "texto": "dice",
+      "inicio": 54.58,
+      "fin": 54.86
+    },
+    {
+      "texto": "la",
+      "inicio": 54.86,
+      "fin": 55
+    },
+    {
+      "texto": "palabra",
+      "inicio": 55,
+      "fin": 55.42
+    },
+    {
+      "texto": "de",
+      "inicio": 55.42,
+      "fin": 55.56
+    },
+    {
+      "texto": "Dios:",
+      "inicio": 55.56,
+      "fin": 55.7
+    },
+    {
+      "texto": "“Porque",
+      "inicio": 56.21,
+      "fin": 56.558
+    },
+    {
+      "texto": "os",
+      "inicio": 56.558,
+      "fin": 56.731
+    },
+    {
+      "texto": "ha",
+      "inicio": 56.731,
+      "fin": 56.905
+    },
+    {
+      "texto": "nacido",
+      "inicio": 56.905,
+      "fin": 57.426
+    },
+    {
+      "texto": "hoy,",
+      "inicio": 57.426,
+      "fin": 57.6
+    },
+    {
+      "texto": "en",
+      "inicio": 57.83,
+      "fin": 57.983
+    },
+    {
+      "texto": "la",
+      "inicio": 57.983,
+      "fin": 58.136
+    },
+    {
+      "texto": "ciudad",
+      "inicio": 58.136,
+      "fin": 58.441
+    },
+    {
+      "texto": "de",
+      "inicio": 58.441,
+      "fin": 58.594
+    },
+    {
+      "texto": "David,",
+      "inicio": 58.594,
+      "fin": 58.9
+    },
+    {
+      "texto": "un",
+      "inicio": 59.17,
+      "fin": 59.355
+    },
+    {
+      "texto": "Salvador,",
+      "inicio": 59.355,
+      "fin": 59.91
+    },
+    {
+      "texto": "que",
+      "inicio": 60.22,
+      "fin": 60.38
+    },
+    {
+      "texto": "es",
+      "inicio": 60.38,
+      "fin": 60.54
+    },
+    {
+      "texto": "CRISTO",
+      "inicio": 60.64,
+      "fin": 61.016
+    },
+    {
+      "texto": "el",
+      "inicio": 61.016,
+      "fin": 61.204
+    },
+    {
+      "texto": "Señor”.",
+      "inicio": 61.204,
+      "fin": 61.58
+    },
+    {
+      "texto": "Lucas",
+      "inicio": 62.01,
+      "fin": 62.518
+    },
+    {
+      "texto": "dos",
+      "inicio": 62.518,
+      "fin": 62.772
+    },
+    {
+      "texto": "once.",
+      "inicio": 62.772,
+      "fin": 63.28
+    },
+    {
+      "texto": "Que",
+      "inicio": 63.81,
+      "fin": 63.96
+    },
+    {
+      "texto": "esta",
+      "inicio": 63.96,
+      "fin": 64.26
+    },
+    {
+      "texto": "Navidad",
+      "inicio": 64.26,
+      "fin": 64.71
+    },
+    {
+      "texto": "no",
+      "inicio": 64.71,
+      "fin": 64.86
+    },
+    {
+      "texto": "te",
+      "inicio": 64.86,
+      "fin": 65.01
+    },
+    {
+      "texto": "falte",
+      "inicio": 65.01,
+      "fin": 65.31
+    },
+    {
+      "texto": "lo",
+      "inicio": 65.31,
+      "fin": 65.46
+    },
+    {
+      "texto": "más",
+      "inicio": 65.46,
+      "fin": 65.61
+    },
+    {
+      "texto": "importante:",
+      "inicio": 65.61,
+      "fin": 66.21
+    },
+    {
+      "texto": "la",
+      "inicio": 66.21,
+      "fin": 66.36
+    },
+    {
+      "texto": "paz",
+      "inicio": 67.178,
+      "fin": 67.326
+    },
+    {
+      "texto": "de",
+      "inicio": 67.326,
+      "fin": 67.473
+    },
+    {
+      "texto": "Dios",
+      "inicio": 67.473,
+      "fin": 67.621
+    },
+    {
+      "texto": "en",
+      "inicio": 67.621,
+      "fin": 67.769
+    },
+    {
+      "texto": "tu",
+      "inicio": 67.769,
+      "fin": 67.917
+    },
+    {
+      "texto": "corazón.",
+      "inicio": 67.917,
+      "fin": 68.36
+    },
+    {
+      "texto": "Y",
+      "inicio": 68.78,
+      "fin": 68.916
+    },
+    {
+      "texto": "aunque",
+      "inicio": 68.916,
+      "fin": 69.188
+    },
+    {
+      "texto": "hoy",
+      "inicio": 69.188,
+      "fin": 69.325
+    },
+    {
+      "texto": "tengas",
+      "inicio": 69.325,
+      "fin": 69.597
+    },
+    {
+      "texto": "motivos",
+      "inicio": 69.597,
+      "fin": 70.005
+    },
+    {
+      "texto": "para",
+      "inicio": 70.005,
+      "fin": 70.278
+    },
+    {
+      "texto": "llorar,",
+      "inicio": 70.278,
+      "fin": 70.55
+    },
+    {
+      "texto": "que",
+      "inicio": 70.87,
+      "fin": 71.002
+    },
+    {
+      "texto": "también",
+      "inicio": 71.002,
+      "fin": 71.267
+    },
+    {
+      "texto": "encuentres",
+      "inicio": 71.267,
+      "fin": 71.665
+    },
+    {
+      "texto": "una",
+      "inicio": 71.665,
+      "fin": 71.93
+    },
+    {
+      "texto": "pequeña",
+      "inicio": 72.24,
+      "fin": 72.648
+    },
+    {
+      "texto": "razón",
+      "inicio": 72.648,
+      "fin": 72.921
+    },
+    {
+      "texto": "para",
+      "inicio": 72.921,
+      "fin": 73.193
+    },
+    {
+      "texto": "volver",
+      "inicio": 73.193,
+      "fin": 73.465
+    },
+    {
+      "texto": "a",
+      "inicio": 73.465,
+      "fin": 73.602
+    },
+    {
+      "texto": "sonreír.",
+      "inicio": 73.602,
+      "fin": 74.01
+    },
+    {
+      "texto": "Porque",
+      "inicio": 74.4,
+      "fin": 74.677
+    },
+    {
+      "texto": "el",
+      "inicio": 74.677,
+      "fin": 74.816
+    },
+    {
+      "texto": "regalo",
+      "inicio": 74.816,
+      "fin": 75.232
+    },
+    {
+      "texto": "más",
+      "inicio": 75.232,
+      "fin": 75.371
+    },
+    {
+      "texto": "hermoso",
+      "inicio": 75.371,
+      "fin": 75.787
+    },
+    {
+      "texto": "de",
+      "inicio": 75.787,
+      "fin": 75.925
+    },
+    {
+      "texto": "la",
+      "inicio": 75.925,
+      "fin": 76.064
+    },
+    {
+      "texto": "Navidad",
+      "inicio": 76.064,
+      "fin": 76.48
+    },
+    {
+      "texto": "no",
+      "inicio": 76.6,
+      "fin": 76.734
+    },
+    {
+      "texto": "está",
+      "inicio": 76.734,
+      "fin": 77.002
+    },
+    {
+      "texto": "debajo",
+      "inicio": 77.002,
+      "fin": 77.404
+    },
+    {
+      "texto": "de",
+      "inicio": 77.404,
+      "fin": 77.538
+    },
+    {
+      "texto": "un",
+      "inicio": 77.538,
+      "fin": 77.672
+    },
+    {
+      "texto": "árbol…",
+      "inicio": 77.672,
+      "fin": 77.94
+    },
+    {
+      "texto": "Está",
+      "inicio": 78.28,
+      "fin": 78.635
+    },
+    {
+      "texto": "en",
+      "inicio": 78.635,
+      "fin": 78.812
+    },
+    {
+      "texto": "el",
+      "inicio": 78.812,
+      "fin": 78.99
+    },
+    {
+      "texto": "amor",
+      "inicio": 78.99,
+      "fin": 79.345
+    },
+    {
+      "texto": "de",
+      "inicio": 79.345,
+      "fin": 79.522
+    },
+    {
+      "texto": "Dios,",
+      "inicio": 79.522,
+      "fin": 79.7
+    },
+    {
+      "texto": "que",
+      "inicio": 80,
+      "fin": 80.15
+    },
+    {
+      "texto": "nunca",
+      "inicio": 80.15,
+      "fin": 80.45
+    },
+    {
+      "texto": "nos",
+      "inicio": 80.45,
+      "fin": 80.6
+    },
+    {
+      "texto": "abandona.",
+      "inicio": 80.6,
+      "fin": 81.2
+    },
+    {
+      "texto": "Amén.",
+      "inicio": 81.72,
+      "fin": 82.07
+    }
+  ]
+}
