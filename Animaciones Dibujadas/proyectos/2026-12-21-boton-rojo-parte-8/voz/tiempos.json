@@ -1,0 +1,995 @@
+{
+  "firma": "4b2769df6fc4",
+  "duracion": 38.11,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "¡Presioné el botón azul… y el tiempo se detuvo!",
+      "clave": "tiempo",
+      "inicio": 0,
+      "fin": 2.772
+    },
+    {
+      "n": 2,
+      "texto": "La horda quedó congelada en el aire.",
+      "clave": "horda",
+      "inicio": 2.845,
+      "fin": 4.77
+    },
+    {
+      "n": 3,
+      "texto": "Y en mi mano apareció una espada de luz.",
+      "clave": "espada",
+      "inicio": 4.783,
+      "fin": 7.061
+    },
+    {
+      "n": 4,
+      "texto": "¡Corrí hacia ellos como un rayo!",
+      "clave": "rayo",
+      "inicio": 7.114,
+      "fin": 8.74
+    },
+    {
+      "n": 5,
+      "texto": "Cada golpe los convertía en píxeles.",
+      "clave": "golpe",
+      "inicio": 8.74,
+      "fin": 10.692
+    },
+    {
+      "n": 6,
+      "texto": "Pero mi doble… no estaba congelado.",
+      "clave": "doble",
+      "inicio": 10.732,
+      "fin": 12.673
+    },
+    {
+      "n": 7,
+      "texto": "—Yo también tengo un botón —dijo.",
+      "clave": "botón",
+      "inicio": 12.721,
+      "fin": 14.407
+    },
+    {
+      "n": 8,
+      "texto": "¡Y se volvió gigante!",
+      "clave": "gigante",
+      "inicio": 14.407,
+      "fin": 15.748
+    },
+    {
+      "n": 9,
+      "texto": "Su puño aplastó un edificio entero.",
+      "clave": "puño",
+      "inicio": 15.812,
+      "fin": 17.872
+    },
+    {
+      "n": 10,
+      "texto": "Esquivé el golpe, subí corriendo por su brazo…",
+      "clave": "brazo",
+      "inicio": 17.884,
+      "fin": 20.204
+    },
+    {
+      "n": 11,
+      "texto": "salté hasta su cara… ¡y rompí su botón rojo!",
+      "clave": "salté",
+      "inicio": 20.284,
+      "fin": 22.911
+    },
+    {
+      "n": 12,
+      "texto": "El gigante estalló en mil pedazos.",
+      "clave": "estalló",
+      "inicio": 22.954,
+      "fin": 25.067
+    },
+    {
+      "n": 13,
+      "texto": "Y de la luz salieron todos los que habían desaparecido.",
+      "clave": "luz",
+      "inicio": 25.095,
+      "fin": 27.803
+    },
+    {
+      "n": 14,
+      "texto": "La gente. El perro. El viejo.",
+      "clave": "perro",
+      "inicio": 27.837,
+      "fin": 29.556
+    },
+    {
+      "n": 15,
+      "texto": "Y al final… mi madre.",
+      "clave": "madre",
+      "inicio": 29.585,
+      "fin": 30.77
+    },
+    {
+      "n": 16,
+      "texto": "—Sabía que lo lograrías.",
+      "clave": "lograrías",
+      "inicio": 30.869,
+      "fin": 32.362
+    },
+    {
+      "n": 17,
+      "texto": "Corrí a abrazarla.",
+      "clave": "abrazarla",
+      "inicio": 32.406,
+      "fin": 33.446
+    },
+    {
+      "n": 18,
+      "texto": "Pero en el cielo apareció un mensaje…",
+      "clave": "cielo",
+      "inicio": 33.448,
+      "fin": 35.29
+    },
+    {
+      "n": 19,
+      "texto": "«Jugador dos… se ha conectado.»",
+      "clave": "dos",
+      "inicio": 35.332,
+      "fin": 37.31
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "¡Presioné",
+      "inicio": 0,
+      "fin": 0.44,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 0.48,
+      "fin": 0.56,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "botón",
+      "inicio": 0.64,
+      "fin": 0.8,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "azul…",
+      "inicio": 0.92,
+      "fin": 1.366,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "y",
+      "inicio": 1.372,
+      "fin": 1.412,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 1.492,
+      "fin": 1.572,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "tiempo",
+      "inicio": 1.652,
+      "fin": 2.052,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "se",
+      "inicio": 2.132,
+      "fin": 2.212,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "detuvo!",
+      "inicio": 2.292,
+      "fin": 2.772,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "La",
+      "inicio": 2.845,
+      "fin": 2.925,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "horda",
+      "inicio": 3.005,
+      "fin": 3.245,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "quedó",
+      "inicio": 3.285,
+      "fin": 3.565,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "congelada",
+      "inicio": 3.685,
+      "fin": 4.205,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "en",
+      "inicio": 4.245,
+      "fin": 4.285,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 4.365,
+      "fin": 4.405,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "aire.",
+      "inicio": 4.445,
+      "fin": 4.77,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "Y",
+      "inicio": 4.783,
+      "fin": 4.823,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 4.903,
+      "fin": 4.943,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 4.983,
+      "fin": 5.063,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "mano",
+      "inicio": 5.143,
+      "fin": 5.383,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "apareció",
+      "inicio": 5.463,
+      "fin": 5.943,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 6.023,
+      "fin": 6.103,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "espada",
+      "inicio": 6.223,
+      "fin": 6.583,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 6.623,
+      "fin": 6.663,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "luz.",
+      "inicio": 6.743,
+      "fin": 7.061,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "¡Corrí",
+      "inicio": 7.114,
+      "fin": 7.381,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "hacia",
+      "inicio": 7.461,
+      "fin": 7.621,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "ellos",
+      "inicio": 7.701,
+      "fin": 7.861,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "como",
+      "inicio": 7.941,
+      "fin": 8.101,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 8.181,
+      "fin": 8.261,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "rayo!",
+      "inicio": 8.341,
+      "fin": 8.74,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "Cada",
+      "inicio": 8.74,
+      "fin": 8.964,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "golpe",
+      "inicio": 9.044,
+      "fin": 9.364,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "los",
+      "inicio": 9.444,
+      "fin": 9.524,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "convertía",
+      "inicio": 9.684,
+      "fin": 9.924,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 10.004,
+      "fin": 10.084,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "píxeles.",
+      "inicio": 10.124,
+      "fin": 10.692,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "Pero",
+      "inicio": 10.732,
+      "fin": 10.852,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 10.932,
+      "fin": 11.012,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "doble…",
+      "inicio": 11.119,
+      "fin": 11.445,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "no",
+      "inicio": 11.574,
+      "fin": 11.654,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "estaba",
+      "inicio": 11.734,
+      "fin": 12.054,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "congelado.",
+      "inicio": 12.134,
+      "fin": 12.673,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "—Yo",
+      "inicio": 12.721,
+      "fin": 12.801,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "también",
+      "inicio": 12.881,
+      "fin": 13.201,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "tengo",
+      "inicio": 13.241,
+      "fin": 13.441,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 13.481,
+      "fin": 13.521,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "botón",
+      "inicio": 13.601,
+      "fin": 13.921,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "—dijo.",
+      "inicio": 14.032,
+      "fin": 14.407,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "¡Y",
+      "inicio": 14.407,
+      "fin": 14.467,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 14.547,
+      "fin": 14.627,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "volvió",
+      "inicio": 14.707,
+      "fin": 15.027,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "gigante!",
+      "inicio": 15.107,
+      "fin": 15.748,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "Su",
+      "inicio": 15.812,
+      "fin": 15.892,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "puño",
+      "inicio": 15.972,
+      "fin": 16.292,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "aplastó",
+      "inicio": 16.372,
+      "fin": 16.772,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "un",
+      "inicio": 16.812,
+      "fin": 16.852,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "edificio",
+      "inicio": 16.932,
+      "fin": 17.412,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "entero.",
+      "inicio": 17.572,
+      "fin": 17.872,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "Esquivé",
+      "inicio": 17.884,
+      "fin": 18.231,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "el",
+      "inicio": 18.257,
+      "fin": 18.284,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "golpe,",
+      "inicio": 18.364,
+      "fin": 18.764,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "subí",
+      "inicio": 18.844,
+      "fin": 19.004,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "corriendo",
+      "inicio": 19.084,
+      "fin": 19.537,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 19.591,
+      "fin": 19.644,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "su",
+      "inicio": 19.684,
+      "fin": 19.724,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "brazo…",
+      "inicio": 19.804,
+      "fin": 20.204,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "salté",
+      "inicio": 20.284,
+      "fin": 20.684,
+      "frase": 11,
+      "clave": true
+    },
+    {
+      "texto": "hasta",
+      "inicio": 20.724,
+      "fin": 20.924,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "su",
+      "inicio": 21.004,
+      "fin": 21.084,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "cara…",
+      "inicio": 21.124,
+      "fin": 21.484,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "¡y",
+      "inicio": 21.511,
+      "fin": 21.564,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "rompí",
+      "inicio": 21.644,
+      "fin": 22.044,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "su",
+      "inicio": 22.084,
+      "fin": 22.124,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "botón",
+      "inicio": 22.204,
+      "fin": 22.444,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "rojo!",
+      "inicio": 22.524,
+      "fin": 22.911,
+      "frase": 11,
+      "clave": true
+    },
+    {
+      "texto": "El",
+      "inicio": 22.954,
+      "fin": 23.034,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "gigante",
+      "inicio": 23.114,
+      "fin": 23.514,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "estalló",
+      "inicio": 23.634,
+      "fin": 23.994,
+      "frase": 12,
+      "clave": true
+    },
+    {
+      "texto": "en",
+      "inicio": 24.074,
+      "fin": 24.154,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "mil",
+      "inicio": 24.234,
+      "fin": 24.394,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "pedazos.",
+      "inicio": 24.474,
+      "fin": 25.067,
+      "frase": 12,
+      "clave": true
+    },
+    {
+      "texto": "Y",
+      "inicio": 25.095,
+      "fin": 25.175,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 25.215,
+      "fin": 25.255,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 25.295,
+      "fin": 25.335,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "luz",
+      "inicio": 25.415,
+      "fin": 25.655,
+      "frase": 13,
+      "clave": true
+    },
+    {
+      "texto": "salieron",
+      "inicio": 25.735,
+      "fin": 26.135,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "todos",
+      "inicio": 26.203,
+      "fin": 26.523,
+      "frase": 13,
+      "clave": true
+    },
+    {
+      "texto": "los",
+      "inicio": 26.603,
+      "fin": 26.683,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 26.723,
+      "fin": 26.763,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "habían",
+      "inicio": 26.803,
+      "fin": 27.083,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "desaparecido.",
+      "inicio": 27.163,
+      "fin": 27.803,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "La",
+      "inicio": 27.837,
+      "fin": 27.917,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "gente.",
+      "inicio": 27.997,
+      "fin": 28.442,
+      "frase": 14,
+      "clave": true
+    },
+    {
+      "texto": "El",
+      "inicio": 28.47,
+      "fin": 28.55,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "perro.",
+      "inicio": 28.63,
+      "fin": 28.984,
+      "frase": 14,
+      "clave": true
+    },
+    {
+      "texto": "El",
+      "inicio": 29.016,
+      "fin": 29.096,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "viejo.",
+      "inicio": 29.176,
+      "fin": 29.556,
+      "frase": 14,
+      "clave": true
+    },
+    {
+      "texto": "Y",
+      "inicio": 29.585,
+      "fin": 29.625,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "al",
+      "inicio": 29.665,
+      "fin": 29.745,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "final…",
+      "inicio": 29.945,
+      "fin": 30.214,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 30.294,
+      "fin": 30.374,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "madre.",
+      "inicio": 30.494,
+      "fin": 30.77,
+      "frase": 15,
+      "clave": true
+    },
+    {
+      "texto": "—Sabía",
+      "inicio": 30.869,
+      "fin": 31.349,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 31.429,
+      "fin": 31.509,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 31.549,
+      "fin": 31.589,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "lograrías.",
+      "inicio": 31.669,
+      "fin": 32.362,
+      "frase": 16,
+      "clave": true
+    },
+    {
+      "texto": "Corrí",
+      "inicio": 32.406,
+      "fin": 32.726,
+      "frase": 17,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 32.766,
+      "fin": 32.806,
+      "frase": 17,
+      "clave": false
+    },
+    {
+      "texto": "abrazarla.",
+      "inicio": 32.846,
+      "fin": 33.446,
+      "frase": 17,
+      "clave": true
+    },
+    {
+      "texto": "Pero",
+      "inicio": 33.448,
+      "fin": 33.575,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 33.615,
+      "fin": 33.655,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 33.735,
+      "fin": 33.815,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "cielo",
+      "inicio": 33.895,
+      "fin": 34.135,
+      "frase": 18,
+      "clave": true
+    },
+    {
+      "texto": "apareció",
+      "inicio": 34.215,
+      "fin": 34.615,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 34.655,
+      "fin": 34.695,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "mensaje…",
+      "inicio": 34.775,
+      "fin": 35.29,
+      "frase": 18,
+      "clave": true
+    },
+    {
+      "texto": "«Jugador",
+      "inicio": 35.332,
+      "fin": 35.732,
+      "frase": 19,
+      "clave": true
+    },
+    {
+      "texto": "dos…",
+      "inicio": 35.812,
+      "fin": 36.27,
+      "frase": 19,
+      "clave": true
+    },
+    {
+      "texto": "se",
+      "inicio": 36.35,
+      "fin": 36.43,
+      "frase": 19,
+      "clave": false
+    },
+    {
+      "texto": "ha",
+      "inicio": 36.47,
+      "fin": 36.51,
+      "frase": 19,
+      "clave": false
+    },
+    {
+      "texto": "conectado.»",
+      "inicio": 36.59,
+      "fin": 37.31,
+      "frase": 19,
+      "clave": true
+    }
+  ]
+}

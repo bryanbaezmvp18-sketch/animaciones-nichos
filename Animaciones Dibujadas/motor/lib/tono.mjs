@@ -1,3 +1,7 @@
+import { existsSync, readdirSync } from "node:fs";
+import { join } from "node:path";
+import { RAIZ } from "./comun.mjs";
+const SONIDOS = join(RAIZ, "sonidos");
 // El oído del motor: lee el guion y decide el tono de cada frase (tensa, cálida, tranquila o íntima), qué música le
 // va al vídeo entero y qué sonido le va a cada cosa que se dice o se ve. Lo usan sonorizar.mjs y musica.mjs.
 
@@ -62,11 +66,64 @@ export const REGLAS = [
   { re: ["sueno", "dorm", "noche", "descans"], s: "aire", db: -22, vel: 0.6, ancla: "empieza", pri: 1, que: "noche" },
 ];
 
+// --- Sonidos creados con ElevenLabs (node motor/sfx-ia.mjs). Cada uno se usa solo si ya está en sonidos/; si no, el
+// motor sigue con los de siempre. pri un punto más alto que su pareja de siempre, para que ganen cuando existen.
+export const BIBLIOTECA_IA = {
+  "ia-alas": { seg: 1.5, texto: "soft angel wings flutter, gentle feathers, close, no music" },
+  "ia-coro": { seg: 3, texto: "short heavenly angelic choir swell, ethereal ahh, warm reverb" },
+  "ia-trueno": { seg: 3, texto: "distant rolling thunder rumble, cinematic, deep" },
+  "ia-viento": { seg: 3, texto: "warm desert wind gust blowing over sand dunes" },
+  "ia-camello": { seg: 2.5, texto: "camel hooves walking slowly on sand, soft grunts, caravan" },
+  "ia-burro": { seg: 2.5, texto: "donkey hooves walking on dirt road, slow, gentle" },
+  "ia-oveja": { seg: 1.5, texto: "single soft sheep bleat in a quiet field" },
+  "ia-campana": { seg: 2.5, texto: "single soft church bell ring, warm, long decay" },
+  "ia-espada": { seg: 1.2, texto: "sword unsheathed, metallic scrape, sharp" },
+  "ia-soldados": { seg: 3, texto: "group of ancient soldiers marching, armor clinking, boots" },
+  "ia-multitud": { seg: 3, texto: "ancient crowd murmuring in a town square, distant" },
+  "ia-agua": { seg: 3, texto: "gentle flowing river water, calm stream" },
+  "ia-fuego": { seg: 3, texto: "small campfire crackling at night, warm" },
+  "ia-puerta": { seg: 1.5, texto: "old wooden door creaking open slowly" },
+  "ia-pergamino": { seg: 1.5, texto: "old parchment scroll unrolling, paper rustle" },
+  "ia-latido": { seg: 2, texto: "deep cinematic heartbeat, two slow beats, tense" },
+  "ia-magia": { seg: 2, texto: "soft magical sparkle shimmer, divine light, gentle chime" },
+  "ia-impacto": { seg: 2, texto: "cinematic deep boom impact with soft tail, dramatic" },
+  "ia-lluvia": { seg: 3, texto: "light rain falling on roof, calm" },
+  "ia-pajaros": { seg: 3, texto: "morning birds chirping softly in the countryside" },
+  "ia-caballo": { seg: 2.5, texto: "horses galloping on dirt, approaching" },
+  "ia-ola": { seg: 3, texto: "gentle ocean wave crashing on shore" },
+};
+REGLAS.push(
+  { ia: 1, re: ["angel", "alas", "pluma", "gabriel"], s: "ia-alas", db: -17, pri: 3, que: "alas (IA)" },
+  { ia: 1, re: ["cielo", "gloria", "alab", "coro", "celestial", "espiritu", "santo", "bendic"], s: "ia-coro", db: -21, pri: 3, que: "coro (IA)" },
+  { ia: 1, re: ["trueno", "tormenta", "relamp", "furia", "ira", "juicio"], s: "ia-trueno", db: -17, pri: 5, que: "trueno (IA)" },
+  { ia: 1, re: ["viento", "desierto", "sopl", "arena", "egipto"], s: "ia-viento", db: -21, ancla: "empieza", pri: 3, que: "viento (IA)" },
+  { ia: 1, re: ["camello", "caravana", "sabios", "magos", "oriente"], s: "ia-camello", db: -20, pri: 4, que: "camellos (IA)" },
+  { ia: 1, re: ["burro", "burrito", "asno", "viaj", "huir", "huy"], s: "ia-burro", db: -20, pri: 4, que: "burro (IA)" },
+  { ia: 1, re: ["oveja", "cordero", "pastor", "rebano"], s: "ia-oveja", db: -19, pri: 4, que: "oveja (IA)" },
+  { ia: 1, re: ["campana", "templo", "iglesia", "misa", "domingo"], s: "ia-campana", db: -20, pri: 4, que: "campana (IA)" },
+  { ia: 1, re: ["espada", "matar", "mato", "muerte", "degoll", "arma"], s: "ia-espada", db: -18, pri: 5, que: "espada (IA)" },
+  { ia: 1, re: ["soldado", "ejercito", "guardia", "tropa", "romano"], s: "ia-soldados", db: -20, pri: 5, que: "soldados (IA)" },
+  { ia: 1, re: ["multitud", "pueblo", "gente", "ciudad", "jerusalen", "belen"], s: "ia-multitud", db: -24, pri: 3, que: "gente (IA)" },
+  { ia: 1, re: ["agua", "rio", "jordan", "bautiz", "lago", "pozo"], s: "ia-agua", db: -22, pri: 4, que: "agua (IA)" },
+  { ia: 1, re: ["fuego", "fogata", "hoguera", "antorch"], s: "ia-fuego", db: -23, pri: 3, que: "fuego (IA)" },
+  { ia: 1, re: ["puerta", "abrio", "tocaron"], s: "ia-puerta", db: -18, pri: 5, que: "puerta (IA)" },
+  { ia: 1, re: ["pergamino", "profec", "escrit", "biblia", "libro"], s: "ia-pergamino", db: -18, pri: 4, que: "pergamino (IA)" },
+  { ia: 1, re: ["peligro", "miedo", "temor", "amenaz", "corazon", "latid"], s: "ia-latido", db: -15, pri: 6, que: "latido (IA)" },
+  { ia: 1, re: ["milagr", "estrell", "luz", "brill", "resplandec", "aureol", "divin"], s: "ia-magia", db: -19, pri: 3, que: "brillo (IA)" },
+  { ia: 1, re: ["poder", "golpe", "transform", "derrumb"], s: "ia-impacto", db: -17, pri: 4, que: "impacto (IA)" },
+  { ia: 1, re: ["envejec", "crecemos", "crecio", "recuerd"], s: "ia-magia", db: -20, pri: 4, que: "el tiempo pasa (IA)" },
+  { ia: 1, re: ["lluvia", "llover", "llora", "lagrim"], s: "ia-lluvia", db: -23, pri: 4, que: "lluvia (IA)" },
+  { ia: 1, re: ["manana", "amanec", "campo", "nazaret", "jardin", "paz"], s: "ia-pajaros", db: -24, pri: 3, que: "pájaros (IA)" },
+  { ia: 1, re: ["caballo", "galop", "jinete", "carro"], s: "ia-caballo", db: -20, pri: 4, que: "caballos (IA)" },
+  { ia: 1, re: ["olas", "oleaje", "barca", "pescador", "oceano"], s: "ia-ola", db: -23, pri: 4, que: "mar (IA)" },
+);
+const HAY_IA = new Set(existsSync(SONIDOS) ? readdirSync(SONIDOS).map((f) => f.replace(/\.(mp3|wav)$/, "")).filter((n) => n.startsWith("ia-")) : []);
+
 export function reglaDe(palabra) {
   const w = norm(palabra).trim();
   if (w.length < 3) return null;
   let mejor = null;
-  for (const r of REGLAS) if (empieza(w, r.re) && (!mejor || r.pri > mejor.pri)) mejor = r;
+  for (const r of REGLAS) if ((!r.ia || HAY_IA.has(r.s)) && empieza(w, r.re) && (!mejor || r.pri > mejor.pri)) mejor = r;
   return mejor;
 }
 

@@ -1,0 +1,169 @@
+{
+  "titulo": "El botón rojo, parte 10 (final)",
+  "idioma": "es",
+  "subtitulos": "centro",
+  "musica": {
+    "db": -19
+  },
+  "voz": {
+    "id": "a0yKLRpPOihzswL6wChH",
+    "estabilidad": 0.3,
+    "similitud": 0.8,
+    "estilo": 0.4,
+    "velocidad": 1.12
+  },
+  "frases": [
+    {
+      "texto": "En este pueblo, mi padre escondía el secreto más oscuro.",
+      "clave": "pueblo",
+      "marcar": [
+        "secreto"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "—Yo creé este juego, hijo… para no perderte.",
+      "clave": "juego",
+      "marcar": [
+        "perderte"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "El cielo se abrió… y me vi a mí mismo, dormido en un hospital.",
+      "clave": "cielo",
+      "marcar": [
+        "hospital"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "—Tuviste un accidente. Llevas un año sin despertar.",
+      "clave": "accidente",
+      "marcar": [
+        "despertar"
+      ]
+    },
+    {
+      "texto": "—¡No le creas! —gritó Luna—. ¡Quiere dejarnos aquí para siempre!",
+      "clave": "creas",
+      "marcar": [
+        "siempre"
+      ]
+    },
+    {
+      "texto": "Entonces, del suelo salió el último botón. Negro. Gigante.",
+      "clave": "botón",
+      "marcar": [
+        "Negro",
+        "Gigante"
+      ]
+    },
+    {
+      "texto": "Si lo presionaba, el juego se borraba… con todos adentro.",
+      "clave": "borraba",
+      "marcar": [
+        "todos"
+      ]
+    },
+    {
+      "texto": "—¡No lo toques! —rugió mi padre.",
+      "clave": "toques",
+      "marcar": []
+    },
+    {
+      "texto": "¡Y las casas se levantaron… convertidas en un monstruo!",
+      "clave": "casas",
+      "marcar": [
+        "monstruo"
+      ]
+    },
+    {
+      "texto": "Corrí con Luna entre sus piernas mientras todo explotaba.",
+      "clave": "Corrí",
+      "marcar": [
+        "explotaba"
+      ]
+    },
+    {
+      "texto": "¡Mi doble me atrapó del pie!",
+      "clave": "doble",
+      "marcar": [
+        "atrapó"
+      ]
+    },
+    {
+      "texto": "Pero el viejo, mi madre y todos mis otros yo… ¡se lanzaron contra él!",
+      "clave": "viejo",
+      "marcar": [
+        "madre",
+        "lanzaron"
+      ]
+    },
+    {
+      "texto": "Tres… dos… uno…",
+      "clave": "Tres",
+      "marcar": [
+        "dos",
+        "uno"
+      ]
+    },
+    {
+      "texto": "Llegué al botón… y mi padre se puso en medio. Estaba llorando.",
+      "clave": "botón",
+      "marcar": [
+        "llorando"
+      ]
+    },
+    {
+      "texto": "—Tengo miedo de perderte otra vez.",
+      "clave": "miedo",
+      "marcar": [
+        "perderte"
+      ]
+    },
+    {
+      "texto": "—Papá… déjame despertar.",
+      "clave": "Papá",
+      "marcar": [
+        "despertar"
+      ]
+    },
+    {
+      "texto": "Y él mismo puso mi mano sobre el botón.",
+      "clave": "mano",
+      "marcar": [
+        "botón"
+      ]
+    },
+    {
+      "texto": "Silencio.",
+      "clave": "Silencio",
+      "marcar": []
+    },
+    {
+      "texto": "Abrí los ojos.",
+      "clave": "ojos",
+      "marcar": []
+    },
+    {
+      "texto": "—Volviste —dijo mi padre, abrazándome.",
+      "clave": "Volviste",
+      "marcar": []
+    },
+    {
+      "texto": "En la cama de al lado, Luna también despertó.",
+      "clave": "Luna",
+      "marcar": [
+        "despertó"
+      ]
+    },
+    {
+      "texto": "Y en mi muñeca… ya no había ningún botón.",
+      "clave": "muñeca",
+      "marcar": [
+        "botón"
+      ]
+    }
+  ]
+}

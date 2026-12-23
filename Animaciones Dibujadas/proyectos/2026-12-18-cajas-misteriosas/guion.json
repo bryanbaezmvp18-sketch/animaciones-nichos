@@ -1,0 +1,32 @@
+{
+  "titulo": "La ciudad de las cajas misteriosas",
+  "idioma": "es",
+  "subtitulos": "centro",
+  "musica": { "db": -17 },
+  "voz": { "id": "KuJ6GuViUJLdeOMrgr1g", "estabilidad": 0.45, "similitud": 0.8, "estilo": 0.15, "velocidad": 1.12 },
+  "frases": [
+    { "texto": "En este mundo, todos recibíamos una caja misteriosa al nacer.", "clave": "caja", "marcar": ["misteriosa"], "hook": true },
+    { "texto": "Los ricos recibían cajas doradas, los ciudadanos comunes recibían cajas plateadas y los pobres recibían cajas de madera.", "clave": "doradas", "marcar": ["plateadas", "madera"] },
+    { "texto": "Pero existía una regla que nadie podía romper: estaba prohibido abrirlas antes de cumplir los dieciocho años.", "clave": "prohibido", "marcar": ["regla", "dieciocho"] },
+    { "texto": "Dentro de cada caja se encontraba el destino de su propietario.", "clave": "destino" },
+    { "texto": "Algunos se convertían en médicos, otros en millonarios y otros estaban condenados a trabajar toda su vida.", "clave": "médicos", "marcar": ["millonarios", "condenados"] },
+    { "texto": "Sin embargo, mi caja era diferente… Era completamente negra.", "clave": "negra", "marcar": ["diferente"] },
+    { "texto": "Mi madre siempre me advirtió que jamás debía abrirla, ni siquiera al cumplir los dieciocho años.", "clave": "jamás" },
+    { "texto": "Pero la noche de mi cumpleaños, escuché tres golpes que provenían de su interior.", "clave": "golpes", "marcar": ["noche"] },
+    { "texto": "Asustado, decidí abrirla.", "clave": "abrirla" },
+    { "texto": "Dentro encontré una llave dorada y una pequeña nota que decía:", "clave": "llave", "marcar": ["nota"] },
+    { "texto": "«Tu destino no está escrito».", "clave": "escrito", "marcar": ["destino"] },
+    { "texto": "De repente, todas las alarmas de la ciudad comenzaron a sonar.", "clave": "alarmas" },
+    { "texto": "El alcalde apareció en las pantallas gigantes y anunció:", "clave": "alcalde", "marcar": ["pantallas"] },
+    { "texto": "«¡La caja negra ha sido abierta! ¡Capturen al muchacho!».", "clave": "Capturen", "marcar": ["negra"] },
+    { "texto": "Sin entender lo que sucedía, escapé hasta las afueras de la ciudad.", "clave": "escapé" },
+    { "texto": "Allí encontré una enorme puerta escondida detrás de una muralla.", "clave": "puerta", "marcar": ["muralla"] },
+    { "texto": "Introduje la llave y, cuando la puerta se abrió, descubrí algo aterrador.", "clave": "aterrador", "marcar": ["llave"] },
+    { "texto": "Había miles de ciudades como la nuestra, controladas desde una gigantesca sala.", "clave": "controladas", "marcar": ["miles"] },
+    { "texto": "Nuestras vidas, profesiones y decisiones habían sido programadas desde nuestro nacimiento.", "clave": "programadas" },
+    { "texto": "Pero lo más aterrador fue encontrar una pantalla con mi rostro y un mensaje que decía:", "clave": "rostro" },
+    { "texto": "«Experimento número uno. Sujeto consciente».", "clave": "Experimento", "marcar": ["consciente"] },
+    { "texto": "En ese momento comprendí que mi caja no contenía mi destino…", "clave": "destino" },
+    { "texto": "Contenía la oportunidad de cambiar el de todos.", "clave": "cambiar", "marcar": ["todos"] }
+  ]
+}

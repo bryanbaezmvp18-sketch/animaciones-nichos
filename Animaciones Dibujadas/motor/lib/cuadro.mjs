@@ -1,7 +1,7 @@
 // Dibuja el fotograma del segundo t: el plano que toca y, encima, los subtítulos.
 import { createCanvas } from "@napi-rs/canvas";
 import { ALTO, ANCHO } from "./comun.mjs";
-import { bloques, dibujarSubtitulos } from "./subtitulos.mjs";
+import { bloques, bloquesCentro, CENTRO, dibujarSubtitulos } from "./subtitulos.mjs";
 
 export const FUNDIDO = 0.3;
 
@@ -12,8 +12,9 @@ export function preparar(proy) {
   const nuevo = () => createCanvas(ANCHO, ALTO);
   const aparte = nuevo(), otra = nuevo(), tmp = nuevo(), tmp2 = nuevo();
   const subA = [nuevo(), nuevo(), nuevo()], subB = [nuevo(), nuevo(), nuevo()];
-  const subs = bloques(proy.v.palabras, proy.duracion);
   const modo = proy.guion.subtitulos || "arriba";
+  if (Array.isArray(proy.guion.colores) && proy.guion.colores.length) CENTRO.colores = proy.guion.colores;
+  const subs = (modo === "centro" ? bloquesCentro : bloques)(proy.v.palabras, proy.duracion);
   return { lienzo, g, aparte, otra, tmp, tmp2, subA, subB, subs, modo };
 }
 

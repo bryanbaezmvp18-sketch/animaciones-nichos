@@ -14,7 +14,7 @@ import { saltos } from "./lib/saltos.mjs";
 ayuda(`
 node motor/render.mjs <proyecto> [--borrador] [--desde s] [--hasta s] [--apertura nombre] [--salida archivo.mp4] [--hilos N]
 
-Sin nada: el vídeo final, a 60 fps, en salida/<proyecto>/, con su portada (portada.jpg) y el texto del post
+Sin nada: el vídeo final, a 60 fps (30 si el proyecto tiene escenas 3D), en salida/<proyecto>/, con su portada (portada.jpg) y el texto del post
 (caption.txt, de pie.txt). Al acabar dice los saltos sueltos que encuentre: míralos con ver.mjs.
 --borrador: a 30 fps y más rápido, en <proyecto>/revisar/borrador.mp4, para verlo en movimiento.
 --desde y --hasta: solo ese tramo (con --borrador, para enseñar el hook: --hasta 10).
@@ -31,7 +31,9 @@ const dir = carpetaProyecto(sueltos[0]);
 const apertura = op.apertura ? String(op.apertura) : null;
 if (apertura && !op.borrador) fallo("--apertura es para enseñar el hook: úsalo con --borrador.");
 const proy = await abrir(dir, { apertura });
-const borrador = !!op.borrador, fps = Number(op.fps || (borrador ? 30 : 60));
+// Los vídeos con escenas 3D (carpeta video3d/) salen a 30 fps: el 3D tarda la mitad (gráfica integrada). Los 2D, a 60.
+const es3d = existsSync(join(dir, "video3d"));
+const borrador = !!op.borrador, fps = Number(op.fps || (borrador || es3d ? 30 : 60));
 const desde = Math.max(0, Number(op.desde || 0)), hasta = Math.min(proy.duracion, Number(op.hasta || proy.duracion));
 const primero = Math.round(desde * fps), ultimo = Math.round(hasta * fps);
 const nombre = basename(dir);

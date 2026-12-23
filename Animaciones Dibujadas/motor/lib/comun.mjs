@@ -1,6 +1,6 @@
 // Lo que comparten las herramientas: la carpeta, los argumentos, los errores, ffmpeg y las claves.
 import { execFileSync, spawn } from "node:child_process";
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -82,8 +82,17 @@ export function cargarClaves() {
   // También el archivo que rellena el creador a mano (PEGA-AQUI-TU-CLAVE-ELEVENLABS.txt): la línea CLAVE=sk_...
   const t = join(RAIZ, "PEGA-AQUI-TU-CLAVE-ELEVENLABS.txt");
   if (!process.env.ELEVENLABS_API_KEY && existsSync(t)) {
-    const m = /^\s*CLAVE\s*=\s*["']?(sk_[A-Za-z0-9]+)/m.exec(readFileSync(t, "utf8"));
+    // acepta las claves con «sk_» y las de otro formato (letras y números, 20 o más)
+    const m = /^\s*CLAVE\s*=\s*["']?([A-Za-z0-9_]{20,})/m.exec(readFileSync(t, "utf8"));
     if (m) process.env.ELEVENLABS_API_KEY = m[1];
+  }
+  // O un .txt pequeño en «audio elevenlabs/» con solo la clave (así la guardó el creador). Nunca se muestra.
+  const ca = join(RAIZ, "audio elevenlabs");
+  if (!process.env.ELEVENLABS_API_KEY && existsSync(ca)) for (const n of readdirSync(ca).filter((x) => /\.txt$/i.test(x))) {
+    const r = join(ca, n);
+    if (statSync(r).size > 300) continue;
+    const m = /^\s*(?:CLAVE\s*=\s*)?["']?([A-Za-z0-9_]{20,})["']?\s*$/.exec(readFileSync(r, "utf8"));
+    if (m) { process.env.ELEVENLABS_API_KEY = m[1]; break; }
   }
 }
 

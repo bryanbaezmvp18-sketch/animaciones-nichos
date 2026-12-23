@@ -22,3 +22,6 @@ audio elevenlabs/
 **/proyectos/**/sonidos/*.wav
 **/ejemplo*/**/voz/*.wav
 **/ejemplo*/**/sonidos/*.wav
+
+# los fotogramas del motor 3D (se rehacen con node motor3d/preparar.mjs)
+**/video3d/.cache/

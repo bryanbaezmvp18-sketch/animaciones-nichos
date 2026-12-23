@@ -21,7 +21,7 @@ const srv = createServer((req, res) => {
   req.on("data", (c) => (b += c));
   req.on("end", () => {
     const k = new URLSearchParams(b).get("k")?.trim() || "";
-    if (!/^sk_[A-Za-z0-9]{20,}$/.test(k)) { res.writeHead(200, { "content-type": "text/html; charset=utf-8" }); return res.end(pagina("Esa no parece la clave: empieza por sk_ y es larga.")); }
+    if (!/^[A-Za-z0-9_]{20,}$/.test(k)) { res.writeHead(200, { "content-type": "text/html; charset=utf-8" }); return res.end(pagina("Esa no parece la clave: empieza por sk_ y es larga.")); }
     const antes = existsSync(ENV) ? readFileSync(ENV, "utf8").split(/\r?\n/).filter((l) => l && !l.startsWith("ELEVENLABS_API_KEY=")) : [];
     writeFileSync(ENV, [...antes, `ELEVENLABS_API_KEY=${k}`].join("\n") + "\n");
     res.writeHead(200, { "content-type": "text/html; charset=utf-8" });

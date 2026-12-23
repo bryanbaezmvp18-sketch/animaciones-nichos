@@ -10,7 +10,7 @@ ayuda(`
 node motor/auto.mjs <proyecto> [--render] [--animo X] [--semilla N] [--sin-sonorizar]
 
   hilo 1: musica.mjs (el ánimo lo elige el motor leyendo el guion, salvo --animo)
-  hilo 2: sonorizar.mjs → sonido.mjs (los efectos los elige el motor; --sin-sonorizar respeta tu sonidos.js)
+  hilo 2: sfx-ia.mjs (crea con ElevenLabs los sonidos que falten) → sonorizar.mjs → sonido.mjs (los efectos los elige el motor; --sin-sonorizar respeta tu sonidos.js)
   luego:  revisar.mjs (las hojas y las medidas, con todos los núcleos)
   --render: si la revisión no avisa de nada, renderiza el vídeo al final.
 `);
@@ -30,7 +30,7 @@ const ultimas = (s, n) => s.trim().split("\n").slice(-n).map((l) => "    " + l).
 const argsMusica = [...(op.animo ? ["--animo", op.animo] : []), ...(op.semilla ? ["--semilla", op.semilla] : [])];
 const [musica, efectos] = await Promise.all([
   motor("musica", argsMusica).then((s) => (console.log(`[${seg()}] música lista\n${ultimas(s, 2)}`), s)),
-  (op["sin-sonorizar"] ? Promise.resolve("") : motor("sonorizar").then((s) => (console.log(`[${seg()}] sonidos elegidos\n${ultimas(s, 2)}`), s)))
+  (op["sin-sonorizar"] ? Promise.resolve("") : motor("sfx-ia").then((s) => console.log(`[${seg()}] ${s.trim().split("\n").pop()}`), (e) => console.log(`[${seg()}] ElevenLabs no creó sonidos (sigo con los que hay): ${String(e.message).split("\n").slice(-1)[0].slice(0, 160)}`)).then(() => motor("sonorizar")).then((s) => (console.log(`[${seg()}] sonidos elegidos\n${ultimas(s, 2)}`), s)))
     .then(() => motor("sonido")).then((s) => (console.log(`[${seg()}] pista de efectos lista\n${ultimas(s, 3)}`), s)),
 ]);
 const rev = await motor("revisar");

@@ -1,0 +1,67 @@
+{
+  "titulo": "Estoy orgulloso de ti",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": {
+    "db": -15
+  },
+  "frases": [
+    {
+      "texto": "Hay personas que han pasado toda su vida esforzándose, esperando escuchar unas palabras que nunca llegaron.",
+      "clave": "palabras",
+      "hook": true
+    },
+    {
+      "texto": "«Estoy orgulloso de ti».",
+      "clave": "orgulloso"
+    },
+    {
+      "texto": "Personas que crecieron intentando ser mejores, que lloraron en silencio y que celebraron sus logros sin recibir un abrazo.",
+      "clave": "lloraron"
+    },
+    {
+      "texto": "Señor, hoy quiero pedirte por esos corazones que alguna vez sintieron que nunca eran suficientes.",
+      "clave": "suficientes"
+    },
+    {
+      "texto": "Por aquellos hijos que solo querían escuchar de sus padres cuánto valían.",
+      "clave": "valian"
+    },
+    {
+      "texto": "Padre celestial, sana las heridas que todavía guardan en silencio.",
+      "clave": "sana"
+    },
+    {
+      "texto": "Recuérdales que no necesitan ser perfectos para merecer amor.",
+      "clave": "perfectos"
+    },
+    {
+      "texto": "Que cada sacrificio, cada lágrima y cada esfuerzo tiene valor ante tus ojos.",
+      "clave": "valor"
+    },
+    {
+      "texto": "Y si tú eres una de esas personas, escucha esto:",
+      "clave": "escucha"
+    },
+    {
+      "texto": "Aunque nadie haya reconocido tus esfuerzos, Dios conoce todas tus batallas.",
+      "clave": "batallas"
+    },
+    {
+      "texto": "No permitas que las palabras que nunca escuchaste te hagan olvidar lo valioso que eres.",
+      "clave": "valioso"
+    },
+    {
+      "texto": "Sigue adelante, porque tu historia todavía tiene páginas hermosas por escribir.",
+      "clave": "adelante"
+    },
+    {
+      "texto": "Que Dios abrace tu corazón y te recuerde que eres profundamente amado.",
+      "clave": "amado"
+    },
+    {
+      "texto": "Amén.",
+      "clave": "Amén"
+    }
+  ]
+}

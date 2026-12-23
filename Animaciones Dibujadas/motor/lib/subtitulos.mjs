@@ -83,6 +83,7 @@ function caja(g, s, u) {
 
 export function dibujarSubtitulos(g, t, bs, modo = "arriba") {
   if (modo === "no") return;
+  if (modo === "centro") return dibujarCentro(g, t, bs);
   const b = bs.find((x) => t >= x.inicio && t < x.fin);
   if (!b) return;
   const sitio = colocar(g, b, modo);
@@ -102,6 +103,57 @@ export function dibujarSubtitulos(g, t, bs, modo = "arriba") {
     g.shadowColor = "rgba(0,0,0,0.55)"; g.shadowBlur = 14; g.shadowOffsetY = 2;
     g.fillStyle = dicha ? E.dicha : E.tinta;
     g.fillText(w.texto, s.x + (s.w - ancho) / 2, s.y + E.linea / 2);
+  });
+  g.restore();
+}
+
+// ── Subtítulos «centro» (guion.json "subtitulos": "centro"): una o dos palabras a la vez, en el centro bajo de la
+// pantalla, blancas con borde negro grueso y la palabra clave en rojo; cada bloque entra con un pequeño rebote.
+// colores: los de las palabras clave, uno tras otro (guion.json "colores" los cambia).
+export const CENTRO = { tam: 96, y: 1300, borde: 15, tinta: "#ffffff", colores: ["#ff2a2a", "#ffd21f", "#38e56b", "#2fc8ff", "#ff5fd2", "#ff8a1f"], max: 2, letras: 14 };
+export function bloquesCentro(palabras, duracion) {
+  const bs = [];
+  for (const w of palabras) {
+    const b = bs[bs.length - 1];
+    const prev = b && b.palabras[b.palabras.length - 1];
+    const largo = b ? b.palabras.map((p) => p.texto).join(" ").length + w.texto.length + 1 : 0;
+    if (!b || b.frase !== w.frase || b.palabras.length >= CENTRO.max || largo > CENTRO.letras || w.inicio - prev.fin > 0.22 || /[.,;:!?…]$/.test(prev.texto)) bs.push({ frase: w.frase, palabras: [w] });
+    else b.palabras.push(w);
+  }
+  let nc = 0;
+  for (const b of bs) b.colores = b.palabras.map((w) => (w.clave ? CENTRO.colores[nc++ % CENTRO.colores.length] : null));
+  bs.forEach((b, i) => {
+    b.inicio = Math.max(0, b.palabras[0].inicio - 0.05);
+    const sig = bs[i + 1];
+    b.fin = sig ? Math.min(sig.palabras[0].inicio - 0.05, b.palabras[b.palabras.length - 1].fin + 0.5) : Math.min(duracion, b.palabras[b.palabras.length - 1].fin + 0.6);
+  });
+  return bs;
+}
+export function dibujarCentro(g, t, bs) {
+  const b = bs.find((x) => t >= x.inicio && t < x.fin);
+  if (!b) return;
+  const C = CENTRO;
+  g.save();
+  g.setTransform(1, 0, 0, 1, 0, 0);
+  g.globalCompositeOperation = "source-over"; g.globalAlpha = 1; g.filter = "none";
+  g.font = `800 ${C.tam}px Figtree`;
+  g.textBaseline = "middle";
+  const textos = b.palabras.map((w) => w.texto.replace(/[.,;:…]+$/, ""));
+  const anchos = textos.map((x) => g.measureText(x).width), hueco = C.tam * 0.24;
+  let total = anchos.reduce((s, a) => s + a, 0) + hueco * (textos.length - 1);
+  const esc0 = total > 960 ? 960 / total : 1;
+  const u = tramo(t, b.inicio, b.inicio + 0.16), esc = esc0 * (0.72 + 0.28 * rebote(u));
+  g.translate(540, C.y); g.scale(esc, esc);
+  let x = -total / 2;
+  g.lineJoin = "round"; g.miterLimit = 2;
+  textos.forEach((tx, i) => {
+    g.lineWidth = C.borde; g.strokeStyle = "#000000";
+    g.shadowColor = "rgba(0,0,0,0.45)"; g.shadowBlur = 10; g.shadowOffsetY = 5;
+    g.strokeText(tx, x, 0);
+    g.shadowColor = "rgba(0,0,0,0)"; g.shadowBlur = 0; g.shadowOffsetY = 0;
+    g.fillStyle = b.colores[i] || C.tinta;
+    g.fillText(tx, x, 0);
+    x += anchos[i] + hueco;
   });
   g.restore();
 }

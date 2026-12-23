@@ -1,0 +1,132 @@
+{
+  "titulo": "El botón rojo, parte 2",
+  "idioma": "es",
+  "subtitulos": "centro",
+  "musica": {
+    "db": -17
+  },
+  "voz": {
+    "id": "a0yKLRpPOihzswL6wChH",
+    "estabilidad": 0.45,
+    "similitud": 0.8,
+    "estilo": 0.15,
+    "velocidad": 1.15
+  },
+  "frases": [
+    {
+      "texto": "En este mundo, presioné un botón prohibido y ahora toda la humanidad quería eliminarme.",
+      "clave": "eliminarme",
+      "marcar": [
+        "botón",
+        "humanidad"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "El tiempo volvió a la normalidad y millones de ojos se iluminaron de rojo.",
+      "clave": "rojo",
+      "marcar": [
+        "ojos",
+        "millones"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "¡Hasta mi abuela comenzó a perseguirme!",
+      "clave": "abuela",
+      "marcar": [
+        "perseguirme"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "—¡Abuela, pero si ayer te compré tus medicamentos!",
+      "clave": "medicamentos",
+      "marcar": [
+        "Abuela"
+      ]
+    },
+    {
+      "texto": "Corrí desesperadamente hasta encontrar una puerta flotando en medio de la calle.",
+      "clave": "puerta",
+      "marcar": [
+        "flotando"
+      ]
+    },
+    {
+      "texto": "Al atravesarla, descubrí una gigantesca sala de computadoras.",
+      "clave": "computadoras",
+      "marcar": [
+        "gigantesca"
+      ]
+    },
+    {
+      "texto": "En una pantalla aparecía mi nombre.",
+      "clave": "nombre",
+      "marcar": [
+        "pantalla"
+      ]
+    },
+    {
+      "texto": "«Último humano real dentro de la simulación».",
+      "clave": "humano",
+      "marcar": [
+        "simulación"
+      ]
+    },
+    {
+      "texto": "Entonces comprendí que todos los demás eran inteligencia artificial.",
+      "clave": "inteligencia",
+      "marcar": [
+        "artificial"
+      ]
+    },
+    {
+      "texto": "Encontré un botón que decía «Salir del juego».",
+      "clave": "Salir",
+      "marcar": [
+        "botón"
+      ]
+    },
+    {
+      "texto": "¡Huss, huss, huss! Esta vez sí sé lo que hago.",
+      "clave": "sé",
+      "marcar": [
+        "Huss"
+      ]
+    },
+    {
+      "texto": "Lo presioné y desperté en mi habitación, con unas gafas de realidad virtual.",
+      "clave": "desperté",
+      "marcar": [
+        "gafas"
+      ]
+    },
+    {
+      "texto": "Mi madre entró y me dijo:",
+      "clave": "madre",
+      "marcar": []
+    },
+    {
+      "texto": "—¿Ya terminaste de jugar?",
+      "clave": "jugar",
+      "marcar": [
+        "terminaste"
+      ]
+    },
+    {
+      "texto": "Miré el reloj… ¡solo habían pasado cinco minutos!",
+      "clave": "cinco",
+      "marcar": [
+        "minutos"
+      ]
+    },
+    {
+      "texto": "¡Y yo había vivido dieciocho años dentro de ese juego!",
+      "clave": "dieciocho",
+      "marcar": [
+        "años"
+      ]
+    }
+  ]
+}

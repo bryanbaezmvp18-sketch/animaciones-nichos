@@ -1,0 +1,127 @@
+{
+  "titulo": "En este pueblo todos andan de cabeza",
+  "idioma": "es",
+  "subtitulos": "centro",
+  "musica": {
+    "db": -19
+  },
+  "voz": {
+    "id": "a0yKLRpPOihzswL6wChH",
+    "estabilidad": 0.3,
+    "similitud": 0.8,
+    "estilo": 0.4,
+    "velocidad": 1.12
+  },
+  "frases": [
+    {
+      "texto": "En este pueblo, todos andan de cabeza.",
+      "clave": "pueblo",
+      "marcar": [
+        "cabeza"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "Comemos de cabeza, dormimos de cabeza… ¡y hasta los perros caminan de manos!",
+      "clave": "Comemos",
+      "marcar": [
+        "dormimos",
+        "perros"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "La regla es una sola: tus pies jamás pueden tocar el suelo.",
+      "clave": "regla",
+      "marcar": [
+        "jamás",
+        "suelo"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "Nadie sabe por qué. Y el que pregunta… desaparece.",
+      "clave": "Nadie",
+      "marcar": [
+        "desaparece"
+      ]
+    },
+    {
+      "texto": "Mi abuelo preguntó. Solo encontramos sus zapatos.",
+      "clave": "abuelo",
+      "marcar": [
+        "zapatos"
+      ]
+    },
+    {
+      "texto": "Ayer, camino a la escuela, me resbalé…",
+      "clave": "escuela",
+      "marcar": [
+        "resbalé"
+      ]
+    },
+    {
+      "texto": "¡Y mis pies tocaron el suelo!",
+      "clave": "pies",
+      "marcar": [
+        "suelo"
+      ]
+    },
+    {
+      "texto": "Todo el pueblo se quedó en silencio.",
+      "clave": "pueblo",
+      "marcar": [
+        "silencio"
+      ]
+    },
+    {
+      "texto": "Entonces sentí un golpe… debajo de mí.",
+      "clave": "golpe",
+      "marcar": [
+        "debajo"
+      ]
+    },
+    {
+      "texto": "Luego otro. Y otro.",
+      "clave": "otro",
+      "marcar": []
+    },
+    {
+      "texto": "Miré hacia abajo… y el suelo era de cristal.",
+      "clave": "abajo",
+      "marcar": [
+        "cristal"
+      ]
+    },
+    {
+      "texto": "Del otro lado había un pueblo igual al nuestro… con todos de pie.",
+      "clave": "lado",
+      "marcar": [
+        "igual",
+        "pie"
+      ]
+    },
+    {
+      "texto": "Y mi abuelo golpeaba el cristal, gritando:",
+      "clave": "abuelo",
+      "marcar": [
+        "cristal"
+      ]
+    },
+    {
+      "texto": "—¡No estás de cabeza tú! ¡Es el mundo el que está al revés!",
+      "clave": "cabeza",
+      "marcar": [
+        "mundo",
+        "revés"
+      ]
+    },
+    {
+      "texto": "Y el cristal… empezó a romperse.",
+      "clave": "cristal",
+      "marcar": [
+        "romperse"
+      ]
+    }
+  ]
+}

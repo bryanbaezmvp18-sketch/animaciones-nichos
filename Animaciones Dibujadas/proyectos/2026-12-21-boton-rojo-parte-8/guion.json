@@ -1,0 +1,147 @@
+{
+  "titulo": "El botón rojo, parte 8",
+  "idioma": "es",
+  "subtitulos": "centro",
+  "musica": {
+    "db": -19
+  },
+  "voz": {
+    "id": "a0yKLRpPOihzswL6wChH",
+    "estabilidad": 0.3,
+    "similitud": 0.8,
+    "estilo": 0.4,
+    "velocidad": 1.13
+  },
+  "frases": [
+    {
+      "texto": "¡Presioné el botón azul… y el tiempo se detuvo!",
+      "clave": "tiempo",
+      "marcar": [
+        "azul"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "La horda quedó congelada en el aire.",
+      "clave": "horda",
+      "marcar": [
+        "congelada"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "Y en mi mano apareció una espada de luz.",
+      "clave": "espada",
+      "marcar": [
+        "luz"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "¡Corrí hacia ellos como un rayo!",
+      "clave": "rayo",
+      "marcar": [
+        "Corrí"
+      ]
+    },
+    {
+      "texto": "Cada golpe los convertía en píxeles.",
+      "clave": "golpe",
+      "marcar": [
+        "píxeles"
+      ]
+    },
+    {
+      "texto": "Pero mi doble… no estaba congelado.",
+      "clave": "doble",
+      "marcar": [
+        "congelado"
+      ]
+    },
+    {
+      "texto": "—Yo también tengo un botón —dijo.",
+      "clave": "botón",
+      "marcar": [
+        "también"
+      ]
+    },
+    {
+      "texto": "¡Y se volvió gigante!",
+      "clave": "gigante",
+      "marcar": []
+    },
+    {
+      "texto": "Su puño aplastó un edificio entero.",
+      "clave": "puño",
+      "marcar": [
+        "aplastó"
+      ]
+    },
+    {
+      "texto": "Esquivé el golpe, subí corriendo por su brazo…",
+      "clave": "brazo",
+      "marcar": [
+        "Esquivé"
+      ]
+    },
+    {
+      "texto": "salté hasta su cara… ¡y rompí su botón rojo!",
+      "clave": "salté",
+      "marcar": [
+        "rojo"
+      ]
+    },
+    {
+      "texto": "El gigante estalló en mil pedazos.",
+      "clave": "estalló",
+      "marcar": [
+        "pedazos"
+      ]
+    },
+    {
+      "texto": "Y de la luz salieron todos los que habían desaparecido.",
+      "clave": "luz",
+      "marcar": [
+        "todos"
+      ]
+    },
+    {
+      "texto": "La gente. El perro. El viejo.",
+      "clave": "perro",
+      "marcar": [
+        "gente",
+        "viejo"
+      ]
+    },
+    {
+      "texto": "Y al final… mi madre.",
+      "clave": "madre",
+      "marcar": []
+    },
+    {
+      "texto": "—Sabía que lo lograrías.",
+      "clave": "lograrías",
+      "marcar": []
+    },
+    {
+      "texto": "Corrí a abrazarla.",
+      "clave": "abrazarla",
+      "marcar": []
+    },
+    {
+      "texto": "Pero en el cielo apareció un mensaje…",
+      "clave": "cielo",
+      "marcar": [
+        "mensaje"
+      ]
+    },
+    {
+      "texto": "«Jugador dos… se ha conectado.»",
+      "clave": "dos",
+      "marcar": [
+        "Jugador",
+        "conectado"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "titulo": "El botón rojo, parte 4",
+  "idioma": "es",
+  "subtitulos": "centro",
+  "musica": {
+    "db": -17
+  },
+  "voz": {
+    "id": "a0yKLRpPOihzswL6wChH",
+    "estabilidad": 0.45,
+    "similitud": 0.8,
+    "estilo": 0.15,
+    "velocidad": 1.15
+  },
+  "frases": [
+    {
+      "texto": "Siete… seis… cinco… Mi dedo seguía bajando y no podía detenerlo.",
+      "clave": "detenerlo",
+      "marcar": [
+        "dedo"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "La gente de la calle empezó a deshacerse en píxeles.",
+      "clave": "píxeles",
+      "marcar": [
+        "gente"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "¡Hasta el perro del vecino se volvió cubitos!",
+      "clave": "cubitos",
+      "marcar": [
+        "perro"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "Tres… dos… uno… ¡Lo presioné!",
+      "clave": "presioné",
+      "marcar": [
+        "uno"
+      ]
+    },
+    {
+      "texto": "El cielo se rompió como un vidrio gigante.",
+      "clave": "vidrio",
+      "marcar": [
+        "cielo"
+      ]
+    },
+    {
+      "texto": "Y caí… durante lo que parecieron horas.",
+      "clave": "caí",
+      "marcar": [
+        "horas"
+      ]
+    },
+    {
+      "texto": "Aterricé en un lugar completamente blanco, lleno de puertas.",
+      "clave": "puertas",
+      "marcar": [
+        "blanco"
+      ]
+    },
+    {
+      "texto": "Cada puerta tenía un número: Nivel uno, Nivel dos, Nivel tres…",
+      "clave": "número",
+      "marcar": [
+        "Nivel"
+      ]
+    },
+    {
+      "texto": "Eran cientos. No… ¡eran miles!",
+      "clave": "miles",
+      "marcar": [
+        "cientos"
+      ]
+    },
+    {
+      "texto": "Entonces, una de las puertas se abrió sola.",
+      "clave": "abrió",
+      "marcar": [
+        "sola"
+      ]
+    },
+    {
+      "texto": "Y salió alguien igualito a mí… pero con barba y canas.",
+      "clave": "barba",
+      "marcar": [
+        "canas"
+      ]
+    },
+    {
+      "texto": "—Por fin llegaste. Te estaba esperando hace cincuenta años.",
+      "clave": "cincuenta",
+      "marcar": [
+        "llegaste"
+      ]
+    },
+    {
+      "texto": "—¿Quién eres tú? —le pregunté.",
+      "clave": "Quién",
+      "marcar": [
+        "pregunté"
+      ]
+    },
+    {
+      "texto": "Él sonrió y me mostró su muñeca.",
+      "clave": "muñeca",
+      "marcar": [
+        "sonrió"
+      ]
+    },
+    {
+      "texto": "No tenía un botón rojo… tenía uno dorado.",
+      "clave": "dorado",
+      "marcar": [
+        "rojo"
+      ]
+    },
+    {
+      "texto": "—Yo soy tú. Y este… es el último nivel.",
+      "clave": "último",
+      "marcar": [
+        "nivel"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "titulo": "La ciudad de las cajas misteriosas, parte 4",
+  "idioma": "es",
+  "subtitulos": "centro",
+  "musica": { "db": -17 },
+  "voz": { "id": "KuJ6GuViUJLdeOMrgr1g", "estabilidad": 0.45, "similitud": 0.8, "estilo": 0.15, "velocidad": 1.12 },
+  "frases": [
+    { "texto": "En este mundo, nos enseñaron a temerles a los monstruos…", "clave": "monstruos", "marcar": ["temerles"], "hook": true },
+    { "texto": "pero el verdadero monstruo gobernaba nuestra ciudad.", "clave": "gobernaba", "marcar": ["verdadero"], "hook": true },
+    { "texto": "La criatura que me llamó hermano me mostró nuestros recuerdos.", "clave": "recuerdos", "marcar": ["hermano"] },
+    { "texto": "Antes de existir las cajas, todos éramos libres.", "clave": "libres", "marcar": ["cajas"] },
+    { "texto": "Pero el alcalde nos arrebató nuestra identidad y convirtió nuestras vidas en un experimento.", "clave": "experimento", "marcar": ["alcalde", "identidad"] },
+    { "texto": "Mi madre había escondido la única llave capaz de destruir aquel sistema dentro de mi caja negra.", "clave": "llave", "marcar": ["madre", "negra"] },
+    { "texto": "De repente, el alcalde apareció sobre la muralla.", "clave": "muralla", "marcar": ["alcalde"] },
+    { "texto": "«¡Si destruyes el sistema, perderás todo lo que conoces!»", "clave": "perderás", "marcar": ["sistema"] },
+    { "texto": "Ordenó a sus guardias atacar.", "clave": "atacar", "marcar": ["guardias"] },
+    { "texto": "Mi hermano se interpuso para salvarme y cayó gravemente herido.", "clave": "herido", "marcar": ["hermano", "salvarme"] },
+    { "texto": "Mientras sostenía su mano, me dijo:", "clave": "mano" },
+    { "texto": "«No naciste para obedecer… naciste para elegir».", "clave": "elegir", "marcar": ["obedecer"] },
+    { "texto": "Con lágrimas en los ojos, levanté la llave dorada.", "clave": "dorada", "marcar": ["lágrimas"] },
+    { "texto": "Una gigantesca onda de luz atravesó todas las ciudades.", "clave": "luz", "marcar": ["onda", "ciudades"] },
+    { "texto": "Las murallas desaparecieron, las cajas se desintegraron y el alcalde perdió el control.", "clave": "control", "marcar": ["murallas", "cajas"] },
+    { "texto": "Corrí hacia mi madre y la abracé.", "clave": "abracé", "marcar": ["madre"] },
+    { "texto": "Entonces escuché una voz detrás de mí.", "clave": "voz", "marcar": ["detrás"] },
+    { "texto": "«¿No vas a presentarme a nuestra madre?»", "clave": "madre", "marcar": ["presentarme"] },
+    { "texto": "Era mi hermano… la luz también lo había salvado.", "clave": "hermano", "marcar": ["salvado"] },
+    { "texto": "Aquel día comprendimos que la verdadera libertad no consiste en conocer nuestro destino, sino en tener el derecho de construirlo.", "clave": "construirlo", "marcar": ["libertad", "destino"] }
+  ]
+}

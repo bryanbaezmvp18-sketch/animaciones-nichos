@@ -109,7 +109,7 @@ frases.forEach((f, i) => {
   if (!oidas.length) fallo(`La frase ${i + 1} no aparece en la voz: rehaz la voz con --rehacer.`);
   const a = oidas[0].inicio - quitar, b = oidas[oidas.length - 1].fin - quitar;
   const tiempos = alinear(escritas, oidas).map(([x, y]) => [x - quitar, y - quitar]);
-  escritas.forEach((w, j) => pal.push({ texto: w, inicio: r3(tiempos[j][0]), fin: r3(tiempos[j][1]), frase: i + 1, clave: !!f.clave && clave(w) === clave(f.clave) }));
+  escritas.forEach((w, j) => pal.push({ texto: w, inicio: r3(tiempos[j][0]), fin: r3(tiempos[j][1]), frase: i + 1, clave: [].concat(f.clave || [], f.marcar || []).some((c) => clave(w) === clave(c)) }));
   fs.push({ n: i + 1, texto: f.texto, clave: f.clave || null, inicio: r3(a), fin: r3(b) });
 });
 if (k !== ws.length) console.log(`  aviso: la voz tiene ${ws.length} palabras y las frases ${k}; si algo no cuadra, revisa «dicho» en guion.json.`);

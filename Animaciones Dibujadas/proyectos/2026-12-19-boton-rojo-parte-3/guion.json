@@ -1,0 +1,133 @@
+{
+  "titulo": "El botón rojo, parte 3",
+  "idioma": "es",
+  "subtitulos": "centro",
+  "musica": {
+    "db": -17
+  },
+  "voz": {
+    "id": "a0yKLRpPOihzswL6wChH",
+    "estabilidad": 0.45,
+    "similitud": 0.8,
+    "estilo": 0.15,
+    "velocidad": 1.15
+  },
+  "frases": [
+    {
+      "texto": "Me quité las gafas de realidad virtual… y en mi muñeca seguía el botón rojo.",
+      "clave": "botón",
+      "marcar": [
+        "muñeca",
+        "rojo"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "¡Pero eso era imposible! Yo ya había salido del juego.",
+      "clave": "imposible",
+      "marcar": [
+        "juego"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "Mi madre me sonrió… y por un segundo, sus ojos brillaron de rojo.",
+      "clave": "rojo",
+      "marcar": [
+        "ojos"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "—Cariño, ¿por qué me miras así?",
+      "clave": "así",
+      "marcar": [
+        "Cariño"
+      ]
+    },
+    {
+      "texto": "Corrí al baño y me miré en el espejo.",
+      "clave": "espejo",
+      "marcar": [
+        "baño"
+      ]
+    },
+    {
+      "texto": "Encima de mi cabeza flotaba un letrero: «Nivel dos».",
+      "clave": "Nivel",
+      "marcar": [
+        "letrero"
+      ]
+    },
+    {
+      "texto": "Salí a la calle, y todo era demasiado perfecto.",
+      "clave": "perfecto",
+      "marcar": [
+        "calle"
+      ]
+    },
+    {
+      "texto": "Los pájaros volaban en círculos, siempre iguales.",
+      "clave": "círculos",
+      "marcar": [
+        "iguales"
+      ]
+    },
+    {
+      "texto": "Un señor tropezaba con la misma piedra… una y otra vez.",
+      "clave": "piedra",
+      "marcar": [
+        "otra"
+      ]
+    },
+    {
+      "texto": "Entonces mi teléfono vibró. Un número desconocido:",
+      "clave": "desconocido",
+      "marcar": [
+        "teléfono"
+      ]
+    },
+    {
+      "texto": "«Si quieres saber la verdad, no vuelvas a presionar el botón».",
+      "clave": "verdad",
+      "marcar": [
+        "botón"
+      ]
+    },
+    {
+      "texto": "Pero debajo apareció otro mensaje:",
+      "clave": "otro",
+      "marcar": [
+        "mensaje"
+      ]
+    },
+    {
+      "texto": "«Si no lo presionas en diez segundos, todos desaparecerán».",
+      "clave": "desaparecerán",
+      "marcar": [
+        "diez"
+      ]
+    },
+    {
+      "texto": "Toda la gente de la calle se detuvo y me miró al mismo tiempo.",
+      "clave": "miró",
+      "marcar": [
+        "detuvo"
+      ]
+    },
+    {
+      "texto": "Diez… nueve… ocho…",
+      "clave": "Diez",
+      "marcar": [
+        "ocho"
+      ]
+    },
+    {
+      "texto": "Y entonces… mi dedo comenzó a moverse solo.",
+      "clave": "solo",
+      "marcar": [
+        "dedo"
+      ]
+    }
+  ]
+}

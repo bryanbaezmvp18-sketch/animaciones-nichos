@@ -209,6 +209,7 @@ Si el creador quiere efectos (pregúntalo una vez y apúntalo en `preferencias.m
   lo que dice la voz, lo que se ve en cada plano según su comentario `//`, la clave de cada frase y los huecos), y luego
   revisa con todos los núcleos. Con `--render`, renderiza al final si la revisión no avisa de nada. Después, escucha y
   retoca a mano `sonidos.js` solo lo que no encaje. Por eso el comentario de arriba de cada plano describe lo que se ve.
+  Antes de elegir los efectos, auto.mjs crea con ElevenLabs (`motor/sfx-ia.mjs`) los sonidos «ia-…» que falten en `sonidos/` (alas, coro, trueno, camellos, soldados...): se pagan una vez y sirven para todos los videos. `node motor/sfx-ia.mjs --nuevo nombre "descripción en inglés" 2` crea uno a medida.
 
 ## 9. El render y la entrega
 

@@ -1,0 +1,1968 @@
+{
+  "firma": "d2f59f1d3701",
+  "duracion": 89.76,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "En este mundo, todos recibíamos una caja misteriosa al nacer.",
+      "clave": "caja",
+      "inicio": 0,
+      "fin": 3.6
+    },
+    {
+      "n": 2,
+      "texto": "Los ricos recibían cajas doradas, los ciudadanos comunes recibían cajas plateadas y los pobres recibían cajas de madera.",
+      "clave": "doradas",
+      "inicio": 3.68,
+      "fin": 10.48
+    },
+    {
+      "n": 3,
+      "texto": "Pero existía una regla que nadie podía romper: estaba prohibido abrirlas antes de cumplir los dieciocho años.",
+      "clave": "prohibido",
+      "inicio": 10.533,
+      "fin": 16.88
+    },
+    {
+      "n": 4,
+      "texto": "Dentro de cada caja se encontraba el destino de su propietario.",
+      "clave": "destino",
+      "inicio": 16.933,
+      "fin": 20
+    },
+    {
+      "n": 5,
+      "texto": "Algunos se convertían en médicos, otros en millonarios y otros estaban condenados a trabajar toda su vida.",
+      "clave": "médicos",
+      "inicio": 20.08,
+      "fin": 26.16
+    },
+    {
+      "n": 6,
+      "texto": "Sin embargo, mi caja era diferente… Era completamente negra.",
+      "clave": "negra",
+      "inicio": 26.24,
+      "fin": 30
+    },
+    {
+      "n": 7,
+      "texto": "Mi madre siempre me advirtió que jamás debía abrirla, ni siquiera al cumplir los dieciocho años.",
+      "clave": "jamás",
+      "inicio": 30.24,
+      "fin": 35.28
+    },
+    {
+      "n": 8,
+      "texto": "Pero la noche de mi cumpleaños, escuché tres golpes que provenían de su interior.",
+      "clave": "golpes",
+      "inicio": 35.32,
+      "fin": 39.2
+    },
+    {
+      "n": 9,
+      "texto": "Asustado, decidí abrirla.",
+      "clave": "abrirla",
+      "inicio": 39.28,
+      "fin": 40.96
+    },
+    {
+      "n": 10,
+      "texto": "Dentro encontré una llave dorada y una pequeña nota que decía:",
+      "clave": "llave",
+      "inicio": 41.04,
+      "fin": 44.4
+    },
+    {
+      "n": 11,
+      "texto": "«Tu destino no está escrito».",
+      "clave": "escrito",
+      "inicio": 44.427,
+      "fin": 46.4
+    },
+    {
+      "n": 12,
+      "texto": "De repente, todas las alarmas de la ciudad comenzaron a sonar.",
+      "clave": "alarmas",
+      "inicio": 46.44,
+      "fin": 49.52
+    },
+    {
+      "n": 13,
+      "texto": "El alcalde apareció en las pantallas gigantes y anunció:",
+      "clave": "alcalde",
+      "inicio": 49.56,
+      "fin": 52.32
+    },
+    {
+      "n": 14,
+      "texto": "«¡La caja negra ha sido abierta! ¡Capturen al muchacho!».",
+      "clave": "Capturen",
+      "inicio": 52.34,
+      "fin": 55.493
+    },
+    {
+      "n": 15,
+      "texto": "Sin entender lo que sucedía, escapé hasta las afueras de la ciudad.",
+      "clave": "escapé",
+      "inicio": 55.547,
+      "fin": 58.64
+    },
+    {
+      "n": 16,
+      "texto": "Allí encontré una enorme puerta escondida detrás de una muralla.",
+      "clave": "puerta",
+      "inicio": 58.72,
+      "fin": 62.16
+    },
+    {
+      "n": 17,
+      "texto": "Introduje la llave y, cuando la puerta se abrió, descubrí algo aterrador.",
+      "clave": "aterrador",
+      "inicio": 62.24,
+      "fin": 66.08
+    },
+    {
+      "n": 18,
+      "texto": "Había miles de ciudades como la nuestra, controladas desde una gigantesca sala.",
+      "clave": "controladas",
+      "inicio": 66.16,
+      "fin": 70.4
+    },
+    {
+      "n": 19,
+      "texto": "Nuestras vidas, profesiones y decisiones habían sido programadas desde nuestro nacimiento.",
+      "clave": "programadas",
+      "inicio": 70.44,
+      "fin": 75.2
+    },
+    {
+      "n": 20,
+      "texto": "Pero lo más aterrador fue encontrar una pantalla con mi rostro y un mensaje que decía:",
+      "clave": "rostro",
+      "inicio": 75.253,
+      "fin": 79.92
+    },
+    {
+      "n": 21,
+      "texto": "«Experimento número uno. Sujeto consciente».",
+      "clave": "Experimento",
+      "inicio": 80.133,
+      "fin": 82.8
+    },
+    {
+      "n": 22,
+      "texto": "En ese momento comprendí que mi caja no contenía mi destino…",
+      "clave": "destino",
+      "inicio": 82.88,
+      "fin": 86.08
+    },
+    {
+      "n": 23,
+      "texto": "Contenía la oportunidad de cambiar el de todos.",
+      "clave": "cambiar",
+      "inicio": 86.2,
+      "fin": 88.96
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "En",
+      "inicio": 0,
+      "fin": 0.16,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "este",
+      "inicio": 0.28,
+      "fin": 0.4,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "mundo,",
+      "inicio": 0.507,
+      "fin": 0.88,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "todos",
+      "inicio": 1.04,
+      "fin": 1.2,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "recibíamos",
+      "inicio": 1.32,
+      "fin": 1.84,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 1.92,
+      "fin": 2,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "caja",
+      "inicio": 2.08,
+      "fin": 2.24,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "misteriosa",
+      "inicio": 2.32,
+      "fin": 2.88,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "al",
+      "inicio": 2.96,
+      "fin": 3.04,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "nacer.",
+      "inicio": 3.08,
+      "fin": 3.6,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "Los",
+      "inicio": 3.68,
+      "fin": 3.76,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "ricos",
+      "inicio": 3.84,
+      "fin": 4.16,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "recibían",
+      "inicio": 4.28,
+      "fin": 4.64,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "cajas",
+      "inicio": 4.72,
+      "fin": 4.96,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "doradas,",
+      "inicio": 5,
+      "fin": 5.52,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "los",
+      "inicio": 5.56,
+      "fin": 5.6,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "ciudadanos",
+      "inicio": 5.68,
+      "fin": 6.16,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "comunes",
+      "inicio": 6.28,
+      "fin": 6.64,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "recibían",
+      "inicio": 6.76,
+      "fin": 7.12,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "cajas",
+      "inicio": 7.2,
+      "fin": 7.44,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "plateadas",
+      "inicio": 7.56,
+      "fin": 8,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "y",
+      "inicio": 8.16,
+      "fin": 8.2,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 8.24,
+      "fin": 8.4,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "pobres",
+      "inicio": 8.44,
+      "fin": 8.88,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "recibían",
+      "inicio": 9,
+      "fin": 9.44,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "cajas",
+      "inicio": 9.52,
+      "fin": 9.84,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 9.88,
+      "fin": 9.92,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "madera.",
+      "inicio": 10.027,
+      "fin": 10.48,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "Pero",
+      "inicio": 10.533,
+      "fin": 10.64,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "existía",
+      "inicio": 10.8,
+      "fin": 11.12,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 11.2,
+      "fin": 11.28,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "regla",
+      "inicio": 11.36,
+      "fin": 11.68,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "que",
+      "inicio": 11.76,
+      "fin": 11.84,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "nadie",
+      "inicio": 11.92,
+      "fin": 12.24,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "podía",
+      "inicio": 12.32,
+      "fin": 12.56,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "romper:",
+      "inicio": 12.64,
+      "fin": 13.12,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "estaba",
+      "inicio": 13.24,
+      "fin": 13.44,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "prohibido",
+      "inicio": 13.52,
+      "fin": 14,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "abrirlas",
+      "inicio": 14.08,
+      "fin": 14.64,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "antes",
+      "inicio": 14.8,
+      "fin": 14.96,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 15,
+      "fin": 15.04,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "cumplir",
+      "inicio": 15.12,
+      "fin": 15.44,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 15.52,
+      "fin": 15.6,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "dieciocho",
+      "inicio": 15.72,
+      "fin": 16.16,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "años.",
+      "inicio": 16.24,
+      "fin": 16.88,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "Dentro",
+      "inicio": 16.933,
+      "fin": 17.12,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 17.2,
+      "fin": 17.28,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "cada",
+      "inicio": 17.333,
+      "fin": 17.44,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "caja",
+      "inicio": 17.52,
+      "fin": 17.84,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 17.92,
+      "fin": 18,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "encontraba",
+      "inicio": 18.08,
+      "fin": 18.48,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 18.52,
+      "fin": 18.56,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "destino",
+      "inicio": 18.64,
+      "fin": 19.04,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 19.12,
+      "fin": 19.16,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "su",
+      "inicio": 19.2,
+      "fin": 19.28,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "propietario.",
+      "inicio": 19.36,
+      "fin": 20,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "Algunos",
+      "inicio": 20.08,
+      "fin": 20.4,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 20.48,
+      "fin": 20.56,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "convertían",
+      "inicio": 20.72,
+      "fin": 20.96,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 21.04,
+      "fin": 21.12,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "médicos,",
+      "inicio": 21.2,
+      "fin": 21.76,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "otros",
+      "inicio": 21.92,
+      "fin": 22.08,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 22.16,
+      "fin": 22.2,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "millonarios",
+      "inicio": 22.24,
+      "fin": 22.88,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "y",
+      "inicio": 23.04,
+      "fin": 23.12,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "otros",
+      "inicio": 23.32,
+      "fin": 23.52,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "estaban",
+      "inicio": 23.6,
+      "fin": 24,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "condenados",
+      "inicio": 24.12,
+      "fin": 24.56,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "a",
+      "inicio": 24.64,
+      "fin": 24.68,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "trabajar",
+      "inicio": 24.72,
+      "fin": 25.12,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "toda",
+      "inicio": 25.28,
+      "fin": 25.52,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "su",
+      "inicio": 25.6,
+      "fin": 25.68,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "vida.",
+      "inicio": 25.8,
+      "fin": 26.16,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Sin",
+      "inicio": 26.24,
+      "fin": 26.32,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "embargo,",
+      "inicio": 26.4,
+      "fin": 26.96,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 27.04,
+      "fin": 27.12,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "caja",
+      "inicio": 27.2,
+      "fin": 27.44,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "era",
+      "inicio": 27.52,
+      "fin": 27.6,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "diferente…",
+      "inicio": 27.68,
+      "fin": 28.4,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "Era",
+      "inicio": 28.44,
+      "fin": 28.64,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "completamente",
+      "inicio": 28.8,
+      "fin": 29.6,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "negra.",
+      "inicio": 29.68,
+      "fin": 30,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "Mi",
+      "inicio": 30.24,
+      "fin": 30.32,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "madre",
+      "inicio": 30.4,
+      "fin": 30.64,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "siempre",
+      "inicio": 30.72,
+      "fin": 31.04,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "me",
+      "inicio": 31.08,
+      "fin": 31.12,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "advirtió",
+      "inicio": 31.2,
+      "fin": 31.52,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 31.6,
+      "fin": 31.68,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "jamás",
+      "inicio": 31.76,
+      "fin": 32.16,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "debía",
+      "inicio": 32.24,
+      "fin": 32.48,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "abrirla,",
+      "inicio": 32.56,
+      "fin": 33.04,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "ni",
+      "inicio": 33.12,
+      "fin": 33.2,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "siquiera",
+      "inicio": 33.28,
+      "fin": 33.68,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "al",
+      "inicio": 33.76,
+      "fin": 33.84,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "cumplir",
+      "inicio": 33.92,
+      "fin": 34.16,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 34.24,
+      "fin": 34.32,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "dieciocho",
+      "inicio": 34.4,
+      "fin": 34.72,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "años.",
+      "inicio": 34.8,
+      "fin": 35.28,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "Pero",
+      "inicio": 35.32,
+      "fin": 35.44,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 35.48,
+      "fin": 35.52,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "noche",
+      "inicio": 35.6,
+      "fin": 35.76,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 35.84,
+      "fin": 35.92,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 35.96,
+      "fin": 36,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "cumpleaños,",
+      "inicio": 36.08,
+      "fin": 36.72,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "escuché",
+      "inicio": 36.8,
+      "fin": 37.12,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "tres",
+      "inicio": 37.2,
+      "fin": 37.44,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "golpes",
+      "inicio": 37.52,
+      "fin": 37.84,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "que",
+      "inicio": 37.88,
+      "fin": 37.92,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "provenían",
+      "inicio": 38,
+      "fin": 38.4,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 38.44,
+      "fin": 38.48,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "su",
+      "inicio": 38.52,
+      "fin": 38.56,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "interior.",
+      "inicio": 38.64,
+      "fin": 39.2,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "Asustado,",
+      "inicio": 39.28,
+      "fin": 39.92,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "decidí",
+      "inicio": 40.04,
+      "fin": 40.32,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "abrirla.",
+      "inicio": 40.4,
+      "fin": 40.96,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "Dentro",
+      "inicio": 41.04,
+      "fin": 41.36,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "encontré",
+      "inicio": 41.52,
+      "fin": 41.92,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 42,
+      "fin": 42.08,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "llave",
+      "inicio": 42.16,
+      "fin": 42.32,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "dorada",
+      "inicio": 42.36,
+      "fin": 42.72,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 42.76,
+      "fin": 42.8,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 42.88,
+      "fin": 42.96,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "pequeña",
+      "inicio": 43.04,
+      "fin": 43.36,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "nota",
+      "inicio": 43.44,
+      "fin": 43.68,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "que",
+      "inicio": 43.72,
+      "fin": 43.76,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "decía:",
+      "inicio": 43.84,
+      "fin": 44.4,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "«Tu",
+      "inicio": 44.427,
+      "fin": 44.48,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "destino",
+      "inicio": 44.56,
+      "fin": 45.04,
+      "frase": 11,
+      "clave": true
+    },
+    {
+      "texto": "no",
+      "inicio": 45.2,
+      "fin": 45.36,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "está",
+      "inicio": 45.48,
+      "fin": 45.64,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "escrito».",
+      "inicio": 45.68,
+      "fin": 46.4,
+      "frase": 11,
+      "clave": true
+    },
+    {
+      "texto": "De",
+      "inicio": 46.44,
+      "fin": 46.48,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "repente,",
+      "inicio": 46.56,
+      "fin": 47.04,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "todas",
+      "inicio": 47.12,
+      "fin": 47.36,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 47.44,
+      "fin": 47.52,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "alarmas",
+      "inicio": 47.64,
+      "fin": 47.92,
+      "frase": 12,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 47.96,
+      "fin": 48,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 48.04,
+      "fin": 48.08,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "ciudad",
+      "inicio": 48.12,
+      "fin": 48.4,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "comenzaron",
+      "inicio": 48.48,
+      "fin": 48.96,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 49,
+      "fin": 49.04,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "sonar.",
+      "inicio": 49.12,
+      "fin": 49.52,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "El",
+      "inicio": 49.56,
+      "fin": 49.6,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "alcalde",
+      "inicio": 49.68,
+      "fin": 50,
+      "frase": 13,
+      "clave": true
+    },
+    {
+      "texto": "apareció",
+      "inicio": 50.04,
+      "fin": 50.4,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 50.44,
+      "fin": 50.48,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 50.56,
+      "fin": 50.64,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "pantallas",
+      "inicio": 50.72,
+      "fin": 51.04,
+      "frase": 13,
+      "clave": true
+    },
+    {
+      "texto": "gigantes",
+      "inicio": 51.12,
+      "fin": 51.52,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 51.6,
+      "fin": 51.653,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "anunció:",
+      "inicio": 51.707,
+      "fin": 52.32,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "«¡La",
+      "inicio": 52.34,
+      "fin": 52.4,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "caja",
+      "inicio": 52.48,
+      "fin": 52.72,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "negra",
+      "inicio": 52.8,
+      "fin": 53.12,
+      "frase": 14,
+      "clave": true
+    },
+    {
+      "texto": "ha",
+      "inicio": 53.2,
+      "fin": 53.28,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "sido",
+      "inicio": 53.36,
+      "fin": 53.52,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "abierta!",
+      "inicio": 53.6,
+      "fin": 54.16,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "¡Capturen",
+      "inicio": 54.293,
+      "fin": 54.64,
+      "frase": 14,
+      "clave": true
+    },
+    {
+      "texto": "al",
+      "inicio": 54.68,
+      "fin": 54.72,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "muchacho!».",
+      "inicio": 54.8,
+      "fin": 55.493,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "Sin",
+      "inicio": 55.547,
+      "fin": 55.6,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "entender",
+      "inicio": 55.68,
+      "fin": 56,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 56.04,
+      "fin": 56.08,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 56.16,
+      "fin": 56.24,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "sucedía,",
+      "inicio": 56.32,
+      "fin": 56.8,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "escapé",
+      "inicio": 56.92,
+      "fin": 57.24,
+      "frase": 15,
+      "clave": true
+    },
+    {
+      "texto": "hasta",
+      "inicio": 57.28,
+      "fin": 57.44,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "las",
+      "inicio": 57.52,
+      "fin": 57.6,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "afueras",
+      "inicio": 57.68,
+      "fin": 57.96,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 58,
+      "fin": 58.04,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 58.08,
+      "fin": 58.12,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "ciudad.",
+      "inicio": 58.16,
+      "fin": 58.64,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "Allí",
+      "inicio": 58.72,
+      "fin": 59.04,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "encontré",
+      "inicio": 59.12,
+      "fin": 59.48,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 59.52,
+      "fin": 59.6,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "enorme",
+      "inicio": 59.68,
+      "fin": 60.16,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "puerta",
+      "inicio": 60.2,
+      "fin": 60.48,
+      "frase": 16,
+      "clave": true
+    },
+    {
+      "texto": "escondida",
+      "inicio": 60.56,
+      "fin": 60.96,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "detrás",
+      "inicio": 61.04,
+      "fin": 61.36,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 61.4,
+      "fin": 61.44,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 61.52,
+      "fin": 61.6,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "muralla.",
+      "inicio": 61.68,
+      "fin": 62.16,
+      "frase": 16,
+      "clave": true
+    },
+    {
+      "texto": "Introduje",
+      "inicio": 62.24,
+      "fin": 62.64,
+      "frase": 17,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 62.68,
+      "fin": 62.72,
+      "frase": 17,
+      "clave": false
+    },
+    {
+      "texto": "llave",
+      "inicio": 62.8,
+      "fin": 63.12,
+      "frase": 17,
+      "clave": true
+    },
+    {
+      "texto": "y,",
+      "inicio": 63.2,
+      "fin": 63.32,
+      "frase": 17,
+      "clave": false
+    },
+    {
+      "texto": "cuando",
+      "inicio": 63.36,
+      "fin": 63.52,
+      "frase": 17,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 63.56,
+      "fin": 63.6,
+      "frase": 17,
+      "clave": false
+    },
+    {
+      "texto": "puerta",
+      "inicio": 63.68,
+      "fin": 63.92,
+      "frase": 17,
+      "clave": false
+    },
+    {
+      "texto": "se",
+      "inicio": 63.96,
+      "fin": 64,
+      "frase": 17,
+      "clave": false
+    },
+    {
+      "texto": "abrió,",
+      "inicio": 64.08,
+      "fin": 64.48,
+      "frase": 17,
+      "clave": false
+    },
+    {
+      "texto": "descubrí",
+      "inicio": 64.56,
+      "fin": 65.04,
+      "frase": 17,
+      "clave": false
+    },
+    {
+      "texto": "algo",
+      "inicio": 65.2,
+      "fin": 65.36,
+      "frase": 17,
+      "clave": false
+    },
+    {
+      "texto": "aterrador.",
+      "inicio": 65.44,
+      "fin": 66.08,
+      "frase": 17,
+      "clave": true
+    },
+    {
+      "texto": "Había",
+      "inicio": 66.16,
+      "fin": 66.56,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "miles",
+      "inicio": 66.667,
+      "fin": 66.88,
+      "frase": 18,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 66.92,
+      "fin": 66.96,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "ciudades",
+      "inicio": 67.04,
+      "fin": 67.36,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "como",
+      "inicio": 67.44,
+      "fin": 67.6,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 67.64,
+      "fin": 67.68,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "nuestra,",
+      "inicio": 67.76,
+      "fin": 68.16,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "controladas",
+      "inicio": 68.36,
+      "fin": 68.8,
+      "frase": 18,
+      "clave": true
+    },
+    {
+      "texto": "desde",
+      "inicio": 68.88,
+      "fin": 69.04,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 69.12,
+      "fin": 69.2,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "gigantesca",
+      "inicio": 69.28,
+      "fin": 69.92,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "sala.",
+      "inicio": 70,
+      "fin": 70.4,
+      "frase": 18,
+      "clave": false
+    },
+    {
+      "texto": "Nuestras",
+      "inicio": 70.44,
+      "fin": 70.8,
+      "frase": 19,
+      "clave": false
+    },
+    {
+      "texto": "vidas,",
+      "inicio": 70.92,
+      "fin": 71.28,
+      "frase": 19,
+      "clave": false
+    },
+    {
+      "texto": "profesiones",
+      "inicio": 71.4,
+      "fin": 72,
+      "frase": 19,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 72.04,
+      "fin": 72.08,
+      "frase": 19,
+      "clave": false
+    },
+    {
+      "texto": "decisiones",
+      "inicio": 72.32,
+      "fin": 72.72,
+      "frase": 19,
+      "clave": false
+    },
+    {
+      "texto": "habían",
+      "inicio": 72.8,
+      "fin": 73.12,
+      "frase": 19,
+      "clave": false
+    },
+    {
+      "texto": "sido",
+      "inicio": 73.2,
+      "fin": 73.36,
+      "frase": 19,
+      "clave": false
+    },
+    {
+      "texto": "programadas",
+      "inicio": 73.52,
+      "fin": 73.92,
+      "frase": 19,
+      "clave": true
+    },
+    {
+      "texto": "desde",
+      "inicio": 74,
+      "fin": 74.16,
+      "frase": 19,
+      "clave": false
+    },
+    {
+      "texto": "nuestro",
+      "inicio": 74.2,
+      "fin": 74.44,
+      "frase": 19,
+      "clave": false
+    },
+    {
+      "texto": "nacimiento.",
+      "inicio": 74.48,
+      "fin": 75.2,
+      "frase": 19,
+      "clave": false
+    },
+    {
+      "texto": "Pero",
+      "inicio": 75.253,
+      "fin": 75.36,
+      "frase": 20,
+      "clave": false
+    },
+    {
+      "texto": "lo",
+      "inicio": 75.44,
+      "fin": 75.52,
+      "frase": 20,
+      "clave": false
+    },
+    {
+      "texto": "más",
+      "inicio": 75.6,
+      "fin": 75.76,
+      "frase": 20,
+      "clave": false
+    },
+    {
+      "texto": "aterrador",
+      "inicio": 75.84,
+      "fin": 76.32,
+      "frase": 20,
+      "clave": false
+    },
+    {
+      "texto": "fue",
+      "inicio": 76.4,
+      "fin": 76.56,
+      "frase": 20,
+      "clave": false
+    },
+    {
+      "texto": "encontrar",
+      "inicio": 76.64,
+      "fin": 77.04,
+      "frase": 20,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 77.12,
+      "fin": 77.2,
+      "frase": 20,
+      "clave": false
+    },
+    {
+      "texto": "pantalla",
+      "inicio": 77.24,
+      "fin": 77.68,
+      "frase": 20,
+      "clave": false
+    },
+    {
+      "texto": "con",
+      "inicio": 77.76,
+      "fin": 77.84,
+      "frase": 20,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 77.92,
+      "fin": 78,
+      "frase": 20,
+      "clave": false
+    },
+    {
+      "texto": "rostro",
+      "inicio": 78.12,
+      "fin": 78.48,
+      "frase": 20,
+      "clave": true
+    },
+    {
+      "texto": "y",
+      "inicio": 78.52,
+      "fin": 78.56,
+      "frase": 20,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 78.64,
+      "fin": 78.72,
+      "frase": 20,
+      "clave": false
+    },
+    {
+      "texto": "mensaje",
+      "inicio": 78.92,
+      "fin": 79.12,
+      "frase": 20,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 79.2,
+      "fin": 79.28,
+      "frase": 20,
+      "clave": false
+    },
+    {
+      "texto": "decía:",
+      "inicio": 79.36,
+      "fin": 79.92,
+      "frase": 20,
+      "clave": false
+    },
+    {
+      "texto": "«Experimento",
+      "inicio": 80.133,
+      "fin": 80.64,
+      "frase": 21,
+      "clave": true
+    },
+    {
+      "texto": "número",
+      "inicio": 80.72,
+      "fin": 80.96,
+      "frase": 21,
+      "clave": false
+    },
+    {
+      "texto": "uno.",
+      "inicio": 81.04,
+      "fin": 81.52,
+      "frase": 21,
+      "clave": false
+    },
+    {
+      "texto": "Sujeto",
+      "inicio": 81.56,
+      "fin": 81.92,
+      "frase": 21,
+      "clave": false
+    },
+    {
+      "texto": "consciente».",
+      "inicio": 82,
+      "fin": 82.8,
+      "frase": 21,
+      "clave": true
+    },
+    {
+      "texto": "En",
+      "inicio": 82.88,
+      "fin": 82.96,
+      "frase": 22,
+      "clave": false
+    },
+    {
+      "texto": "ese",
+      "inicio": 83.04,
+      "fin": 83.12,
+      "frase": 22,
+      "clave": false
+    },
+    {
+      "texto": "momento",
+      "inicio": 83.2,
+      "fin": 83.68,
+      "frase": 22,
+      "clave": false
+    },
+    {
+      "texto": "comprendí",
+      "inicio": 83.76,
+      "fin": 84.08,
+      "frase": 22,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 84.12,
+      "fin": 84.16,
+      "frase": 22,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 84.24,
+      "fin": 84.32,
+      "frase": 22,
+      "clave": false
+    },
+    {
+      "texto": "caja",
+      "inicio": 84.4,
+      "fin": 84.72,
+      "frase": 22,
+      "clave": false
+    },
+    {
+      "texto": "no",
+      "inicio": 84.8,
+      "fin": 84.88,
+      "frase": 22,
+      "clave": false
+    },
+    {
+      "texto": "contenía",
+      "inicio": 85,
+      "fin": 85.36,
+      "frase": 22,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 85.4,
+      "fin": 85.44,
+      "frase": 22,
+      "clave": false
+    },
+    {
+      "texto": "destino…",
+      "inicio": 85.52,
+      "fin": 86.08,
+      "frase": 22,
+      "clave": true
+    },
+    {
+      "texto": "Contenía",
+      "inicio": 86.2,
+      "fin": 86.64,
+      "frase": 23,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 86.68,
+      "fin": 86.72,
+      "frase": 23,
+      "clave": false
+    },
+    {
+      "texto": "oportunidad",
+      "inicio": 86.76,
+      "fin": 87.36,
+      "frase": 23,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 87.44,
+      "fin": 87.52,
+      "frase": 23,
+      "clave": false
+    },
+    {
+      "texto": "cambiar",
+      "inicio": 87.6,
+      "fin": 88,
+      "frase": 23,
+      "clave": true
+    },
+    {
+      "texto": "el",
+      "inicio": 88.04,
+      "fin": 88.08,
+      "frase": 23,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 88.16,
+      "fin": 88.24,
+      "frase": 23,
+      "clave": false
+    },
+    {
+      "texto": "todos.",
+      "inicio": 88.32,
+      "fin": 88.96,
+      "frase": 23,
+      "clave": true
+    }
+  ]
+}

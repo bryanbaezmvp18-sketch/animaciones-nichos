@@ -1,0 +1,1002 @@
+{
+  "firma": "2751914b6821",
+  "duracion": 39.895,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "En este pueblo, todos andan de cabeza.",
+      "clave": "pueblo",
+      "inicio": 0,
+      "fin": 2.043
+    },
+    {
+      "n": 2,
+      "texto": "Comemos de cabeza, dormimos de cabeza… ¡y hasta los perros caminan de manos!",
+      "clave": "Comemos",
+      "inicio": 2.055,
+      "fin": 6.244
+    },
+    {
+      "n": 3,
+      "texto": "La regla es una sola: tus pies jamás pueden tocar el suelo.",
+      "clave": "regla",
+      "inicio": 6.328,
+      "fin": 9.814
+    },
+    {
+      "n": 4,
+      "texto": "Nadie sabe por qué. Y el que pregunta… desaparece.",
+      "clave": "Nadie",
+      "inicio": 9.894,
+      "fin": 12.557
+    },
+    {
+      "n": 5,
+      "texto": "Mi abuelo preguntó. Solo encontramos sus zapatos.",
+      "clave": "abuelo",
+      "inicio": 12.587,
+      "fin": 15.063
+    },
+    {
+      "n": 6,
+      "texto": "Ayer, camino a la escuela, me resbalé…",
+      "clave": "escuela",
+      "inicio": 15.115,
+      "fin": 17.05
+    },
+    {
+      "n": 7,
+      "texto": "¡Y mis pies tocaron el suelo!",
+      "clave": "pies",
+      "inicio": 17.05,
+      "fin": 18.699
+    },
+    {
+      "n": 8,
+      "texto": "Todo el pueblo se quedó en silencio.",
+      "clave": "pueblo",
+      "inicio": 18.736,
+      "fin": 20.512
+    },
+    {
+      "n": 9,
+      "texto": "Entonces sentí un golpe… debajo de mí.",
+      "clave": "golpe",
+      "inicio": 20.549,
+      "fin": 22.802
+    },
+    {
+      "n": 10,
+      "texto": "Luego otro. Y otro.",
+      "clave": "otro",
+      "inicio": 22.882,
+      "fin": 24.023
+    },
+    {
+      "n": 11,
+      "texto": "Miré hacia abajo… y el suelo era de cristal.",
+      "clave": "abajo",
+      "inicio": 24.023,
+      "fin": 26.708
+    },
+    {
+      "n": 12,
+      "texto": "Del otro lado había un pueblo igual al nuestro… con todos de pie.",
+      "clave": "lado",
+      "inicio": 26.71,
+      "fin": 30.099
+    },
+    {
+      "n": 13,
+      "texto": "Y mi abuelo golpeaba el cristal, gritando:",
+      "clave": "abuelo",
+      "inicio": 30.13,
+      "fin": 32.288
+    },
+    {
+      "n": 14,
+      "texto": "—¡No estás de cabeza tú! ¡Es el mundo el que está al revés!",
+      "clave": "cabeza",
+      "inicio": 32.354,
+      "fin": 35.18
+    },
+    {
+      "n": 15,
+      "texto": "Y el cristal… empezó a romperse.",
+      "clave": "cristal",
+      "inicio": 35.219,
+      "fin": 37.295
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "En",
+      "inicio": 0,
+      "fin": 0.16,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "este",
+      "inicio": 0.24,
+      "fin": 0.32,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "pueblo,",
+      "inicio": 0.4,
+      "fin": 0.782,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "todos",
+      "inicio": 0.947,
+      "fin": 1.147,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "andan",
+      "inicio": 1.267,
+      "fin": 1.387,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 1.467,
+      "fin": 1.507,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "cabeza.",
+      "inicio": 1.547,
+      "fin": 2.043,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "Comemos",
+      "inicio": 2.055,
+      "fin": 2.455,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 2.495,
+      "fin": 2.535,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "cabeza,",
+      "inicio": 2.575,
+      "fin": 3.255,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "dormimos",
+      "inicio": 3.335,
+      "fin": 3.735,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 3.775,
+      "fin": 3.815,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "cabeza…",
+      "inicio": 3.895,
+      "fin": 4.41,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "¡y",
+      "inicio": 4.431,
+      "fin": 4.484,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "hasta",
+      "inicio": 4.564,
+      "fin": 4.724,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 4.804,
+      "fin": 4.884,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "perros",
+      "inicio": 4.964,
+      "fin": 5.284,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "caminan",
+      "inicio": 5.324,
+      "fin": 5.684,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 5.724,
+      "fin": 5.764,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "manos!",
+      "inicio": 5.844,
+      "fin": 6.244,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "La",
+      "inicio": 6.328,
+      "fin": 6.408,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "regla",
+      "inicio": 6.488,
+      "fin": 6.728,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "es",
+      "inicio": 6.808,
+      "fin": 6.968,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 7.048,
+      "fin": 7.208,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "sola:",
+      "inicio": 7.288,
+      "fin": 7.633,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "tus",
+      "inicio": 7.685,
+      "fin": 7.792,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "pies",
+      "inicio": 7.872,
+      "fin": 8.112,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "jamás",
+      "inicio": 8.192,
+      "fin": 8.672,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "pueden",
+      "inicio": 8.752,
+      "fin": 8.992,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "tocar",
+      "inicio": 9.072,
+      "fin": 9.312,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 9.352,
+      "fin": 9.392,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "suelo.",
+      "inicio": 9.472,
+      "fin": 9.814,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "Nadie",
+      "inicio": 9.894,
+      "fin": 10.134,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "sabe",
+      "inicio": 10.214,
+      "fin": 10.374,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "por",
+      "inicio": 10.454,
+      "fin": 10.534,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "qué.",
+      "inicio": 10.614,
+      "fin": 10.863,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "Y",
+      "inicio": 10.863,
+      "fin": 10.94,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 10.98,
+      "fin": 11.02,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 11.06,
+      "fin": 11.1,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "pregunta…",
+      "inicio": 11.18,
+      "fin": 11.826,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "desaparece.",
+      "inicio": 11.864,
+      "fin": 12.557,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "Mi",
+      "inicio": 12.587,
+      "fin": 12.667,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "abuelo",
+      "inicio": 12.707,
+      "fin": 12.987,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "preguntó.",
+      "inicio": 13.067,
+      "fin": 13.467,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Solo",
+      "inicio": 13.551,
+      "fin": 13.791,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "encontramos",
+      "inicio": 13.871,
+      "fin": 14.351,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "sus",
+      "inicio": 14.391,
+      "fin": 14.431,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "zapatos.",
+      "inicio": 14.551,
+      "fin": 15.063,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "Ayer,",
+      "inicio": 15.115,
+      "fin": 15.515,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "camino",
+      "inicio": 15.595,
+      "fin": 15.755,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 15.835,
+      "fin": 15.862,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 15.888,
+      "fin": 15.915,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "escuela,",
+      "inicio": 15.995,
+      "fin": 16.475,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "me",
+      "inicio": 16.515,
+      "fin": 16.555,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "resbalé…",
+      "inicio": 16.635,
+      "fin": 17.05,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "¡Y",
+      "inicio": 17.05,
+      "fin": 17.099,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "mis",
+      "inicio": 17.179,
+      "fin": 17.339,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "pies",
+      "inicio": 17.419,
+      "fin": 17.659,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "tocaron",
+      "inicio": 17.779,
+      "fin": 18.059,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 18.139,
+      "fin": 18.219,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "suelo!",
+      "inicio": 18.299,
+      "fin": 18.699,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "Todo",
+      "inicio": 18.736,
+      "fin": 18.976,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 19.056,
+      "fin": 19.136,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "pueblo",
+      "inicio": 19.176,
+      "fin": 19.456,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "se",
+      "inicio": 19.536,
+      "fin": 19.616,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "quedó",
+      "inicio": 19.656,
+      "fin": 19.856,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "en",
+      "inicio": 19.896,
+      "fin": 19.936,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "silencio.",
+      "inicio": 20.016,
+      "fin": 20.512,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 20.549,
+      "fin": 21.109,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "sentí",
+      "inicio": 21.269,
+      "fin": 21.549,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 21.589,
+      "fin": 21.669,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "golpe…",
+      "inicio": 21.749,
+      "fin": 22.15,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "debajo",
+      "inicio": 22.23,
+      "fin": 22.47,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 22.51,
+      "fin": 22.55,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "mí.",
+      "inicio": 22.63,
+      "fin": 22.802,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "Luego",
+      "inicio": 22.882,
+      "fin": 23.042,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "otro.",
+      "inicio": 23.122,
+      "fin": 23.466,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "Y",
+      "inicio": 23.495,
+      "fin": 23.575,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "otro.",
+      "inicio": 23.655,
+      "fin": 24.023,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "Miré",
+      "inicio": 24.023,
+      "fin": 24.249,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "hacia",
+      "inicio": 24.289,
+      "fin": 24.489,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "abajo…",
+      "inicio": 24.569,
+      "fin": 24.977,
+      "frase": 11,
+      "clave": true
+    },
+    {
+      "texto": "y",
+      "inicio": 25.011,
+      "fin": 25.051,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 25.091,
+      "fin": 25.131,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "suelo",
+      "inicio": 25.291,
+      "fin": 25.611,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "era",
+      "inicio": 25.771,
+      "fin": 25.931,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 25.971,
+      "fin": 26.011,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "cristal.",
+      "inicio": 26.091,
+      "fin": 26.708,
+      "frase": 11,
+      "clave": true
+    },
+    {
+      "texto": "Del",
+      "inicio": 26.71,
+      "fin": 26.87,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "otro",
+      "inicio": 26.91,
+      "fin": 27.03,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "lado",
+      "inicio": 27.11,
+      "fin": 27.35,
+      "frase": 12,
+      "clave": true
+    },
+    {
+      "texto": "había",
+      "inicio": 27.43,
+      "fin": 27.67,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 27.75,
+      "fin": 27.83,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "pueblo",
+      "inicio": 27.91,
+      "fin": 28.07,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "igual",
+      "inicio": 28.23,
+      "fin": 28.55,
+      "frase": 12,
+      "clave": true
+    },
+    {
+      "texto": "al",
+      "inicio": 28.63,
+      "fin": 28.71,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "nuestro…",
+      "inicio": 28.79,
+      "fin": 29.155,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "con",
+      "inicio": 29.235,
+      "fin": 29.315,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "todos",
+      "inicio": 29.4,
+      "fin": 29.72,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 29.76,
+      "fin": 29.8,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "pie.",
+      "inicio": 29.88,
+      "fin": 30.099,
+      "frase": 12,
+      "clave": true
+    },
+    {
+      "texto": "Y",
+      "inicio": 30.13,
+      "fin": 30.17,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 30.21,
+      "fin": 30.29,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "abuelo",
+      "inicio": 30.37,
+      "fin": 30.61,
+      "frase": 13,
+      "clave": true
+    },
+    {
+      "texto": "golpeaba",
+      "inicio": 30.69,
+      "fin": 31.17,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 31.21,
+      "fin": 31.25,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "cristal,",
+      "inicio": 31.29,
+      "fin": 31.73,
+      "frase": 13,
+      "clave": true
+    },
+    {
+      "texto": "gritando:",
+      "inicio": 31.77,
+      "fin": 32.288,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "—¡No",
+      "inicio": 32.354,
+      "fin": 32.434,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "estás",
+      "inicio": 32.514,
+      "fin": 32.834,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 32.874,
+      "fin": 32.914,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "cabeza",
+      "inicio": 32.954,
+      "fin": 33.234,
+      "frase": 14,
+      "clave": true
+    },
+    {
+      "texto": "tú!",
+      "inicio": 33.314,
+      "fin": 33.597,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "¡Es",
+      "inicio": 33.65,
+      "fin": 33.757,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 33.797,
+      "fin": 33.837,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "mundo",
+      "inicio": 33.917,
+      "fin": 34.157,
+      "frase": 14,
+      "clave": true
+    },
+    {
+      "texto": "el",
+      "inicio": 34.237,
+      "fin": 34.317,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 34.357,
+      "fin": 34.397,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "está",
+      "inicio": 34.477,
+      "fin": 34.597,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "al",
+      "inicio": 34.637,
+      "fin": 34.677,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "revés!",
+      "inicio": 34.717,
+      "fin": 35.18,
+      "frase": 14,
+      "clave": true
+    },
+    {
+      "texto": "Y",
+      "inicio": 35.219,
+      "fin": 35.259,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 35.299,
+      "fin": 35.339,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "cristal…",
+      "inicio": 35.419,
+      "fin": 36.034,
+      "frase": 15,
+      "clave": true
+    },
+    {
+      "texto": "empezó",
+      "inicio": 36.095,
+      "fin": 36.415,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 36.442,
+      "fin": 36.468,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "romperse.",
+      "inicio": 36.495,
+      "fin": 37.295,
+      "frase": 15,
+      "clave": true
+    }
+  ]
+}

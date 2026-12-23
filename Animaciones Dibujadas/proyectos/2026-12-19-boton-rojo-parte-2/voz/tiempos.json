@@ -1,0 +1,1121 @@
+{
+  "firma": "dbd84ac5c00b",
+  "duracion": 45.843,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "En este mundo, presioné un botón prohibido y ahora toda la humanidad quería eliminarme.",
+      "clave": "eliminarme",
+      "inicio": 0,
+      "fin": 4.556
+    },
+    {
+      "n": 2,
+      "texto": "El tiempo volvió a la normalidad y millones de ojos se iluminaron de rojo.",
+      "clave": "rojo",
+      "inicio": 4.633,
+      "fin": 8.318
+    },
+    {
+      "n": 3,
+      "texto": "¡Hasta mi abuela comenzó a perseguirme!",
+      "clave": "abuela",
+      "inicio": 8.344,
+      "fin": 10.143
+    },
+    {
+      "n": 4,
+      "texto": "—¡Abuela, pero si ayer te compré tus medicamentos!",
+      "clave": "medicamentos",
+      "inicio": 10.183,
+      "fin": 12.529
+    },
+    {
+      "n": 5,
+      "texto": "Corrí desesperadamente hasta encontrar una puerta flotando en medio de la calle.",
+      "clave": "puerta",
+      "inicio": 12.542,
+      "fin": 16.235
+    },
+    {
+      "n": 6,
+      "texto": "Al atravesarla, descubrí una gigantesca sala de computadoras.",
+      "clave": "computadoras",
+      "inicio": 16.274,
+      "fin": 19.525
+    },
+    {
+      "n": 7,
+      "texto": "En una pantalla aparecía mi nombre.",
+      "clave": "nombre",
+      "inicio": 19.549,
+      "fin": 21.402
+    },
+    {
+      "n": 8,
+      "texto": "«Último humano real dentro de la simulación».",
+      "clave": "humano",
+      "inicio": 21.429,
+      "fin": 23.94
+    },
+    {
+      "n": 9,
+      "texto": "Entonces comprendí que todos los demás eran inteligencia artificial.",
+      "clave": "inteligencia",
+      "inicio": 24.06,
+      "fin": 27.386
+    },
+    {
+      "n": 10,
+      "texto": "Encontré un botón que decía «Salir del juego».",
+      "clave": "Salir",
+      "inicio": 27.435,
+      "fin": 29.866
+    },
+    {
+      "n": 11,
+      "texto": "¡Huss, huss, huss! Esta vez sí sé lo que hago.",
+      "clave": "sé",
+      "inicio": 29.873,
+      "fin": 32.581
+    },
+    {
+      "n": 12,
+      "texto": "Lo presioné y desperté en mi habitación, con unas gafas de realidad virtual.",
+      "clave": "desperté",
+      "inicio": 32.641,
+      "fin": 36.373
+    },
+    {
+      "n": 13,
+      "texto": "Mi madre entró y me dijo:",
+      "clave": "madre",
+      "inicio": 36.413,
+      "fin": 37.734
+    },
+    {
+      "n": 14,
+      "texto": "—¿Ya terminaste de jugar?",
+      "clave": "jugar",
+      "inicio": 37.754,
+      "fin": 38.818
+    },
+    {
+      "n": 15,
+      "texto": "Miré el reloj… ¡solo habían pasado cinco minutos!",
+      "clave": "cinco",
+      "inicio": 38.934,
+      "fin": 41.843
+    },
+    {
+      "n": 16,
+      "texto": "¡Y yo había vivido dieciocho años dentro de ese juego!",
+      "clave": "dieciocho",
+      "inicio": 41.883,
+      "fin": 45.043
+    }
+  ],
+  "palabras": [
+    {
+      "texto": "En",
+      "inicio": 0,
+      "fin": 0.16,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "este",
+      "inicio": 0.28,
+      "fin": 0.4,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "mundo,",
+      "inicio": 0.507,
+      "fin": 0.88,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "presioné",
+      "inicio": 1,
+      "fin": 1.36,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 1.4,
+      "fin": 1.44,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "botón",
+      "inicio": 1.52,
+      "fin": 1.76,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "prohibido",
+      "inicio": 1.84,
+      "fin": 2.24,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 2.4,
+      "fin": 2.48,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "ahora",
+      "inicio": 2.56,
+      "fin": 2.794,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "toda",
+      "inicio": 2.794,
+      "fin": 3.033,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 3.073,
+      "fin": 3.113,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "humanidad",
+      "inicio": 3.233,
+      "fin": 3.593,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "quería",
+      "inicio": 3.673,
+      "fin": 3.913,
+      "frase": 1,
+      "clave": false
+    },
+    {
+      "texto": "eliminarme.",
+      "inicio": 4.033,
+      "fin": 4.556,
+      "frase": 1,
+      "clave": true
+    },
+    {
+      "texto": "El",
+      "inicio": 4.633,
+      "fin": 4.713,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "tiempo",
+      "inicio": 4.753,
+      "fin": 5.033,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "volvió",
+      "inicio": 5.073,
+      "fin": 5.353,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 5.393,
+      "fin": 5.433,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 5.473,
+      "fin": 5.513,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "normalidad",
+      "inicio": 5.593,
+      "fin": 6.153,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 6.193,
+      "fin": 6.233,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "millones",
+      "inicio": 6.313,
+      "fin": 6.793,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 6.833,
+      "fin": 6.873,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "ojos",
+      "inicio": 6.953,
+      "fin": 7.193,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "se",
+      "inicio": 7.233,
+      "fin": 7.273,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "iluminaron",
+      "inicio": 7.353,
+      "fin": 7.833,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 7.873,
+      "fin": 7.913,
+      "frase": 2,
+      "clave": false
+    },
+    {
+      "texto": "rojo.",
+      "inicio": 7.993,
+      "fin": 8.318,
+      "frase": 2,
+      "clave": true
+    },
+    {
+      "texto": "¡Hasta",
+      "inicio": 8.344,
+      "fin": 8.557,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 8.597,
+      "fin": 8.637,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "abuela",
+      "inicio": 8.717,
+      "fin": 9.037,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "comenzó",
+      "inicio": 9.117,
+      "fin": 9.384,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "a",
+      "inicio": 9.41,
+      "fin": 9.437,
+      "frase": 3,
+      "clave": false
+    },
+    {
+      "texto": "perseguirme!",
+      "inicio": 9.517,
+      "fin": 10.143,
+      "frase": 3,
+      "clave": true
+    },
+    {
+      "texto": "—¡Abuela,",
+      "inicio": 10.183,
+      "fin": 10.703,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "pero",
+      "inicio": 10.743,
+      "fin": 10.823,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "si",
+      "inicio": 10.863,
+      "fin": 10.943,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "ayer",
+      "inicio": 11.063,
+      "fin": 11.183,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "te",
+      "inicio": 11.223,
+      "fin": 11.263,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "compré",
+      "inicio": 11.343,
+      "fin": 11.503,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "tus",
+      "inicio": 11.583,
+      "fin": 11.663,
+      "frase": 4,
+      "clave": false
+    },
+    {
+      "texto": "medicamentos!",
+      "inicio": 11.743,
+      "fin": 12.529,
+      "frase": 4,
+      "clave": true
+    },
+    {
+      "texto": "Corrí",
+      "inicio": 12.542,
+      "fin": 12.782,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "desesperadamente",
+      "inicio": 12.902,
+      "fin": 13.822,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "hasta",
+      "inicio": 13.875,
+      "fin": 13.982,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "encontrar",
+      "inicio": 14.062,
+      "fin": 14.382,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 14.462,
+      "fin": 14.542,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "puerta",
+      "inicio": 14.622,
+      "fin": 14.862,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "flotando",
+      "inicio": 14.902,
+      "fin": 15.342,
+      "frase": 5,
+      "clave": true
+    },
+    {
+      "texto": "en",
+      "inicio": 15.382,
+      "fin": 15.422,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "medio",
+      "inicio": 15.502,
+      "fin": 15.662,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 15.742,
+      "fin": 15.782,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 15.822,
+      "fin": 15.862,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "calle.",
+      "inicio": 15.902,
+      "fin": 16.235,
+      "frase": 5,
+      "clave": false
+    },
+    {
+      "texto": "Al",
+      "inicio": 16.274,
+      "fin": 16.314,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "atravesarla,",
+      "inicio": 16.394,
+      "fin": 17.034,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "descubrí",
+      "inicio": 17.114,
+      "fin": 17.434,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 17.514,
+      "fin": 17.594,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "gigantesca",
+      "inicio": 17.634,
+      "fin": 18.314,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "sala",
+      "inicio": 18.474,
+      "fin": 18.634,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 18.714,
+      "fin": 18.754,
+      "frase": 6,
+      "clave": false
+    },
+    {
+      "texto": "computadoras.",
+      "inicio": 18.794,
+      "fin": 19.525,
+      "frase": 6,
+      "clave": true
+    },
+    {
+      "texto": "En",
+      "inicio": 19.549,
+      "fin": 19.589,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "una",
+      "inicio": 19.669,
+      "fin": 19.749,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "pantalla",
+      "inicio": 19.829,
+      "fin": 20.309,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "aparecía",
+      "inicio": 20.389,
+      "fin": 20.869,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 20.949,
+      "fin": 21.029,
+      "frase": 7,
+      "clave": false
+    },
+    {
+      "texto": "nombre.",
+      "inicio": 21.189,
+      "fin": 21.402,
+      "frase": 7,
+      "clave": true
+    },
+    {
+      "texto": "«Último",
+      "inicio": 21.429,
+      "fin": 21.802,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "humano",
+      "inicio": 21.882,
+      "fin": 22.202,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "real",
+      "inicio": 22.282,
+      "fin": 22.602,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "dentro",
+      "inicio": 22.682,
+      "fin": 23.002,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 23.042,
+      "fin": 23.082,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "la",
+      "inicio": 23.122,
+      "fin": 23.162,
+      "frase": 8,
+      "clave": false
+    },
+    {
+      "texto": "simulación».",
+      "inicio": 23.242,
+      "fin": 23.94,
+      "frase": 8,
+      "clave": true
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 24.06,
+      "fin": 24.42,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "comprendí",
+      "inicio": 24.5,
+      "fin": 24.9,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 25.02,
+      "fin": 25.056,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "todos",
+      "inicio": 25.176,
+      "fin": 25.296,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "los",
+      "inicio": 25.376,
+      "fin": 25.456,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "demás",
+      "inicio": 25.576,
+      "fin": 25.856,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "eran",
+      "inicio": 25.936,
+      "fin": 26.096,
+      "frase": 9,
+      "clave": false
+    },
+    {
+      "texto": "inteligencia",
+      "inicio": 26.176,
+      "fin": 26.736,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "artificial.",
+      "inicio": 26.816,
+      "fin": 27.386,
+      "frase": 9,
+      "clave": true
+    },
+    {
+      "texto": "Encontré",
+      "inicio": 27.435,
+      "fin": 27.795,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "un",
+      "inicio": 27.835,
+      "fin": 27.915,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "botón",
+      "inicio": 27.995,
+      "fin": 28.235,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "que",
+      "inicio": 28.275,
+      "fin": 28.315,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "decía",
+      "inicio": 28.395,
+      "fin": 28.715,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "«Salir",
+      "inicio": 28.875,
+      "fin": 29.275,
+      "frase": 10,
+      "clave": true
+    },
+    {
+      "texto": "del",
+      "inicio": 29.355,
+      "fin": 29.435,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "juego».",
+      "inicio": 29.515,
+      "fin": 29.866,
+      "frase": 10,
+      "clave": false
+    },
+    {
+      "texto": "¡Huss,",
+      "inicio": 29.873,
+      "fin": 30.233,
+      "frase": 11,
+      "clave": true
+    },
+    {
+      "texto": "huss,",
+      "inicio": 30.273,
+      "fin": 30.633,
+      "frase": 11,
+      "clave": true
+    },
+    {
+      "texto": "huss!",
+      "inicio": 30.673,
+      "fin": 31.06,
+      "frase": 11,
+      "clave": true
+    },
+    {
+      "texto": "Esta",
+      "inicio": 31.207,
+      "fin": 31.367,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "vez",
+      "inicio": 31.447,
+      "fin": 31.687,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "sí",
+      "inicio": 31.714,
+      "fin": 31.767,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "sé",
+      "inicio": 31.927,
+      "fin": 32.007,
+      "frase": 11,
+      "clave": true
+    },
+    {
+      "texto": "lo",
+      "inicio": 32.087,
+      "fin": 32.167,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "que",
+      "inicio": 32.207,
+      "fin": 32.247,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "hago.",
+      "inicio": 32.327,
+      "fin": 32.581,
+      "frase": 11,
+      "clave": false
+    },
+    {
+      "texto": "Lo",
+      "inicio": 32.641,
+      "fin": 32.721,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "presioné",
+      "inicio": 32.801,
+      "fin": 33.281,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 33.321,
+      "fin": 33.361,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "desperté",
+      "inicio": 33.441,
+      "fin": 33.841,
+      "frase": 12,
+      "clave": true
+    },
+    {
+      "texto": "en",
+      "inicio": 33.881,
+      "fin": 33.921,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "mi",
+      "inicio": 33.961,
+      "fin": 34.001,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "habitación,",
+      "inicio": 34.121,
+      "fin": 34.641,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "con",
+      "inicio": 34.681,
+      "fin": 34.721,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "unas",
+      "inicio": 34.801,
+      "fin": 34.961,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "gafas",
+      "inicio": 35.041,
+      "fin": 35.281,
+      "frase": 12,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 35.361,
+      "fin": 35.441,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "realidad",
+      "inicio": 35.561,
+      "fin": 35.841,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "virtual.",
+      "inicio": 35.921,
+      "fin": 36.373,
+      "frase": 12,
+      "clave": false
+    },
+    {
+      "texto": "Mi",
+      "inicio": 36.413,
+      "fin": 36.453,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "madre",
+      "inicio": 36.533,
+      "fin": 36.733,
+      "frase": 13,
+      "clave": true
+    },
+    {
+      "texto": "entró",
+      "inicio": 36.773,
+      "fin": 37.093,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "y",
+      "inicio": 37.133,
+      "fin": 37.173,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "me",
+      "inicio": 37.253,
+      "fin": 37.333,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "dijo:",
+      "inicio": 37.413,
+      "fin": 37.734,
+      "frase": 13,
+      "clave": false
+    },
+    {
+      "texto": "—¿Ya",
+      "inicio": 37.754,
+      "fin": 37.814,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "terminaste",
+      "inicio": 37.894,
+      "fin": 38.294,
+      "frase": 14,
+      "clave": true
+    },
+    {
+      "texto": "de",
+      "inicio": 38.374,
+      "fin": 38.454,
+      "frase": 14,
+      "clave": false
+    },
+    {
+      "texto": "jugar?",
+      "inicio": 38.561,
+      "fin": 38.818,
+      "frase": 14,
+      "clave": true
+    },
+    {
+      "texto": "Miré",
+      "inicio": 38.934,
+      "fin": 39.081,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "el",
+      "inicio": 39.107,
+      "fin": 39.134,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "reloj…",
+      "inicio": 39.214,
+      "fin": 39.683,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "¡solo",
+      "inicio": 39.71,
+      "fin": 39.923,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "habían",
+      "inicio": 39.963,
+      "fin": 40.243,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "pasado",
+      "inicio": 40.363,
+      "fin": 40.723,
+      "frase": 15,
+      "clave": false
+    },
+    {
+      "texto": "cinco",
+      "inicio": 40.803,
+      "fin": 41.043,
+      "frase": 15,
+      "clave": true
+    },
+    {
+      "texto": "minutos!",
+      "inicio": 41.123,
+      "fin": 41.843,
+      "frase": 15,
+      "clave": true
+    },
+    {
+      "texto": "¡Y",
+      "inicio": 41.883,
+      "fin": 41.963,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "yo",
+      "inicio": 42.003,
+      "fin": 42.083,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "había",
+      "inicio": 42.163,
+      "fin": 42.323,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "vivido",
+      "inicio": 42.403,
+      "fin": 42.803,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "dieciocho",
+      "inicio": 42.923,
+      "fin": 43.523,
+      "frase": 16,
+      "clave": true
+    },
+    {
+      "texto": "años",
+      "inicio": 43.603,
+      "fin": 43.843,
+      "frase": 16,
+      "clave": true
+    },
+    {
+      "texto": "dentro",
+      "inicio": 43.923,
+      "fin": 44.163,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "de",
+      "inicio": 44.203,
+      "fin": 44.243,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "ese",
+      "inicio": 44.363,
+      "fin": 44.483,
+      "frase": 16,
+      "clave": false
+    },
+    {
+      "texto": "juego!",
+      "inicio": 44.523,
+      "fin": 45.043,
+      "frase": 16,
+      "clave": false
+    }
+  ]
+}

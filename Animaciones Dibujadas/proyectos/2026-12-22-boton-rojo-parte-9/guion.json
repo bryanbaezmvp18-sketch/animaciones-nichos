@@ -1,0 +1,156 @@
+{
+  "titulo": "El botón rojo, parte 9",
+  "idioma": "es",
+  "subtitulos": "centro",
+  "musica": {
+    "db": -19
+  },
+  "voz": {
+    "id": "a0yKLRpPOihzswL6wChH",
+    "estabilidad": 0.3,
+    "similitud": 0.8,
+    "estilo": 0.4,
+    "velocidad": 1.12
+  },
+  "frases": [
+    {
+      "texto": "En este pueblo, el Jugador dos chasqueó los dedos… ¡y mi mundo desapareció!",
+      "clave": "dedos",
+      "marcar": [
+        "pueblo",
+        "desapareció"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "Desperté en una calle que no existía en ningún mapa.",
+      "clave": "calle",
+      "marcar": [
+        "mapa"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "Casas torcidas, ventanas negras… y ni un solo ruido.",
+      "clave": "casas",
+      "marcar": [
+        "torcidas",
+        "negras"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "Toqué una puerta… y detrás, alguien lloraba.",
+      "clave": "puerta",
+      "marcar": [
+        "lloraba"
+      ]
+    },
+    {
+      "texto": "—Vete… él te va a oír —susurró un anciano.",
+      "clave": "anciano",
+      "marcar": [
+        "oír"
+      ]
+    },
+    {
+      "texto": "De pronto, sonó una campana.",
+      "clave": "campana",
+      "marcar": []
+    },
+    {
+      "texto": "Y las luces se apagaron… una por una.",
+      "clave": "luces",
+      "marcar": [
+        "apagaron"
+      ]
+    },
+    {
+      "texto": "Al final de la calle, se encendió un visor verde.",
+      "clave": "visor",
+      "marcar": [
+        "verde"
+      ]
+    },
+    {
+      "texto": "¡Una mano me jaló hacia adentro!",
+      "clave": "mano",
+      "marcar": [
+        "jaló"
+      ]
+    },
+    {
+      "texto": "Era una niña. —Soy Luna. No respires.",
+      "clave": "Luna",
+      "marcar": [
+        "niña"
+      ]
+    },
+    {
+      "texto": "Los pasos se detuvieron… justo frente a la puerta.",
+      "clave": "pasos",
+      "marcar": [
+        "detuvieron"
+      ]
+    },
+    {
+      "texto": "En la pared vi una foto… y se me heló la sangre.",
+      "clave": "foto",
+      "marcar": [
+        "heló"
+      ]
+    },
+    {
+      "texto": "Éramos mi madre, yo… ¡y esa niña!",
+      "clave": "madre",
+      "marcar": [
+        "niña"
+      ]
+    },
+    {
+      "texto": "—Soy tu hermana —me dijo—. Él te borró la memoria.",
+      "clave": "hermana",
+      "marcar": [
+        "memoria"
+      ]
+    },
+    {
+      "texto": "¡La pared estalló!",
+      "clave": "estalló",
+      "marcar": []
+    },
+    {
+      "texto": "Corrimos por los tejados mientras las casas se hundían.",
+      "clave": "tejados",
+      "marcar": [
+        "hundían"
+      ]
+    },
+    {
+      "texto": "Salté… ¡pero Luna se quedó atrás!",
+      "clave": "Salté",
+      "marcar": [
+        "atrás"
+      ]
+    },
+    {
+      "texto": "El Jugador dos la atrapó… y se quitó el visor.",
+      "clave": "atrapó",
+      "marcar": [
+        "visor"
+      ]
+    },
+    {
+      "texto": "Era… mi padre.",
+      "clave": "padre",
+      "marcar": []
+    },
+    {
+      "texto": "—Bienvenido a casa, hijo.",
+      "clave": "casa",
+      "marcar": [
+        "hijo"
+      ]
+    }
+  ]
+}

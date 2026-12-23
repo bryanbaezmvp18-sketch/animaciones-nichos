@@ -1,0 +1,67 @@
+{
+  "titulo": "La huida a Egipto",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": {
+    "db": -15
+  },
+  "frases": [
+    {
+      "texto": "¡El Niño Jesús estaba en peligro de muerte!",
+      "clave": "peligro",
+      "hook": true
+    },
+    {
+      "texto": "Y mientras todos dormían, un ángel apareció con una advertencia aterradora.",
+      "clave": "apareció"
+    },
+    {
+      "texto": "El rey Herodes había descubierto que un niño había nacido en Belén y temía que algún día amenazara su poder.",
+      "clave": "poder"
+    },
+    {
+      "texto": "Aquella noche, un ángel se apareció en sueños a José y le dijo:",
+      "clave": "apareció"
+    },
+    {
+      "texto": "«Levántate, toma al niño y a su madre, y huye a Egipto, porque Herodes quiere matarlo».",
+      "clave": "huye"
+    },
+    {
+      "texto": "José despertó y, sin perder tiempo, tomó a María y al pequeño Jesús.",
+      "clave": "Jesús"
+    },
+    {
+      "texto": "¡Tenían que escapar antes de que fuera demasiado tarde!",
+      "clave": "tarde"
+    },
+    {
+      "texto": "En medio de la oscuridad, abandonaron su hogar y emprendieron un largo camino hacia Egipto.",
+      "clave": "camino"
+    },
+    {
+      "texto": "Pero cuando Herodes descubrió que los sabios no regresarían, se llenó de furia.",
+      "clave": "furia"
+    },
+    {
+      "texto": "Y ordenó una terrible matanza de niños pequeños en Belén y sus alrededores.",
+      "clave": "matanza"
+    },
+    {
+      "texto": "Mientras tanto, Jesús y su familia permanecieron refugiados en Egipto.",
+      "clave": "Jesús"
+    },
+    {
+      "texto": "Hasta que, tiempo después, un ángel anunció a José que Herodes había muerto.",
+      "clave": "anunció"
+    },
+    {
+      "texto": "La familia pudo regresar, estableciéndose finalmente en Nazaret.",
+      "clave": "familia"
+    },
+    {
+      "texto": "Y así, aquel niño que había nacido humildemente en un pesebre comenzó una historia que transformaría millones de vidas.",
+      "clave": "pesebre"
+    }
+  ]
+}

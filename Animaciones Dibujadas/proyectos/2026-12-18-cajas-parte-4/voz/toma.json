@@ -1,0 +1,974 @@
+{
+  "firma": "7b6e4d82ce32",
+  "proveedor": "elevenlabs",
+  "ajustes": {
+    "id": "KuJ6GuViUJLdeOMrgr1g",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.45,
+    "similitud": 0.8,
+    "estilo": 0.15,
+    "velocidad": 1.12
+  },
+  "palabras": [
+    {
+      "texto": "En",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "texto": "este",
+      "inicio": 0.28,
+      "fin": 0.4
+    },
+    {
+      "texto": "mundo,",
+      "inicio": 0.507,
+      "fin": 0.88
+    },
+    {
+      "texto": "nos",
+      "inicio": 0.96,
+      "fin": 1.04
+    },
+    {
+      "texto": "enseñaron",
+      "inicio": 1.12,
+      "fin": 1.52
+    },
+    {
+      "texto": "a",
+      "inicio": 1.56,
+      "fin": 1.6
+    },
+    {
+      "texto": "temerles",
+      "inicio": 1.72,
+      "fin": 2.16
+    },
+    {
+      "texto": "a",
+      "inicio": 2.2,
+      "fin": 2.24
+    },
+    {
+      "texto": "los",
+      "inicio": 2.28,
+      "fin": 2.32
+    },
+    {
+      "texto": "monstruos…",
+      "inicio": 2.4,
+      "fin": 3.28
+    },
+    {
+      "texto": "pero",
+      "inicio": 3.36,
+      "fin": 3.467
+    },
+    {
+      "texto": "el",
+      "inicio": 3.493,
+      "fin": 3.52
+    },
+    {
+      "texto": "verdadero",
+      "inicio": 3.6,
+      "fin": 4.08
+    },
+    {
+      "texto": "monstruo",
+      "inicio": 4.16,
+      "fin": 4.56
+    },
+    {
+      "texto": "gobernaba",
+      "inicio": 4.64,
+      "fin": 5.12
+    },
+    {
+      "texto": "nuestra",
+      "inicio": 5.2,
+      "fin": 5.44
+    },
+    {
+      "texto": "ciudad.",
+      "inicio": 5.52,
+      "fin": 6.12
+    },
+    {
+      "texto": "La",
+      "inicio": 6.32,
+      "fin": 6.4
+    },
+    {
+      "texto": "criatura",
+      "inicio": 6.48,
+      "fin": 6.8
+    },
+    {
+      "texto": "que",
+      "inicio": 6.88,
+      "fin": 6.96
+    },
+    {
+      "texto": "me",
+      "inicio": 7,
+      "fin": 7.04
+    },
+    {
+      "texto": "llamó",
+      "inicio": 7.08,
+      "fin": 7.28
+    },
+    {
+      "texto": "hermano",
+      "inicio": 7.36,
+      "fin": 7.76
+    },
+    {
+      "texto": "me",
+      "inicio": 7.84,
+      "fin": 7.92
+    },
+    {
+      "texto": "mostró",
+      "inicio": 8,
+      "fin": 8.32
+    },
+    {
+      "texto": "nuestros",
+      "inicio": 8.36,
+      "fin": 8.64
+    },
+    {
+      "texto": "recuerdos.",
+      "inicio": 8.76,
+      "fin": 9.44
+    },
+    {
+      "texto": "Antes",
+      "inicio": 9.6,
+      "fin": 9.88
+    },
+    {
+      "texto": "de",
+      "inicio": 9.92,
+      "fin": 10.027
+    },
+    {
+      "texto": "existir",
+      "inicio": 10.133,
+      "fin": 10.32
+    },
+    {
+      "texto": "las",
+      "inicio": 10.4,
+      "fin": 10.48
+    },
+    {
+      "texto": "cajas,",
+      "inicio": 10.56,
+      "fin": 11.12
+    },
+    {
+      "texto": "todos",
+      "inicio": 11.32,
+      "fin": 11.52
+    },
+    {
+      "texto": "éramos",
+      "inicio": 11.56,
+      "fin": 11.84
+    },
+    {
+      "texto": "libres.",
+      "inicio": 11.92,
+      "fin": 12.64
+    },
+    {
+      "texto": "Pero",
+      "inicio": 12.667,
+      "fin": 12.72
+    },
+    {
+      "texto": "el",
+      "inicio": 12.8,
+      "fin": 12.84
+    },
+    {
+      "texto": "alcalde",
+      "inicio": 12.88,
+      "fin": 13.2
+    },
+    {
+      "texto": "nos",
+      "inicio": 13.28,
+      "fin": 13.36
+    },
+    {
+      "texto": "arrebató",
+      "inicio": 13.44,
+      "fin": 13.8
+    },
+    {
+      "texto": "nuestra",
+      "inicio": 13.84,
+      "fin": 14.08
+    },
+    {
+      "texto": "identidad",
+      "inicio": 14.2,
+      "fin": 14.64
+    },
+    {
+      "texto": "y",
+      "inicio": 14.72,
+      "fin": 14.8
+    },
+    {
+      "texto": "convirtió",
+      "inicio": 14.88,
+      "fin": 15.2
+    },
+    {
+      "texto": "nuestras",
+      "inicio": 15.24,
+      "fin": 15.52
+    },
+    {
+      "texto": "vidas",
+      "inicio": 15.6,
+      "fin": 15.84
+    },
+    {
+      "texto": "en",
+      "inicio": 15.92,
+      "fin": 16
+    },
+    {
+      "texto": "un",
+      "inicio": 16.04,
+      "fin": 16.08
+    },
+    {
+      "texto": "experimento.",
+      "inicio": 16.4,
+      "fin": 17.12
+    },
+    {
+      "texto": "Mi",
+      "inicio": 17.2,
+      "fin": 17.28
+    },
+    {
+      "texto": "madre",
+      "inicio": 17.36,
+      "fin": 17.52
+    },
+    {
+      "texto": "había",
+      "inicio": 17.56,
+      "fin": 17.76
+    },
+    {
+      "texto": "escondido",
+      "inicio": 17.8,
+      "fin": 18.16
+    },
+    {
+      "texto": "la",
+      "inicio": 18.24,
+      "fin": 18.4
+    },
+    {
+      "texto": "única",
+      "inicio": 18.48,
+      "fin": 18.72
+    },
+    {
+      "texto": "llave",
+      "inicio": 18.8,
+      "fin": 19.04
+    },
+    {
+      "texto": "capaz",
+      "inicio": 19.12,
+      "fin": 19.36
+    },
+    {
+      "texto": "de",
+      "inicio": 19.4,
+      "fin": 19.44
+    },
+    {
+      "texto": "destruir",
+      "inicio": 19.52,
+      "fin": 19.84
+    },
+    {
+      "texto": "aquel",
+      "inicio": 19.92,
+      "fin": 20.08
+    },
+    {
+      "texto": "sistema",
+      "inicio": 20.16,
+      "fin": 20.56
+    },
+    {
+      "texto": "dentro",
+      "inicio": 20.64,
+      "fin": 20.96
+    },
+    {
+      "texto": "de",
+      "inicio": 21.04,
+      "fin": 21.08
+    },
+    {
+      "texto": "mi",
+      "inicio": 21.12,
+      "fin": 21.2
+    },
+    {
+      "texto": "caja",
+      "inicio": 21.28,
+      "fin": 21.44
+    },
+    {
+      "texto": "negra.",
+      "inicio": 21.52,
+      "fin": 22.16
+    },
+    {
+      "texto": "De",
+      "inicio": 22.2,
+      "fin": 22.24
+    },
+    {
+      "texto": "repente,",
+      "inicio": 22.32,
+      "fin": 22.88
+    },
+    {
+      "texto": "el",
+      "inicio": 22.96,
+      "fin": 23.04
+    },
+    {
+      "texto": "alcalde",
+      "inicio": 23.12,
+      "fin": 23.44
+    },
+    {
+      "texto": "apareció",
+      "inicio": 23.52,
+      "fin": 23.92
+    },
+    {
+      "texto": "sobre",
+      "inicio": 23.96,
+      "fin": 24.16
+    },
+    {
+      "texto": "la",
+      "inicio": 24.2,
+      "fin": 24.24
+    },
+    {
+      "texto": "muralla.",
+      "inicio": 24.32,
+      "fin": 24.8
+    },
+    {
+      "texto": "«¡Si",
+      "inicio": 24.96,
+      "fin": 25.04
+    },
+    {
+      "texto": "destruyes",
+      "inicio": 25.12,
+      "fin": 25.6
+    },
+    {
+      "texto": "el",
+      "inicio": 25.64,
+      "fin": 25.68
+    },
+    {
+      "texto": "sistema,",
+      "inicio": 25.76,
+      "fin": 26.32
+    },
+    {
+      "texto": "perderás",
+      "inicio": 26.4,
+      "fin": 26.8
+    },
+    {
+      "texto": "todo",
+      "inicio": 26.88,
+      "fin": 27.04
+    },
+    {
+      "texto": "lo",
+      "inicio": 27.12,
+      "fin": 27.16
+    },
+    {
+      "texto": "que",
+      "inicio": 27.2,
+      "fin": 27.28
+    },
+    {
+      "texto": "conoces!»",
+      "inicio": 27.36,
+      "fin": 28.053
+    },
+    {
+      "texto": "Ordenó",
+      "inicio": 28.16,
+      "fin": 28.52
+    },
+    {
+      "texto": "a",
+      "inicio": 28.56,
+      "fin": 28.6
+    },
+    {
+      "texto": "sus",
+      "inicio": 28.64,
+      "fin": 28.8
+    },
+    {
+      "texto": "guardias",
+      "inicio": 28.92,
+      "fin": 29.2
+    },
+    {
+      "texto": "atacar.",
+      "inicio": 29.28,
+      "fin": 29.92
+    },
+    {
+      "texto": "Mi",
+      "inicio": 29.96,
+      "fin": 30
+    },
+    {
+      "texto": "hermano",
+      "inicio": 30.08,
+      "fin": 30.32
+    },
+    {
+      "texto": "se",
+      "inicio": 30.36,
+      "fin": 30.4
+    },
+    {
+      "texto": "interpuso",
+      "inicio": 30.56,
+      "fin": 30.96
+    },
+    {
+      "texto": "para",
+      "inicio": 31.04,
+      "fin": 31.12
+    },
+    {
+      "texto": "salvarme",
+      "inicio": 31.2,
+      "fin": 31.68
+    },
+    {
+      "texto": "y",
+      "inicio": 31.72,
+      "fin": 31.76
+    },
+    {
+      "texto": "cayó",
+      "inicio": 31.84,
+      "fin": 32.08
+    },
+    {
+      "texto": "gravemente",
+      "inicio": 32.16,
+      "fin": 32.72
+    },
+    {
+      "texto": "herido.",
+      "inicio": 32.8,
+      "fin": 33.44
+    },
+    {
+      "texto": "Mientras",
+      "inicio": 33.48,
+      "fin": 33.76
+    },
+    {
+      "texto": "sostenía",
+      "inicio": 33.84,
+      "fin": 34.16
+    },
+    {
+      "texto": "su",
+      "inicio": 34.24,
+      "fin": 34.32
+    },
+    {
+      "texto": "mano,",
+      "inicio": 34.4,
+      "fin": 34.8
+    },
+    {
+      "texto": "me",
+      "inicio": 34.84,
+      "fin": 34.88
+    },
+    {
+      "texto": "dijo:",
+      "inicio": 34.96,
+      "fin": 35.52
+    },
+    {
+      "texto": "«No",
+      "inicio": 35.68,
+      "fin": 35.76
+    },
+    {
+      "texto": "naciste",
+      "inicio": 35.84,
+      "fin": 36.32
+    },
+    {
+      "texto": "para",
+      "inicio": 36.4,
+      "fin": 36.48
+    },
+    {
+      "texto": "obedecer…",
+      "inicio": 36.56,
+      "fin": 37.44
+    },
+    {
+      "texto": "naciste",
+      "inicio": 37.52,
+      "fin": 38.08
+    },
+    {
+      "texto": "para",
+      "inicio": 38.16,
+      "fin": 38.32
+    },
+    {
+      "texto": "elegir».",
+      "inicio": 38.36,
+      "fin": 39.28
+    },
+    {
+      "texto": "Con",
+      "inicio": 39.36,
+      "fin": 39.44
+    },
+    {
+      "texto": "lágrimas",
+      "inicio": 39.52,
+      "fin": 39.92
+    },
+    {
+      "texto": "en",
+      "inicio": 39.96,
+      "fin": 40
+    },
+    {
+      "texto": "los",
+      "inicio": 40.08,
+      "fin": 40.16
+    },
+    {
+      "texto": "ojos,",
+      "inicio": 40.24,
+      "fin": 40.72
+    },
+    {
+      "texto": "levanté",
+      "inicio": 40.92,
+      "fin": 41.2
+    },
+    {
+      "texto": "la",
+      "inicio": 41.24,
+      "fin": 41.28
+    },
+    {
+      "texto": "llave",
+      "inicio": 41.36,
+      "fin": 41.52
+    },
+    {
+      "texto": "dorada.",
+      "inicio": 41.6,
+      "fin": 42.32
+    },
+    {
+      "texto": "Una",
+      "inicio": 42.4,
+      "fin": 42.48
+    },
+    {
+      "texto": "gigantesca",
+      "inicio": 42.56,
+      "fin": 43.28
+    },
+    {
+      "texto": "onda",
+      "inicio": 43.4,
+      "fin": 43.52
+    },
+    {
+      "texto": "de",
+      "inicio": 43.56,
+      "fin": 43.6
+    },
+    {
+      "texto": "luz",
+      "inicio": 43.68,
+      "fin": 43.84
+    },
+    {
+      "texto": "atravesó",
+      "inicio": 43.96,
+      "fin": 44.4
+    },
+    {
+      "texto": "todas",
+      "inicio": 44.52,
+      "fin": 44.72
+    },
+    {
+      "texto": "las",
+      "inicio": 44.8,
+      "fin": 44.88
+    },
+    {
+      "texto": "ciudades.",
+      "inicio": 44.92,
+      "fin": 45.68
+    },
+    {
+      "texto": "Las",
+      "inicio": 45.76,
+      "fin": 45.84
+    },
+    {
+      "texto": "murallas",
+      "inicio": 45.92,
+      "fin": 46.24
+    },
+    {
+      "texto": "desaparecieron,",
+      "inicio": 46.32,
+      "fin": 47.12
+    },
+    {
+      "texto": "las",
+      "inicio": 47.2,
+      "fin": 47.36
+    },
+    {
+      "texto": "cajas",
+      "inicio": 47.44,
+      "fin": 47.68
+    },
+    {
+      "texto": "se",
+      "inicio": 47.72,
+      "fin": 47.76
+    },
+    {
+      "texto": "desintegraron",
+      "inicio": 47.84,
+      "fin": 48.48
+    },
+    {
+      "texto": "y",
+      "inicio": 48.64,
+      "fin": 48.68
+    },
+    {
+      "texto": "el",
+      "inicio": 48.72,
+      "fin": 48.8
+    },
+    {
+      "texto": "alcalde",
+      "inicio": 48.88,
+      "fin": 49.28
+    },
+    {
+      "texto": "perdió",
+      "inicio": 49.36,
+      "fin": 49.68
+    },
+    {
+      "texto": "el",
+      "inicio": 49.72,
+      "fin": 49.76
+    },
+    {
+      "texto": "control.",
+      "inicio": 49.84,
+      "fin": 50.48
+    },
+    {
+      "texto": "Corrí",
+      "inicio": 50.56,
+      "fin": 50.88
+    },
+    {
+      "texto": "hacia",
+      "inicio": 50.933,
+      "fin": 51.04
+    },
+    {
+      "texto": "mi",
+      "inicio": 51.12,
+      "fin": 51.2
+    },
+    {
+      "texto": "madre",
+      "inicio": 51.28,
+      "fin": 51.52
+    },
+    {
+      "texto": "y",
+      "inicio": 51.56,
+      "fin": 51.6
+    },
+    {
+      "texto": "la",
+      "inicio": 51.64,
+      "fin": 51.68
+    },
+    {
+      "texto": "abracé.",
+      "inicio": 51.72,
+      "fin": 52.4
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 52.52,
+      "fin": 53.04
+    },
+    {
+      "texto": "escuché",
+      "inicio": 53.2,
+      "fin": 53.6
+    },
+    {
+      "texto": "una",
+      "inicio": 53.68,
+      "fin": 53.76
+    },
+    {
+      "texto": "voz",
+      "inicio": 53.84,
+      "fin": 54
+    },
+    {
+      "texto": "detrás",
+      "inicio": 54.08,
+      "fin": 54.32
+    },
+    {
+      "texto": "de",
+      "inicio": 54.36,
+      "fin": 54.4
+    },
+    {
+      "texto": "mí.",
+      "inicio": 54.48,
+      "fin": 54.76
+    },
+    {
+      "texto": "«¿No",
+      "inicio": 54.96,
+      "fin": 55.04
+    },
+    {
+      "texto": "vas",
+      "inicio": 55.12,
+      "fin": 55.2
+    },
+    {
+      "texto": "a",
+      "inicio": 55.24,
+      "fin": 55.28
+    },
+    {
+      "texto": "presentarme",
+      "inicio": 55.36,
+      "fin": 55.84
+    },
+    {
+      "texto": "a",
+      "inicio": 55.88,
+      "fin": 55.92
+    },
+    {
+      "texto": "nuestra",
+      "inicio": 56,
+      "fin": 56.16
+    },
+    {
+      "texto": "madre?»",
+      "inicio": 56.24,
+      "fin": 56.747
+    },
+    {
+      "texto": "Era",
+      "inicio": 56.88,
+      "fin": 57.04
+    },
+    {
+      "texto": "mi",
+      "inicio": 57.12,
+      "fin": 57.16
+    },
+    {
+      "texto": "hermano…",
+      "inicio": 57.2,
+      "fin": 57.92
+    },
+    {
+      "texto": "la",
+      "inicio": 57.96,
+      "fin": 58
+    },
+    {
+      "texto": "luz",
+      "inicio": 58.16,
+      "fin": 58.4
+    },
+    {
+      "texto": "también",
+      "inicio": 58.44,
+      "fin": 58.8
+    },
+    {
+      "texto": "lo",
+      "inicio": 58.84,
+      "fin": 58.88
+    },
+    {
+      "texto": "había",
+      "inicio": 58.92,
+      "fin": 59.12
+    },
+    {
+      "texto": "salvado.",
+      "inicio": 59.2,
+      "fin": 59.92
+    },
+    {
+      "texto": "Aquel",
+      "inicio": 59.96,
+      "fin": 60.24
+    },
+    {
+      "texto": "día",
+      "inicio": 60.4,
+      "fin": 60.56
+    },
+    {
+      "texto": "comprendimos",
+      "inicio": 60.64,
+      "fin": 61.12
+    },
+    {
+      "texto": "que",
+      "inicio": 61.16,
+      "fin": 61.2
+    },
+    {
+      "texto": "la",
+      "inicio": 61.28,
+      "fin": 61.32
+    },
+    {
+      "texto": "verdadera",
+      "inicio": 61.36,
+      "fin": 61.76
+    },
+    {
+      "texto": "libertad",
+      "inicio": 61.84,
+      "fin": 62.4
+    },
+    {
+      "texto": "no",
+      "inicio": 62.48,
+      "fin": 62.56
+    },
+    {
+      "texto": "consiste",
+      "inicio": 62.68,
+      "fin": 63.04
+    },
+    {
+      "texto": "en",
+      "inicio": 63.08,
+      "fin": 63.12
+    },
+    {
+      "texto": "conocer",
+      "inicio": 63.2,
+      "fin": 63.52
+    },
+    {
+      "texto": "nuestro",
+      "inicio": 63.56,
+      "fin": 63.76
+    },
+    {
+      "texto": "destino,",
+      "inicio": 63.84,
+      "fin": 64.48
+    },
+    {
+      "texto": "sino",
+      "inicio": 64.533,
+      "fin": 64.64
+    },
+    {
+      "texto": "en",
+      "inicio": 64.68,
+      "fin": 64.72
+    },
+    {
+      "texto": "tener",
+      "inicio": 64.8,
+      "fin": 65.04
+    },
+    {
+      "texto": "el",
+      "inicio": 65.08,
+      "fin": 65.12
+    },
+    {
+      "texto": "derecho",
+      "inicio": 65.2,
+      "fin": 65.6
+    },
+    {
+      "texto": "de",
+      "inicio": 65.64,
+      "fin": 65.68
+    },
+    {
+      "texto": "construirlo.",
+      "inicio": 65.76,
+      "fin": 66.64
+    }
+  ]
+}

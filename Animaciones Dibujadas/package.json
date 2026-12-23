@@ -9,6 +9,8 @@
     "#voz": "./motor/lib/voz-actual.js"
   },
   "dependencies": {
-    "@napi-rs/canvas": "0.1.97"
+    "@napi-rs/canvas": "0.1.97",
+    "puppeteer-core": "24.43.1",
+    "three": "0.172.0"
   }
 }

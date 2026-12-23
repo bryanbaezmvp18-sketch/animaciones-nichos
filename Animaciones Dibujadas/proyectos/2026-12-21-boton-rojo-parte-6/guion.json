@@ -1,0 +1,126 @@
+{
+  "titulo": "El botón rojo, parte 6",
+  "idioma": "es",
+  "subtitulos": "centro",
+  "musica": {
+    "db": -15
+  },
+  "voz": {
+    "id": "a0yKLRpPOihzswL6wChH",
+    "estabilidad": 0.3,
+    "similitud": 0.8,
+    "estilo": 0.35,
+    "velocidad": 1.07
+  },
+  "frases": [
+    {
+      "texto": "Mi madre llevaba diez minutos sonriendo… sin parpadear.",
+      "clave": "parpadear",
+      "marcar": [
+        "sonriendo"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "—Come, mi amor. Se enfría —dijo, con la voz de otra persona.",
+      "clave": "voz",
+      "marcar": [
+        "otra"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "Miré mi plato… y la comida estaba hecha de píxeles.",
+      "clave": "píxeles",
+      "marcar": [
+        "comida"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "De repente, se apagaron todas las luces.",
+      "clave": "apagaron",
+      "marcar": [
+        "luces"
+      ]
+    },
+    {
+      "texto": "Solo quedaron sus dos ojos rojos, flotando en la oscuridad.",
+      "clave": "ojos",
+      "marcar": [
+        "rojos"
+      ]
+    },
+    {
+      "texto": "Corrí a mi cuarto y cerré la puerta con llave.",
+      "clave": "llave",
+      "marcar": [
+        "puerta"
+      ]
+    },
+    {
+      "texto": "Toc… toc… toc.",
+      "clave": "Toc",
+      "marcar": []
+    },
+    {
+      "texto": "—Ábreme, hijo. Soy mamá.",
+      "clave": "mamá",
+      "marcar": [
+        "Ábreme"
+      ]
+    },
+    {
+      "texto": "Entonces vibró mi celular. Era un mensaje de mi madre:",
+      "clave": "mensaje",
+      "marcar": [
+        "celular"
+      ]
+    },
+    {
+      "texto": "«Hijo, sigo en el trabajo. No le abras a nadie.»",
+      "clave": "nadie",
+      "marcar": [
+        "trabajo"
+      ]
+    },
+    {
+      "texto": "Se me heló la sangre.",
+      "clave": "sangre",
+      "marcar": []
+    },
+    {
+      "texto": "Me escondí debajo de la cama, aguantando la respiración.",
+      "clave": "cama",
+      "marcar": [
+        "respiración"
+      ]
+    },
+    {
+      "texto": "Pero ahí, en lo más oscuro… alguien respiraba a mi lado.",
+      "clave": "respiraba",
+      "marcar": [
+        "alguien"
+      ]
+    },
+    {
+      "texto": "—Shhh… ella te escucha.",
+      "clave": "escucha",
+      "marcar": []
+    },
+    {
+      "texto": "Encendí la luz del celular… y era yo.",
+      "clave": "yo",
+      "marcar": [
+        "luz"
+      ]
+    },
+    {
+      "texto": "Sonriendo. Con los ojos rojos.",
+      "clave": "rojos",
+      "marcar": [
+        "Sonriendo"
+      ]
+    }
+  ]
+}

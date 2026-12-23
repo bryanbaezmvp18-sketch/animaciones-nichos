@@ -1,0 +1,71 @@
+{
+  "titulo": "Un día vas a extrañar la voz de tu mamá",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": {
+    "db": -15
+  },
+  "frases": [
+    {
+      "texto": "Un día vas a extrañar hasta los regaños de tu mamá… esa voz que hoy escuchas todos los días,",
+      "clave": "regaños",
+      "hook": true
+    },
+    {
+      "texto": "pero que algún día darías cualquier cosa por volver a escuchar.",
+      "clave": "escuchar"
+    },
+    {
+      "texto": "¿Recuerdas cuando te decía: «Abrígate, que hace frío», «Ten cuidado al salir» o simplemente «¿Ya comiste, hijo?».",
+      "clave": "Recuerdas"
+    },
+    {
+      "texto": "Quizás antes te parecían palabras sin importancia, pero detrás de cada una había un corazón que vivía preocupado por ti.",
+      "clave": "corazón"
+    },
+    {
+      "texto": "Y lo más triste es que, mientras nosotros crecemos, nuestras madres también envejecen.",
+      "clave": "envejecen"
+    },
+    {
+      "texto": "Señor, hoy quiero pedirte por todas esas madres que todavía tenemos la bendición de abrazar.",
+      "clave": "bendición"
+    },
+    {
+      "texto": "Cuida su salud, protege sus pasos y regálales muchos años de amor y tranquilidad.",
+      "clave": "amor"
+    },
+    {
+      "texto": "Perdónanos por las veces que ignoramos sus llamadas, por las respuestas que dimos con impaciencia y por los abrazos que dejamos para después.",
+      "clave": "llamadas"
+    },
+    {
+      "texto": "Dios mío, enséñanos a valorar a mamá mientras todavía podemos escuchar su voz.",
+      "clave": "valorar"
+    },
+    {
+      "texto": "Y a quienes ya no tienen a su madre, llena sus corazones de consuelo y de recuerdos hermosos.",
+      "clave": "corazones"
+    },
+    {
+      "texto": "Porque algún día comprenderemos que aquellos regaños que tanto nos molestaban eran también una manera de decirnos: «Te amo y quiero que estés bien».",
+      "clave": "amo"
+    },
+    {
+      "texto": "Si todavía tienes a tu mamá, no esperes una ocasión especial.",
+      "clave": "mamá"
+    },
+    {
+      "texto": "Llámala hoy, abrázala y dile cuánto la amas.",
+      "clave": "Llámala"
+    },
+    {
+      "texto": "Que Dios bendiga a todas las madres del mundo.",
+      "clave": "madres"
+    },
+    {
+      "texto": "Amén.",
+      "clave": "Amén"
+    }
+  ]
+}

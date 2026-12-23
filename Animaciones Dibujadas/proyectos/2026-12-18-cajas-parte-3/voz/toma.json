@@ -1,0 +1,689 @@
+{
+  "firma": "f2fdc71f9cb0",
+  "proveedor": "elevenlabs",
+  "ajustes": {
+    "id": "KuJ6GuViUJLdeOMrgr1g",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.45,
+    "similitud": 0.8,
+    "estilo": 0.15,
+    "velocidad": 1.12
+  },
+  "palabras": [
+    {
+      "texto": "En",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "texto": "este",
+      "inicio": 0.28,
+      "fin": 0.4
+    },
+    {
+      "texto": "mundo,",
+      "inicio": 0.507,
+      "fin": 0.88
+    },
+    {
+      "texto": "las",
+      "inicio": 0.96,
+      "fin": 1.04
+    },
+    {
+      "texto": "cajas",
+      "inicio": 1.12,
+      "fin": 1.44
+    },
+    {
+      "texto": "no",
+      "inicio": 1.52,
+      "fin": 1.6
+    },
+    {
+      "texto": "eran",
+      "inicio": 1.68,
+      "fin": 1.92
+    },
+    {
+      "texto": "nuestra",
+      "inicio": 2,
+      "fin": 2.16
+    },
+    {
+      "texto": "prisión…",
+      "inicio": 2.24,
+      "fin": 2.88
+    },
+    {
+      "texto": "eran",
+      "inicio": 2.96,
+      "fin": 3.12
+    },
+    {
+      "texto": "nuestra",
+      "inicio": 3.2,
+      "fin": 3.52
+    },
+    {
+      "texto": "única",
+      "inicio": 3.68,
+      "fin": 4
+    },
+    {
+      "texto": "protección.",
+      "inicio": 4.08,
+      "fin": 4.88
+    },
+    {
+      "texto": "Y",
+      "inicio": 4.92,
+      "fin": 4.96
+    },
+    {
+      "texto": "yo",
+      "inicio": 5.04,
+      "fin": 5.28
+    },
+    {
+      "texto": "acababa",
+      "inicio": 5.52,
+      "fin": 6
+    },
+    {
+      "texto": "de",
+      "inicio": 6.04,
+      "fin": 6.08
+    },
+    {
+      "texto": "destruirla.",
+      "inicio": 6.16,
+      "fin": 6.92
+    },
+    {
+      "texto": "Las",
+      "inicio": 7.12,
+      "fin": 7.2
+    },
+    {
+      "texto": "criaturas",
+      "inicio": 7.28,
+      "fin": 7.68
+    },
+    {
+      "texto": "comenzaron",
+      "inicio": 7.76,
+      "fin": 8.24
+    },
+    {
+      "texto": "a",
+      "inicio": 8.267,
+      "fin": 8.293
+    },
+    {
+      "texto": "invadir",
+      "inicio": 8.32,
+      "fin": 8.64
+    },
+    {
+      "texto": "la",
+      "inicio": 8.68,
+      "fin": 8.72
+    },
+    {
+      "texto": "ciudad.",
+      "inicio": 8.8,
+      "fin": 9.28
+    },
+    {
+      "texto": "Todos",
+      "inicio": 9.44,
+      "fin": 9.6
+    },
+    {
+      "texto": "corrían",
+      "inicio": 9.68,
+      "fin": 9.92
+    },
+    {
+      "texto": "desesperados.",
+      "inicio": 10,
+      "fin": 10.88
+    },
+    {
+      "texto": "Entre",
+      "inicio": 11,
+      "fin": 11.12
+    },
+    {
+      "texto": "la",
+      "inicio": 11.16,
+      "fin": 11.2
+    },
+    {
+      "texto": "multitud,",
+      "inicio": 11.28,
+      "fin": 11.84
+    },
+    {
+      "texto": "vi",
+      "inicio": 11.92,
+      "fin": 12
+    },
+    {
+      "texto": "a",
+      "inicio": 12.04,
+      "fin": 12.08
+    },
+    {
+      "texto": "mi",
+      "inicio": 12.16,
+      "fin": 12.24
+    },
+    {
+      "texto": "madre",
+      "inicio": 12.32,
+      "fin": 12.48
+    },
+    {
+      "texto": "atrapada",
+      "inicio": 12.56,
+      "fin": 12.96
+    },
+    {
+      "texto": "bajo",
+      "inicio": 13,
+      "fin": 13.2
+    },
+    {
+      "texto": "los",
+      "inicio": 13.24,
+      "fin": 13.28
+    },
+    {
+      "texto": "escombros.",
+      "inicio": 13.36,
+      "fin": 14
+    },
+    {
+      "texto": "Corrí",
+      "inicio": 14.08,
+      "fin": 14.32
+    },
+    {
+      "texto": "hacia",
+      "inicio": 14.4,
+      "fin": 14.56
+    },
+    {
+      "texto": "ella,",
+      "inicio": 14.68,
+      "fin": 14.88
+    },
+    {
+      "texto": "pero",
+      "inicio": 14.96,
+      "fin": 15.067
+    },
+    {
+      "texto": "el",
+      "inicio": 15.093,
+      "fin": 15.12
+    },
+    {
+      "texto": "alcalde",
+      "inicio": 15.2,
+      "fin": 15.52
+    },
+    {
+      "texto": "me",
+      "inicio": 15.56,
+      "fin": 15.6
+    },
+    {
+      "texto": "detuvo.",
+      "inicio": 15.68,
+      "fin": 16.16
+    },
+    {
+      "texto": "«¡La",
+      "inicio": 16.18,
+      "fin": 16.24
+    },
+    {
+      "texto": "llave",
+      "inicio": 16.32,
+      "fin": 16.56
+    },
+    {
+      "texto": "dorada!",
+      "inicio": 16.6,
+      "fin": 17.12
+    },
+    {
+      "texto": "¡Todavía",
+      "inicio": 17.14,
+      "fin": 17.6
+    },
+    {
+      "texto": "puedes",
+      "inicio": 17.64,
+      "fin": 17.92
+    },
+    {
+      "texto": "salvarnos!»",
+      "inicio": 18,
+      "fin": 18.773
+    },
+    {
+      "texto": "Regresamos",
+      "inicio": 18.88,
+      "fin": 19.36
+    },
+    {
+      "texto": "a",
+      "inicio": 19.44,
+      "fin": 19.467
+    },
+    {
+      "texto": "la",
+      "inicio": 19.493,
+      "fin": 19.52
+    },
+    {
+      "texto": "sala",
+      "inicio": 19.6,
+      "fin": 19.76
+    },
+    {
+      "texto": "de",
+      "inicio": 19.8,
+      "fin": 19.84
+    },
+    {
+      "texto": "control.",
+      "inicio": 19.92,
+      "fin": 20.4
+    },
+    {
+      "texto": "Introduje",
+      "inicio": 20.48,
+      "fin": 20.88
+    },
+    {
+      "texto": "la",
+      "inicio": 20.92,
+      "fin": 20.96
+    },
+    {
+      "texto": "llave",
+      "inicio": 21,
+      "fin": 21.28
+    },
+    {
+      "texto": "y",
+      "inicio": 21.36,
+      "fin": 21.44
+    },
+    {
+      "texto": "apareció",
+      "inicio": 21.48,
+      "fin": 21.92
+    },
+    {
+      "texto": "un",
+      "inicio": 21.96,
+      "fin": 22
+    },
+    {
+      "texto": "mensaje:",
+      "inicio": 22.08,
+      "fin": 22.72
+    },
+    {
+      "texto": "«Para",
+      "inicio": 22.773,
+      "fin": 22.88
+    },
+    {
+      "texto": "restaurar",
+      "inicio": 22.96,
+      "fin": 23.44
+    },
+    {
+      "texto": "la",
+      "inicio": 23.48,
+      "fin": 23.52
+    },
+    {
+      "texto": "protección,",
+      "inicio": 23.6,
+      "fin": 24.24
+    },
+    {
+      "texto": "un",
+      "inicio": 24.32,
+      "fin": 24.4
+    },
+    {
+      "texto": "habitante",
+      "inicio": 24.56,
+      "fin": 24.88
+    },
+    {
+      "texto": "deberá",
+      "inicio": 24.96,
+      "fin": 25.24
+    },
+    {
+      "texto": "permanecer",
+      "inicio": 25.28,
+      "fin": 25.76
+    },
+    {
+      "texto": "fuera",
+      "inicio": 25.92,
+      "fin": 26.16
+    },
+    {
+      "texto": "para",
+      "inicio": 26.24,
+      "fin": 26.4
+    },
+    {
+      "texto": "siempre».",
+      "inicio": 26.56,
+      "fin": 27.2
+    },
+    {
+      "texto": "Entonces",
+      "inicio": 27.36,
+      "fin": 27.76
+    },
+    {
+      "texto": "comprendí",
+      "inicio": 27.84,
+      "fin": 28.32
+    },
+    {
+      "texto": "por",
+      "inicio": 28.44,
+      "fin": 28.56
+    },
+    {
+      "texto": "qué",
+      "inicio": 28.6,
+      "fin": 28.64
+    },
+    {
+      "texto": "mi",
+      "inicio": 28.72,
+      "fin": 28.88
+    },
+    {
+      "texto": "madre",
+      "inicio": 28.96,
+      "fin": 29.2
+    },
+    {
+      "texto": "nunca",
+      "inicio": 29.28,
+      "fin": 29.6
+    },
+    {
+      "texto": "quiso",
+      "inicio": 29.68,
+      "fin": 29.92
+    },
+    {
+      "texto": "que",
+      "inicio": 30,
+      "fin": 30.053
+    },
+    {
+      "texto": "abriera",
+      "inicio": 30.107,
+      "fin": 30.4
+    },
+    {
+      "texto": "mi",
+      "inicio": 30.44,
+      "fin": 30.48
+    },
+    {
+      "texto": "caja.",
+      "inicio": 30.56,
+      "fin": 31.04
+    },
+    {
+      "texto": "Ella",
+      "inicio": 31.08,
+      "fin": 31.28
+    },
+    {
+      "texto": "sabía",
+      "inicio": 31.32,
+      "fin": 31.76
+    },
+    {
+      "texto": "cuál",
+      "inicio": 31.8,
+      "fin": 32
+    },
+    {
+      "texto": "era",
+      "inicio": 32.08,
+      "fin": 32.24
+    },
+    {
+      "texto": "mi",
+      "inicio": 32.28,
+      "fin": 32.32
+    },
+    {
+      "texto": "verdadero",
+      "inicio": 32.4,
+      "fin": 32.8
+    },
+    {
+      "texto": "destino.",
+      "inicio": 32.96,
+      "fin": 33.6
+    },
+    {
+      "texto": "Activé",
+      "inicio": 33.76,
+      "fin": 33.96
+    },
+    {
+      "texto": "la",
+      "inicio": 34,
+      "fin": 34.04
+    },
+    {
+      "texto": "protección",
+      "inicio": 34.08,
+      "fin": 34.56
+    },
+    {
+      "texto": "y",
+      "inicio": 34.64,
+      "fin": 34.72
+    },
+    {
+      "texto": "corrí",
+      "inicio": 34.84,
+      "fin": 35.04
+    },
+    {
+      "texto": "hacia",
+      "inicio": 35.08,
+      "fin": 35.2
+    },
+    {
+      "texto": "el",
+      "inicio": 35.28,
+      "fin": 35.32
+    },
+    {
+      "texto": "exterior",
+      "inicio": 35.36,
+      "fin": 35.76
+    },
+    {
+      "texto": "antes",
+      "inicio": 35.84,
+      "fin": 36.08
+    },
+    {
+      "texto": "de",
+      "inicio": 36.16,
+      "fin": 36.187
+    },
+    {
+      "texto": "que",
+      "inicio": 36.213,
+      "fin": 36.24
+    },
+    {
+      "texto": "las",
+      "inicio": 36.32,
+      "fin": 36.4
+    },
+    {
+      "texto": "murallas",
+      "inicio": 36.48,
+      "fin": 36.8
+    },
+    {
+      "texto": "se",
+      "inicio": 36.84,
+      "fin": 36.88
+    },
+    {
+      "texto": "cerraran.",
+      "inicio": 36.96,
+      "fin": 37.52
+    },
+    {
+      "texto": "Había",
+      "inicio": 37.56,
+      "fin": 37.84
+    },
+    {
+      "texto": "salvado",
+      "inicio": 37.92,
+      "fin": 38.24
+    },
+    {
+      "texto": "a",
+      "inicio": 38.28,
+      "fin": 38.32
+    },
+    {
+      "texto": "todos…",
+      "inicio": 38.4,
+      "fin": 39.04
+    },
+    {
+      "texto": "pero",
+      "inicio": 39.08,
+      "fin": 39.2
+    },
+    {
+      "texto": "jamás",
+      "inicio": 39.28,
+      "fin": 39.68
+    },
+    {
+      "texto": "volvería",
+      "inicio": 39.76,
+      "fin": 40.16
+    },
+    {
+      "texto": "a",
+      "inicio": 40.2,
+      "fin": 40.24
+    },
+    {
+      "texto": "casa.",
+      "inicio": 40.32,
+      "fin": 40.88
+    },
+    {
+      "texto": "Entonces,",
+      "inicio": 41,
+      "fin": 41.6
+    },
+    {
+      "texto": "una",
+      "inicio": 41.68,
+      "fin": 41.84
+    },
+    {
+      "texto": "de",
+      "inicio": 41.88,
+      "fin": 41.92
+    },
+    {
+      "texto": "las",
+      "inicio": 42,
+      "fin": 42.08
+    },
+    {
+      "texto": "criaturas",
+      "inicio": 42.12,
+      "fin": 42.56
+    },
+    {
+      "texto": "se",
+      "inicio": 42.6,
+      "fin": 42.64
+    },
+    {
+      "texto": "acercó",
+      "inicio": 42.72,
+      "fin": 43.12
+    },
+    {
+      "texto": "y",
+      "inicio": 43.28,
+      "fin": 43.36
+    },
+    {
+      "texto": "me",
+      "inicio": 43.4,
+      "fin": 43.44
+    },
+    {
+      "texto": "dijo:",
+      "inicio": 43.52,
+      "fin": 43.88
+    },
+    {
+      "texto": "«Por",
+      "inicio": 44,
+      "fin": 44.16
+    },
+    {
+      "texto": "fin",
+      "inicio": 44.32,
+      "fin": 44.56
+    },
+    {
+      "texto": "has",
+      "inicio": 44.64,
+      "fin": 44.72
+    },
+    {
+      "texto": "regresado,",
+      "inicio": 44.8,
+      "fin": 45.68
+    },
+    {
+      "texto": "hermano».",
+      "inicio": 45.8,
+      "fin": 46.48
+    }
+  ]
+}

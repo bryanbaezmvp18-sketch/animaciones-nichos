@@ -1,0 +1,149 @@
+{
+  "titulo": "El botón rojo de la muñeca",
+  "idioma": "es",
+  "subtitulos": "centro",
+  "musica": {
+    "db": -17
+  },
+  "voz": {
+    "id": "a0yKLRpPOihzswL6wChH",
+    "estabilidad": 0.45,
+    "similitud": 0.8,
+    "estilo": 0.15,
+    "velocidad": 1.12
+  },
+  "frases": [
+    {
+      "texto": "En este mundo, todos nacíamos con un botón rojo en la muñeca.",
+      "clave": "botón",
+      "marcar": [
+        "rojo",
+        "muñeca"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "Nadie sabía para qué servía,",
+      "clave": "Nadie",
+      "marcar": [
+        "servía"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "pero el gobierno prohibía presionarlo bajo cualquier circunstancia.",
+      "clave": "prohibía",
+      "marcar": [
+        "gobierno"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "Y bueno… yo nunca fui muy obediente.",
+      "clave": "obediente",
+      "marcar": [
+        "nunca"
+      ]
+    },
+    {
+      "texto": "¡Huss, huss, huss! ¿Qué podría salir mal?",
+      "clave": "mal",
+      "marcar": [
+        "Huss"
+      ]
+    },
+    {
+      "texto": "Presioné el botón y, de repente,",
+      "clave": "Presioné",
+      "marcar": [
+        "botón"
+      ]
+    },
+    {
+      "texto": "todo el mundo se congeló.",
+      "clave": "congeló",
+      "marcar": [
+        "mundo"
+      ]
+    },
+    {
+      "texto": "¡Podía hacer lo que quisiera!",
+      "clave": "quisiera",
+      "marcar": [
+        "Podía"
+      ]
+    },
+    {
+      "texto": "Entré en un supermercado,",
+      "clave": "supermercado",
+      "marcar": []
+    },
+    {
+      "texto": "comí helado gratis",
+      "clave": "helado",
+      "marcar": [
+        "gratis"
+      ]
+    },
+    {
+      "texto": "y hasta le dibujé un bigote al presidente.",
+      "clave": "bigote",
+      "marcar": [
+        "presidente"
+      ]
+    },
+    {
+      "texto": "Pero entonces… alguien me tocó el hombro.",
+      "clave": "hombro",
+      "marcar": [
+        "alguien"
+      ]
+    },
+    {
+      "texto": "Era un hombre vestido de negro.",
+      "clave": "negro",
+      "marcar": [
+        "hombre"
+      ]
+    },
+    {
+      "texto": "—Llevamos treinta años buscándote.",
+      "clave": "buscándote",
+      "marcar": [
+        "treinta"
+      ]
+    },
+    {
+      "texto": "Asustado, intenté presionar nuevamente el botón.",
+      "clave": "botón",
+      "marcar": [
+        "Asustado"
+      ]
+    },
+    {
+      "texto": "Pero había desaparecido.",
+      "clave": "desaparecido",
+      "marcar": []
+    },
+    {
+      "texto": "El hombre sonrió y me dijo:",
+      "clave": "sonrió",
+      "marcar": []
+    },
+    {
+      "texto": "—Felicidades, terminaste el tutorial.",
+      "clave": "tutorial",
+      "marcar": [
+        "Felicidades"
+      ]
+    },
+    {
+      "texto": "De repente, el cielo se abrió y apareció un gigantesco mensaje:",
+      "clave": "mensaje",
+      "marcar": [
+        "cielo",
+        "gigantesco"
+      ]
+    }
+  ]
+}

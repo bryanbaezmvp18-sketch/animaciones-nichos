@@ -1,0 +1,129 @@
+{
+  "titulo": "El botón rojo, parte 5",
+  "idioma": "es",
+  "subtitulos": "centro",
+  "musica": {
+    "db": -17
+  },
+  "voz": {
+    "id": "a0yKLRpPOihzswL6wChH",
+    "estabilidad": 0.45,
+    "similitud": 0.8,
+    "estilo": 0.15,
+    "velocidad": 1.15
+  },
+  "frases": [
+    {
+      "texto": "Mi yo del futuro me ofreció un botón dorado… pero tenía un precio.",
+      "clave": "precio",
+      "marcar": [
+        "dorado"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "—Si lo presionas, sales del juego para siempre.",
+      "clave": "siempre",
+      "marcar": [
+        "sales"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "—Pero alguien tiene que quedarse en tu lugar.",
+      "clave": "quedarse",
+      "marcar": [
+        "lugar"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "De pronto, todas las puertas se abrieron al mismo tiempo.",
+      "clave": "puertas",
+      "marcar": [
+        "abrieron"
+      ]
+    },
+    {
+      "texto": "¡Y de cada una salió otro yo!",
+      "clave": "otro",
+      "marcar": [
+        "yo"
+      ]
+    },
+    {
+      "texto": "Uno era astronauta, otro era chef… ¡y uno todavía era un bebé!",
+      "clave": "bebé",
+      "marcar": [
+        "astronauta",
+        "chef"
+      ]
+    },
+    {
+      "texto": "Todos gritaron: «¡Yo quiero salir!».",
+      "clave": "salir",
+      "marcar": [
+        "gritaron"
+      ]
+    },
+    {
+      "texto": "Y empezaron a correr hacia mí.",
+      "clave": "correr",
+      "marcar": []
+    },
+    {
+      "texto": "Corrí con el viejo hasta el borde de la sala.",
+      "clave": "borde",
+      "marcar": [
+        "viejo"
+      ]
+    },
+    {
+      "texto": "Abajo solo había oscuridad.",
+      "clave": "oscuridad",
+      "marcar": []
+    },
+    {
+      "texto": "Entonces él se quitó el botón y lo puso en mi mano.",
+      "clave": "mano",
+      "marcar": [
+        "botón"
+      ]
+    },
+    {
+      "texto": "—Vete tú. Yo ya viví cincuenta años aquí.",
+      "clave": "Vete",
+      "marcar": [
+        "cincuenta"
+      ]
+    },
+    {
+      "texto": "Lo abracé llorando… y presioné el botón.",
+      "clave": "abracé",
+      "marcar": [
+        "presioné"
+      ]
+    },
+    {
+      "texto": "Abrí los ojos en mi cuarto, sin gafas y sin botón. ¡Por fin era libre!",
+      "clave": "libre",
+      "marcar": [
+        "botón"
+      ]
+    },
+    {
+      "texto": "Hasta que mi madre me sirvió el desayuno…",
+      "clave": "desayuno",
+      "marcar": [
+        "madre"
+      ]
+    },
+    {
+      "texto": "y en su muñeca brillaba un botón dorado.",
+      "clave": "dorado",
+      "marcar": [
+        "muñeca"
+      ]
+    }
+  ]
+}

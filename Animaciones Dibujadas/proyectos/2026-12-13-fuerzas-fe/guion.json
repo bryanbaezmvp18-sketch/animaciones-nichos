@@ -1,0 +1,39 @@
+{
+  "titulo": "Señor, si hoy mis fuerzas se acaban",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": {
+    "db": -15
+  },
+  "frases": [
+    {
+      "texto": "Señor, si hoy mis fuerzas se acaban, que nunca se termine mi fe en ti.",
+      "clave": "fe",
+      "hook": true
+    },
+    {
+      "texto": "Tú conoces las lágrimas que escondo, las preocupaciones que callo y esas batallas que enfrento en silencio, mientras intento sonreír ante los demás.",
+      "clave": "sonreir"
+    },
+    {
+      "texto": "Padre amado, abraza mi corazón cuando me sienta solo, ilumina mi camino cuando tenga miedo y dame paz cuando la vida parezca demasiado difícil.",
+      "clave": "paz"
+    },
+    {
+      "texto": "Si alguna puerta se cierra, ayúdame a confiar en tus planes.",
+      "clave": "confiar"
+    },
+    {
+      "texto": "Y si hoy no encuentro respuestas, regálame la tranquilidad de saber que no estoy solo.",
+      "clave": "solo"
+    },
+    {
+      "texto": "Porque mientras tú camines a mi lado, siempre habrá esperanza para volver a comenzar.",
+      "clave": "esperanza"
+    },
+    {
+      "texto": "En el nombre de Jesús, amén.",
+      "clave": "Jesús"
+    }
+  ]
+}

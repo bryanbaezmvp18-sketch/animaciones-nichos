@@ -1,0 +1,141 @@
+{
+  "titulo": "Prohibido mirar al cielo",
+  "idioma": "es",
+  "subtitulos": "centro",
+  "musica": {
+    "db": -17
+  },
+  "voz": {
+    "id": "a0yKLRpPOihzswL6wChH",
+    "estabilidad": 0.45,
+    "similitud": 0.8,
+    "estilo": 0.15,
+    "velocidad": 1.12
+  },
+  "frases": [
+    {
+      "texto": "En este mundo, estaba prohibido mirar al cielo.",
+      "clave": "prohibido",
+      "marcar": [
+        "cielo"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "Decían que hacerlo podía dejarnos ciegos.",
+      "clave": "ciegos",
+      "marcar": [
+        "Decían"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "Hasta las ventanas apuntaban hacia el suelo.",
+      "clave": "suelo",
+      "marcar": [
+        "ventanas"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "Pero yo nunca fui bueno siguiendo las reglas.",
+      "clave": "reglas",
+      "marcar": [
+        "nunca"
+      ]
+    },
+    {
+      "texto": "Una noche, escuché un extraño ruido sobre mi cabeza.",
+      "clave": "ruido",
+      "marcar": [
+        "noche"
+      ]
+    },
+    {
+      "texto": "Huss, huss, huss…",
+      "clave": "Huss",
+      "marcar": []
+    },
+    {
+      "texto": "¿Qué podría salir mal?",
+      "clave": "mal",
+      "marcar": []
+    },
+    {
+      "texto": "Miré hacia arriba y…",
+      "clave": "arriba",
+      "marcar": [
+        "Miré"
+      ]
+    },
+    {
+      "texto": "¡¿Qué demonios es eso?!",
+      "clave": "demonios",
+      "marcar": []
+    },
+    {
+      "texto": "El cielo estaba agrietado y unos ojos gigantescos observaban nuestra ciudad.",
+      "clave": "ojos",
+      "marcar": [
+        "agrietado",
+        "gigantescos"
+      ]
+    },
+    {
+      "texto": "De repente, una voz anunció:",
+      "clave": "voz",
+      "marcar": [
+        "repente"
+      ]
+    },
+    {
+      "texto": "—¡Sujeto 247 detectado!",
+      "clave": "detectado",
+      "marcar": [
+        "Sujeto"
+      ]
+    },
+    {
+      "texto": "¡Reiniciando simulación!",
+      "clave": "Reiniciando",
+      "marcar": [
+        "simulación"
+      ]
+    },
+    {
+      "texto": "Los edificios comenzaron a desaparecer y todos quedaron inmóviles.",
+      "clave": "desaparecer",
+      "marcar": [
+        "inmóviles"
+      ]
+    },
+    {
+      "texto": "Intenté correr, pero desperté dentro de una cápsula.",
+      "clave": "cápsula",
+      "marcar": [
+        "correr"
+      ]
+    },
+    {
+      "texto": "¡Había miles de humanos conectados a una máquina!",
+      "clave": "máquina",
+      "marcar": [
+        "miles"
+      ]
+    },
+    {
+      "texto": "Miré por una ventana y descubrí la aterradora verdad.",
+      "clave": "verdad",
+      "marcar": [
+        "ventana"
+      ]
+    },
+    {
+      "texto": "Nunca estuvimos en la Tierra.",
+      "clave": "Tierra",
+      "marcar": [
+        "Nunca"
+      ]
+    }
+  ]
+}

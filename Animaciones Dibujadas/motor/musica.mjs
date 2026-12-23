@@ -1,16 +1,17 @@
 #!/usr/bin/env node
 // musica.mjs: una música de fondo para el vídeo, hecha aquí (sin servicios ni licencias): cuerdas cálidas, un piano
 // suave que va a más y un bajo que entra a la mitad, con reverberación. Dura lo que el vídeo.
-import { existsSync, copyFileSync } from "node:fs";
+import { existsSync, copyFileSync, writeFileSync } from "node:fs";
 import { basename, join } from "node:path";
 import { elegirMusica } from "./lib/tono.mjs";
-import { argumentos, ayuda, carpetaProyecto, escribirWav, fallo, leerJson } from "./lib/comun.mjs";
+import { argumentos, ayuda, cargarClaves, carpetaProyecto, escribirWav, fallo, ffmpeg, leerJson } from "./lib/comun.mjs";
 
 ayuda(`
 node motor/musica.mjs <proyecto> [--animo auto|esperanza|calma|intima|misterio] [--semilla N] [--archivo pista.mp3]
 
 Deja la música de fondo en <proyecto>/sonidos/musica.wav; render.mjs la mezcla por debajo de la voz y la aparta cuando
 habla (lib/musica.mjs). Con --archivo, usa esa pista (una tuya, con su licencia) en vez de hacerla.
+Con guion.json "musica": { "ia": "descripción en inglés" } la compone ElevenLabs (una vez; --ia la rehace).
   auto       (lo normal) el motor lee el guion y elige el ánimo y una semilla distinta para cada vídeo
   esperanza  re mayor, va creciendo (lo normal en los vídeos de fe)
   calma      más lenta y quieta, casi sin piano
@@ -29,6 +30,33 @@ if (op.archivo) {
 }
 const ft = join(dir, "voz", "tiempos.json");
 if (!existsSync(ft)) fallo(`Primero la voz: node motor/voz.mjs ${dir}`);
+// Una pista de verdad: guion.json "musica": { "ia": "descripción" } la crea ElevenLabs (piano, cuerdas...; se guarda en
+// sonidos/musica-ia.mp3 y no se vuelve a pedir), o { "archivo": "sonidos/x.mp3" } usa esa. Se deja en musica.wav,
+// del largo del vídeo y con la salida suave.
+{
+  const gm = leerJson(join(dir, "guion.json")).musica || {};
+  let pista = gm.archivo ? join(dir, gm.archivo) : null;
+  if (!pista && (gm.ia || op.ia)) {
+    pista = join(dir, "sonidos", "musica-ia.mp3");
+    if (!existsSync(pista) || op.ia) {
+      cargarClaves();
+      if (!process.env.ELEVENLABS_API_KEY) fallo("Para la música de ElevenLabs hace falta la clave (node motor/doctor.mjs).");
+      const largo = Math.ceil(leerJson(ft).duracion + 4) * 1000;
+      const texto = `Instrumental only, no vocals. ${op.ia === true || !op.ia ? gm.ia : op.ia}`;
+      console.log("ElevenLabs está componiendo la música...");
+      const r = await fetch("https://api.elevenlabs.io/v1/music?output_format=mp3_44100_128", { method: "POST", headers: { "xi-api-key": process.env.ELEVENLABS_API_KEY, "content-type": "application/json" }, body: JSON.stringify({ prompt: texto, music_length_ms: largo, force_instrumental: true }) });
+      if (!r.ok) fallo(`ElevenLabs no hizo la música (${r.status}): ${(await r.text()).slice(0, 200)}`);
+      writeFileSync(pista, Buffer.from(await r.arrayBuffer()));
+    }
+  }
+  if (pista) {
+    if (!existsSync(pista)) fallo(`No encuentro ${pista}.`);
+    const D = leerJson(ft).duracion + 1.5;
+    ffmpeg(["-y", "-i", pista, "-t", D.toFixed(2), "-af", `afade=t=in:d=0.6,afade=t=out:st=${(D - 2.5).toFixed(2)}:d=2.5`, "-ar", "48000", "-ac", "1", join(dir, "sonidos", "musica.wav")]);
+    console.log(`música: ${join(dir, "sonidos", "musica.wav")} (${D.toFixed(1)} s, de ${basename(pista)})`);
+    process.exit(0);
+  }
+}
 const DUR = leerJson(ft).duracion + 1.5, SR = 48000, N = Math.ceil(DUR * SR);
 let animo = op.animo || "auto";
 if (animo === "auto") {

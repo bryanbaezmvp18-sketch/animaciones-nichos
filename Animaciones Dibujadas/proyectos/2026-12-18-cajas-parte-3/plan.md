@@ -1,0 +1,8 @@
+# Plan: La ciudad de las cajas misteriosas, parte 3
+
+## Los sitios
+
+## Frase a frase
+
+| # | Frase (y su palabra clave) | Lo que se ve, de su primera palabra a la última | En qué palabra pasa lo fuerte | Cámara | Cómo se pasa a la siguiente |
+|---|---|---|---|---|---|

@@ -1,0 +1,60 @@
+{
+  "titulo": "Señor, hoy es domingo",
+  "idioma": "es",
+  "subtitulos": "arriba",
+  "musica": {
+    "db": -14,
+    "ia": "Emotional, tender solo piano for a Sunday morning prayer. Slow tempo around 68 bpm, warm felt piano, gentle arpeggios in a major key with soft melancholic touches, hopeful, intimate, cinematic, soft sustain pedal, light warm strings pad entering in the second half. Calm, heartfelt, peaceful, no drums."
+  },
+  "frases": [
+    {
+      "texto": "Señor, hoy es domingo, y antes de comenzar este día quiero pedirte algo muy especial por cada persona que está escuchando esta oración.",
+      "clave": "domingo",
+      "hook": true
+    },
+    {
+      "texto": "Padre celestial, gracias por regalarme un nuevo amanecer y por permitirme llegar hasta aquí.",
+      "clave": "amanecer"
+    },
+    {
+      "texto": "Tú conoces mis preocupaciones, mis necesidades y esas batallas que enfrento en silencio.",
+      "clave": "silencio"
+    },
+    {
+      "texto": "Señor, hoy no quiero comenzar el día con miedo, sino con fe y esperanza.",
+      "clave": "esperanza"
+    },
+    {
+      "texto": "Bendice mi hogar, protege a mis hijos, cuida a mis padres y acompaña a quienes amo, estén cerca o lejos.",
+      "clave": "Bendice"
+    },
+    {
+      "texto": "Dale descanso a quien terminó la semana agotado y consuelo a quien hoy tiene el corazón triste.",
+      "clave": "corazón"
+    },
+    {
+      "texto": "Dios mío, que este domingo no falte el alimento en ninguna mesa, ni el amor en nuestros hogares.",
+      "clave": "amor"
+    },
+    {
+      "texto": "Enséñanos a agradecer las pequeñas bendiciones y a disfrutar de las personas que todavía podemos abrazar.",
+      "clave": "abrazar"
+    },
+    {
+      "texto": "Y si mañana comienza una nueva semana llena de desafíos, danos fuerzas para enfrentarla.",
+      "clave": "fuerzas"
+    },
+    {
+      "texto": "Porque mientras Dios nos regale un nuevo amanecer, siempre tendremos una oportunidad para volver a comenzar.",
+      "clave": "comenzar"
+    },
+    {
+      "texto": "Que este domingo llegue lleno de paz, salud y bendiciones para ti y toda tu familia.",
+      "clave": "paz"
+    },
+    {
+      "texto": "En el nombre de Jesús, amén.",
+      "clave": "Jesús"
+    }
+  ]
+}

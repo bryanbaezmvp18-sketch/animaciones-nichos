@@ -100,6 +100,7 @@ for (const c of candidatos) {
   if (n > 1 && series.get(p)) n = 1;
   if (n > 1) series.set(p, true);
   let t = c.t;
+  if (eventos.some((e) => e.sonido === r.s && Math.abs(e.t - t) < 2.5)) continue; // el mismo sonido, no dos veces seguidas
   if (!libre(t)) { const alt = [t + 0.15, t - 0.15, t + 0.3].find((x) => x >= p.desde && x < p.hasta - 0.1 && libre(x)); if (alt === undefined) continue; t = alt; }
   for (let i = 0; i < n; i++) {
     const ti = t + i * cada;

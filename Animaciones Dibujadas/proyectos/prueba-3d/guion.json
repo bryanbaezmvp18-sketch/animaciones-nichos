@@ -1,0 +1,25 @@
+{
+  "titulo": "La ciudad de las cajas misteriosas, parte 3",
+  "idioma": "es",
+  "subtitulos": "centro",
+  "musica": { "db": -17 },
+  "voz": { "id": "KuJ6GuViUJLdeOMrgr1g", "estabilidad": 0.45, "similitud": 0.8, "estilo": 0.15, "velocidad": 1.12 },
+  "frases": [
+    { "texto": "En este mundo, las cajas no eran nuestra prisión… eran nuestra única protección.", "clave": "protección", "marcar": ["prisión", "cajas"], "hook": true },
+    { "texto": "Y yo acababa de destruirla.", "clave": "destruirla" },
+    { "texto": "Las criaturas comenzaron a invadir la ciudad.", "clave": "criaturas", "marcar": ["invadir"] },
+    { "texto": "Todos corrían desesperados.", "clave": "desesperados", "marcar": ["corrían"] },
+    { "texto": "Entre la multitud, vi a mi madre atrapada bajo los escombros.", "clave": "madre", "marcar": ["atrapada", "escombros"] },
+    { "texto": "Corrí hacia ella, pero el alcalde me detuvo.", "clave": "detuvo", "marcar": ["alcalde"] },
+    { "texto": "«¡La llave dorada! ¡Todavía puedes salvarnos!»", "clave": "llave", "marcar": ["dorada", "salvarnos"] },
+    { "texto": "Regresamos a la sala de control.", "clave": "control" },
+    { "texto": "Introduje la llave y apareció un mensaje:", "clave": "mensaje", "marcar": ["llave"] },
+    { "texto": "«Para restaurar la protección, un habitante deberá permanecer fuera para siempre».", "clave": "siempre", "marcar": ["fuera", "habitante"] },
+    { "texto": "Entonces comprendí por qué mi madre nunca quiso que abriera mi caja.", "clave": "madre", "marcar": ["caja", "comprendí"] },
+    { "texto": "Ella sabía cuál era mi verdadero destino.", "clave": "destino", "marcar": ["verdadero"] },
+    { "texto": "Activé la protección y corrí hacia el exterior antes de que las murallas se cerraran.", "clave": "exterior", "marcar": ["Activé", "murallas"] },
+    { "texto": "Había salvado a todos… pero jamás volvería a casa.", "clave": "casa", "marcar": ["salvado", "jamás"] },
+    { "texto": "Entonces, una de las criaturas se acercó y me dijo:", "clave": "criaturas", "marcar": ["acercó"] },
+    { "texto": "«Por fin has regresado, hermano».", "clave": "hermano", "marcar": ["regresado"] }
+  ]
+}

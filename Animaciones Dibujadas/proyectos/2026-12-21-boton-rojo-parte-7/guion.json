@@ -1,0 +1,151 @@
+{
+  "titulo": "El botón rojo, parte 7",
+  "idioma": "es",
+  "subtitulos": "centro",
+  "musica": {
+    "db": -19
+  },
+  "voz": {
+    "id": "a0yKLRpPOihzswL6wChH",
+    "estabilidad": 0.3,
+    "similitud": 0.8,
+    "estilo": 0.4,
+    "velocidad": 1.13
+  },
+  "frases": [
+    {
+      "texto": "¡Mi doble me lanzó contra la pared!",
+      "clave": "lanzó",
+      "marcar": [
+        "pared"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "La puerta explotó… y entró mi falsa madre.",
+      "clave": "explotó",
+      "marcar": [
+        "falsa"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "¡Salté por la ventana!",
+      "clave": "Salté",
+      "marcar": [
+        "ventana"
+      ],
+      "hook": true
+    },
+    {
+      "texto": "Afuera, toda la ciudad se estaba desarmando.",
+      "clave": "ciudad",
+      "marcar": [
+        "desarmando"
+      ]
+    },
+    {
+      "texto": "¡Los edificios caían como bloques de juguete!",
+      "clave": "edificios",
+      "marcar": [
+        "caían"
+      ]
+    },
+    {
+      "texto": "Me subí a una moto y aceleré a fondo.",
+      "clave": "moto",
+      "marcar": [
+        "aceleré"
+      ]
+    },
+    {
+      "texto": "Detrás de mí venían cientos de ojos rojos.",
+      "clave": "ojos",
+      "marcar": [
+        "cientos"
+      ]
+    },
+    {
+      "texto": "El puente se partió en dos… ¡y salté!",
+      "clave": "puente",
+      "marcar": [
+        "salté"
+      ]
+    },
+    {
+      "texto": "Caí del otro lado, rodando por el suelo.",
+      "clave": "Caí",
+      "marcar": [
+        "rodando"
+      ]
+    },
+    {
+      "texto": "Y ahí estaba mi madre. La de verdad.",
+      "clave": "madre",
+      "marcar": [
+        "verdad"
+      ]
+    },
+    {
+      "texto": "—¡Corre, hijo! ¡Yo los detengo!",
+      "clave": "Corre",
+      "marcar": [
+        "detengo"
+      ]
+    },
+    {
+      "texto": "—¡No te voy a dejar! —le grité.",
+      "clave": "dejar",
+      "marcar": [
+        "No"
+      ]
+    },
+    {
+      "texto": "Un rayo rojo venía directo hacia mí…",
+      "clave": "rayo",
+      "marcar": [
+        "directo"
+      ]
+    },
+    {
+      "texto": "y ella se puso en medio.",
+      "clave": "medio",
+      "marcar": [
+        "ella"
+      ]
+    },
+    {
+      "texto": "La abracé mientras se deshacía en píxeles.",
+      "clave": "abracé",
+      "marcar": [
+        "píxeles"
+      ]
+    },
+    {
+      "texto": "—No llores… busca el botón azul —susurró.",
+      "clave": "azul",
+      "marcar": [
+        "llores"
+      ]
+    },
+    {
+      "texto": "Y se fue.",
+      "clave": "fue",
+      "marcar": []
+    },
+    {
+      "texto": "Apreté los puños, lleno de rabia…",
+      "clave": "rabia",
+      "marcar": [
+        "puños"
+      ]
+    },
+    {
+      "texto": "y en mi muñeca apareció un botón azul.",
+      "clave": "azul",
+      "marcar": [
+        "muñeca"
+      ]
+    }
+  ]
+}

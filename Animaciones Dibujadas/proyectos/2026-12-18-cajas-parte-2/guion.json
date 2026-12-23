@@ -1,0 +1,19 @@
+{
+  "titulo": "La ciudad de las cajas misteriosas, parte 2",
+  "idioma": "es",
+  "subtitulos": "centro",
+  "musica": { "db": -17 },
+  "voz": { "id": "KuJ6GuViUJLdeOMrgr1g", "estabilidad": 0.45, "similitud": 0.8, "estilo": 0.15, "velocidad": 1.12 },
+  "frases": [
+    { "texto": "En este mundo, todos recibíamos una caja que decidía nuestro destino… excepto yo.", "clave": "destino", "marcar": ["caja", "excepto"], "hook": true },
+    { "texto": "Al descubrir la sala de control, encontré un botón que podía liberar a todos los habitantes.", "clave": "botón", "marcar": ["liberar"] },
+    { "texto": "Pero justo cuando iba a presionarlo, apareció el alcalde.", "clave": "alcalde", "marcar": ["presionarlo"] },
+    { "texto": "«¡Detente! No tienes idea de lo que estás haciendo».", "clave": "Detente", "marcar": ["idea"] },
+    { "texto": "Me explicó que las cajas no controlaban nuestros destinos, sino que nos protegían de algo que vivía fuera de la ciudad.", "clave": "protegían", "marcar": ["fuera"] },
+    { "texto": "No le creí y presioné el botón.", "clave": "presioné", "marcar": ["creí"] },
+    { "texto": "Todas las cajas desaparecieron y las enormes murallas comenzaron a derrumbarse.", "clave": "desaparecieron", "marcar": ["derrumbarse"] },
+    { "texto": "Los ciudadanos celebraban su libertad… hasta que una gigantesca criatura apareció entre las nubes.", "clave": "libertad", "marcar": ["criatura"] },
+    { "texto": "El alcalde me miró y dijo:", "clave": "miró" },
+    { "texto": "«Acabas de liberarnos… pero también a ellos».", "clave": "ellos", "marcar": ["liberarnos"] }
+  ]
+}

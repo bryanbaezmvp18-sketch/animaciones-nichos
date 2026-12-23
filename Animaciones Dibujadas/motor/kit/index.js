@@ -16,3 +16,4 @@ export * from "./figura.js";
 export * from "./fondos.js";
 export * from "./movimiento.js";
 export * from "./objetos.js";
+export * from "./bloques.js";
