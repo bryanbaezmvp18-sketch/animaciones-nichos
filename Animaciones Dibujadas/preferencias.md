@@ -21,3 +21,4 @@
 
 - Por defecto.
 - Personajes: quiere el personaje nuevo de frente con caras y expresiones (k.figura, guia/ritmo.md 4b) en sus videos: «Sí, en el próximo».
+- Duración: «Los videos tiene que durar mas de 1 minuto» (guiones de unas 200-220 palabras con su voz de ElevenLabs, que habla rápido).
