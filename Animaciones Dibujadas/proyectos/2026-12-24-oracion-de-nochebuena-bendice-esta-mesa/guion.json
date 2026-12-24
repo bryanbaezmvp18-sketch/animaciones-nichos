@@ -1,0 +1,64 @@
+{
+ "titulo": "Oración de Nochebuena: bendice esta mesa",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "frases": [
+  {
+   "texto": "¡Espera!",
+   "clave": "Espera",
+   "hook": true
+  },
+  {
+   "texto": "Antes de cenar esta Nochebuena, toma la mano de los tuyos y haz esta oración.",
+   "clave": "Nochebuena"
+  },
+  {
+   "texto": "Señor, esta noche nos reunimos alrededor de esta mesa.",
+   "clave": "mesa"
+  },
+  {
+   "texto": "Gracias por el pan, por la comida y por las manos que la prepararon.",
+   "clave": "manos"
+  },
+  {
+   "texto": "Gracias por cada persona que hoy está sentada aquí.",
+   "clave": "persona"
+  },
+  {
+   "texto": "Y te pedimos también por los que ya no están: abrázalos en tu cielo.",
+   "clave": "cielo"
+  },
+  {
+   "texto": "Bendice a los que hoy no tienen qué comer, y a los que pasan esta noche solos.",
+   "clave": "solos"
+  },
+  {
+   "texto": "Que en esta mesa nunca falte el amor, ni el perdón, ni la alegría.",
+   "clave": "amor"
+  },
+  {
+   "texto": "Que las risas de hoy sanen las heridas de este año.",
+   "clave": "risas"
+  },
+  {
+   "texto": "Y que el Niño Jesús, que nació en un humilde pesebre, nazca también en nuestro corazón.",
+   "clave": "corazón"
+  },
+  {
+   "texto": "Bendice esta mesa, Señor, y bendice este hogar.",
+   "clave": "hogar"
+  },
+  {
+   "texto": "Feliz Nochebuena.",
+   "clave": "Nochebuena"
+  },
+  {
+   "texto": "En el nombre de Jesús, amén.",
+   "clave": "amén"
+  }
+ ],
+ "musica": {
+  "db": -15
+ },
+ "subtitulosEstilo": "color"
+}
