@@ -22,7 +22,7 @@ const ABUELO = { tipo: "abuelo" };
 // los ojos cerrados bajo una luz cálida; en «amén» se ilumina «AMÉN» en letras de luz; la cámara se acerca a la mesa.
 export const desde = (vv) => vv.frase(13).inicio;
 export const entrada = "destello";
-const T0 = f(13).inicio, Tam = f(13).t("amen"), Tfin = v.duracion;
+const T0 = f(13).inicio, Tam = f(13).t("amen"), Tfin = Tam + 2.6;
 export function dibuja(g, t) {
   const c = e.cam(t, T0, Tfin, { z: 1.02 }, { y: 40, z: 1.14 });
   e.escena(g, t, c, {

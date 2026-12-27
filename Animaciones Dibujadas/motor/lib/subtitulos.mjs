@@ -27,7 +27,7 @@ export function bloques(palabras, duracion) {
   bs.forEach((b, i) => {
     b.inicio = Math.max(0, b.palabras[0].inicio - E.anticipo);
     const sig = bs[i + 1];
-    b.fin = sig ? Math.min(sig.palabras[0].inicio - E.anticipo, b.palabras[b.palabras.length - 1].fin + 0.6) : duracion;
+    b.fin = sig ? Math.min(sig.palabras[0].inicio - E.anticipo, b.palabras[b.palabras.length - 1].fin + 0.6) : Math.min(duracion, b.palabras[b.palabras.length - 1].fin + 1.2);
   });
   return bs;
 }

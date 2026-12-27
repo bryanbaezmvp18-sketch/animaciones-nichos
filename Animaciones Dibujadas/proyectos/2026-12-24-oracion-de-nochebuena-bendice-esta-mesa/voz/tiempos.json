@@ -1,6 +1,6 @@
 {
   "firma": "8241c195e641",
-  "duracion": 41.77,
+  "duracion": 62.076,
   "frases": [
     {
       "n": 1,
@@ -26,14 +26,14 @@
     {
       "n": 4,
       "texto": "Gracias por el pan, por la comida y por las manos que la prepararon.",
-      "clave": "Gracias",
+      "clave": "manos",
       "inicio": 8.46,
       "fin": 12.19
     },
     {
       "n": 5,
       "texto": "Gracias por cada persona que hoy está sentada aquí.",
-      "clave": "Gracias",
+      "clave": "persona",
       "inicio": 12.65,
       "fin": 15.11
     },
@@ -47,7 +47,7 @@
     {
       "n": 7,
       "texto": "Bendice a los que hoy no tienen qué comer, y a los que pasan esta noche solos.",
-      "clave": "noche",
+      "clave": "solos",
       "inicio": 19.18,
       "fin": 22.7
     },
@@ -75,21 +75,21 @@
     {
       "n": 11,
       "texto": "Bendice esta mesa, Señor, y bendice este hogar.",
-      "clave": "mesa",
+      "clave": "hogar",
       "inicio": 35,
       "fin": 37.62
     },
     {
       "n": 12,
       "texto": "Feliz Nochebuena.",
-      "clave": "Feliz",
+      "clave": "Nochebuena",
       "inicio": 37.97,
       "fin": 38.9
     },
     {
       "n": 13,
       "texto": "En el nombre de Jesús, amén.",
-      "clave": "Jesús",
+      "clave": "amén",
       "inicio": 39.26,
       "fin": 40.97
     }
@@ -275,7 +275,7 @@
       "inicio": 8.46,
       "fin": 8.86,
       "frase": 4,
-      "clave": true
+      "clave": false
     },
     {
       "texto": "por",
@@ -345,7 +345,7 @@
       "inicio": 11.106,
       "fin": 11.377,
       "frase": 4,
-      "clave": false
+      "clave": true
     },
     {
       "texto": "que",
@@ -373,7 +373,7 @@
       "inicio": 12.65,
       "fin": 12.97,
       "frase": 5,
-      "clave": true
+      "clave": false
     },
     {
       "texto": "por",
@@ -394,7 +394,7 @@
       "inicio": 13.507,
       "fin": 13.908,
       "frase": 5,
-      "clave": false
+      "clave": true
     },
     {
       "texto": "que",
@@ -639,14 +639,14 @@
       "inicio": 22.213,
       "fin": 22.457,
       "frase": 7,
-      "clave": true
+      "clave": false
     },
     {
       "texto": "solos.",
       "inicio": 22.457,
       "fin": 22.7,
       "frase": 7,
-      "clave": false
+      "clave": true
     },
     {
       "texto": "Que",
@@ -954,7 +954,7 @@
       "inicio": 35.733,
       "fin": 36.027,
       "frase": 11,
-      "clave": true
+      "clave": false
     },
     {
       "texto": "Señor,",
@@ -989,21 +989,21 @@
       "inicio": 37.36,
       "fin": 37.62,
       "frase": 11,
-      "clave": false
+      "clave": true
     },
     {
       "texto": "Feliz",
       "inicio": 37.97,
       "fin": 38.28,
       "frase": 12,
-      "clave": true
+      "clave": false
     },
     {
       "texto": "Nochebuena.",
       "inicio": 38.28,
       "fin": 38.9,
       "frase": 12,
-      "clave": false
+      "clave": true
     },
     {
       "texto": "En",
@@ -1038,14 +1038,14 @@
       "inicio": 40.031,
       "fin": 40.34,
       "frase": 13,
-      "clave": true
+      "clave": false
     },
     {
       "texto": "amén.",
       "inicio": 40.64,
       "fin": 40.97,
       "frase": 13,
-      "clave": false
+      "clave": true
     }
   ]
 }
