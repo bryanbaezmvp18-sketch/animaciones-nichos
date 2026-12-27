@@ -46,3 +46,4 @@
 - Detente un segundo: oración por quien pasa una prueba difícil (2026-12-21)
 - Oración de Navidad por los corazones tristes (2026-12-22)
 - Oración de Nochebuena: bendice esta mesa (2026-12-24)
+- Antes de que termine el 2026, suelta lo que te hizo daño (2026-12-27)

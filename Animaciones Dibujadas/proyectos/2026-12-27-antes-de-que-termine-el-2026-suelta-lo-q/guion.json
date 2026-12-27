@@ -1,95 +1,98 @@
 {
-  "titulo": "Antes de que termine el 2026, suelta lo que te hizo daño",
-  "idioma": "es",
-  "subtitulos": "arriba",
-  "frases": [
-    {
-      "texto": "¡Detente!",
-      "clave": "Detente",
-      "hook": true
-    },
-    {
-      "texto": "Antes de que termine este año, tienes que soltar lo que te hizo daño.",
-      "clave": "Antes"
-    },
-    {
-      "texto": "Durante estos meses cargaste palabras que te hirieron, puertas que se cerraron y personas que se fueron sin decir adiós.",
-      "clave": "puertas"
-    },
-    {
-      "texto": "Y aunque sonreías, por dentro seguías llevando ese peso.",
-      "clave": "sonreías"
-    },
-    {
-      "texto": "Te mostrabas fuerte para los demás, pero nadie sabía cuánto te dolía.",
-      "clave": "nadie"
-    },
-    {
-      "texto": "Pero escucha bien: no tienes que entrar al nuevo año con las mismas cadenas.",
-      "clave": "cadenas"
-    },
-    {
-      "texto": "Señor, hoy pongo en tus manos todo lo que me lastimó.",
-      "clave": "Señor"
-    },
-    {
-      "texto": "La traición que no esperaba, la mentira que me rompió el corazón y la soledad de tantas noches.",
-      "clave": "corazón"
-    },
-    {
-      "texto": "Te entrego el rencor, porque ya no quiero cargarlo.",
-      "clave": "cargarlo"
-    },
-    {
-      "texto": "Te entrego la culpa, porque tú ya me perdonaste.",
-      "clave": "perdonaste"
-    },
-    {
-      "texto": "Y te entrego el miedo, porque tú caminas delante de mí.",
-      "clave": "miedo"
-    },
-    {
-      "texto": "Sana las heridas que nadie ve, y llena con tu paz los espacios que quedaron vacíos.",
-      "clave": "heridas"
-    },
-    {
-      "texto": "La Biblia dice: «He aquí, yo hago nuevas todas las cosas».",
-      "clave": "Biblia"
-    },
-    {
-      "texto": "Apocalipsis 21:5.",
-      "clave": "Apocalipsis"
-    },
-    {
-      "texto": "Así que suelta, respira y confía.",
-      "clave": "respira"
-    },
-    {
-      "texto": "Dios no te soltó en ningún momento de este año, y tampoco te soltará en el que viene.",
-      "clave": "Dios"
-    },
-    {
-      "texto": "Lo que hoy dejas atrás no te define.",
-      "clave": "define"
-    },
-    {
-      "texto": "Lo que Dios tiene para ti es mucho más grande.",
-      "clave": "Dios"
-    },
-    {
-      "texto": "Que el 2027 te encuentre libre, sanado y con el corazón lleno de esperanza.",
-      "clave": "corazón"
-    },
-    {
-      "texto": "Si hoy decides soltar, escribe «Amén».",
-      "clave": "Amén"
-    },
-    {
-      "texto": "En el nombre de Jesús, amén.",
-      "clave": "Jesús"
-    }
-  ],
-  "musica": {
-    "db": -15
+ "titulo": "Antes de que termine el 2026, suelta lo que te hizo daño",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "frases": [
+  {
+   "texto": "¡Detente!",
+   "clave": "Detente",
+   "hook": true
+  },
+  {
+   "texto": "Antes de que termine este año, tienes que soltar lo que te hizo daño.",
+   "clave": "soltar"
+  },
+  {
+   "texto": "Durante estos meses cargaste palabras que te hirieron, puertas que se cerraron y personas que se fueron sin decir adiós.",
+   "clave": "puertas"
+  },
+  {
+   "texto": "Y aunque sonreías, por dentro seguías llevando ese peso.",
+   "clave": "sonreías"
+  },
+  {
+   "texto": "Te mostrabas fuerte para los demás, pero nadie sabía cuánto te dolía.",
+   "clave": "nadie"
+  },
+  {
+   "texto": "Pero escucha bien: no tienes que entrar al nuevo año con las mismas cadenas.",
+   "clave": "cadenas"
+  },
+  {
+   "texto": "Señor, hoy pongo en tus manos todo lo que me lastimó.",
+   "clave": "manos"
+  },
+  {
+   "texto": "La traición que no esperaba, la mentira que me rompió el corazón y la soledad de tantas noches.",
+   "clave": "corazón"
+  },
+  {
+   "texto": "Te entrego el rencor, porque ya no quiero cargarlo.",
+   "clave": "rencor"
+  },
+  {
+   "texto": "Te entrego la culpa, porque tú ya me perdonaste.",
+   "clave": "culpa"
+  },
+  {
+   "texto": "Y te entrego el miedo, porque tú caminas delante de mí.",
+   "clave": "miedo"
+  },
+  {
+   "texto": "Sana las heridas que nadie ve, y llena con tu paz los espacios que quedaron vacíos.",
+   "clave": "heridas"
+  },
+  {
+   "texto": "La Biblia dice: «He aquí, yo hago nuevas todas las cosas».",
+   "clave": "nuevas"
+  },
+  {
+   "texto": "Apocalipsis 21:5.",
+   "clave": "Apocalipsis",
+   "dicho": "Apocalipsis veintiuno cinco."
+  },
+  {
+   "texto": "Así que suelta, respira y confía.",
+   "clave": "suelta"
+  },
+  {
+   "texto": "Dios no te soltó en ningún momento de este año, y tampoco te soltará en el que viene.",
+   "clave": "Dios"
+  },
+  {
+   "texto": "Lo que hoy dejas atrás no te define.",
+   "clave": "define"
+  },
+  {
+   "texto": "Lo que Dios tiene para ti es mucho más grande.",
+   "clave": "grande"
+  },
+  {
+   "texto": "Que el 2027 te encuentre libre, sanado y con el corazón lleno de esperanza.",
+   "clave": "libre",
+   "dicho": "Que el dos mil veintisiete te encuentre libre, sanado y con el corazón lleno de esperanza."
+  },
+  {
+   "texto": "Si hoy decides soltar, escribe «Amén».",
+   "clave": "Amén"
+  },
+  {
+   "texto": "En el nombre de Jesús, amén.",
+   "clave": "Jesús"
   }
+ ],
+ "musica": {
+  "db": -15
+ },
+ "subtitulosEstilo": "color"
 }
