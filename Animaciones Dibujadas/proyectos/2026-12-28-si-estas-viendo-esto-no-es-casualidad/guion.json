@@ -1,0 +1,57 @@
+{
+ "titulo": "Si estás viendo esto, no es casualidad",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "frases": [
+  {
+   "texto": "¡Espera!",
+   "clave": "Espera",
+   "hook": true
+  },
+  {
+   "texto": "Si estás viendo esto, no es casualidad.",
+   "clave": "casualidad"
+  },
+  {
+   "texto": "Dios sabía que hoy ibas a llegar hasta aquí.",
+   "clave": "aquí"
+  },
+  {
+   "texto": "Sabe lo que estás cargando en silencio, las lágrimas que nadie vio y las oraciones que hiciste a escondidas.",
+   "clave": "lágrimas"
+  },
+  {
+   "texto": "Y hoy te quiere decir algo: no te he olvidado.",
+   "clave": "olvidado"
+  },
+  {
+   "texto": "Lo que pediste con tanta fe no se perdió en el camino.",
+   "clave": "fe"
+  },
+  {
+   "texto": "Está en mis manos, y llegará en el momento perfecto.",
+   "clave": "manos"
+  },
+  {
+   "texto": "La Biblia dice: «Yo sé los planes que tengo para ti, planes de bien y no de mal».",
+   "clave": "planes"
+  },
+  {
+   "texto": "Jeremías 29:11.",
+   "clave": "Jeremías",
+   "dicho": "Jeremías veintinueve once."
+  },
+  {
+   "texto": "Así que no te rindas.",
+   "clave": "rindas"
+  },
+  {
+   "texto": "Si crees que este mensaje era para ti, escribe «Amén».",
+   "clave": "Amén"
+  }
+ ],
+ "musica": {
+  "db": -15
+ },
+ "subtitulosEstilo": "color"
+}
