@@ -1,0 +1,574 @@
+{
+  "firma": "6a3ecee7aca3",
+  "proveedor": "audio-del-creador",
+  "ajustes": {
+    "id": "htFfPSZGJwjBv1CL0aMD",
+    "modelo": "eleven_v4",
+    "estabilidad": 0.35,
+    "similitud": 0.7,
+    "estilo": 0,
+    "velocidad": 1
+  },
+  "palabras": [
+    {
+      "texto": "¿No",
+      "inicio": 0.05,
+      "fin": 0.121
+    },
+    {
+      "texto": "puedes",
+      "inicio": 0.121,
+      "fin": 0.263
+    },
+    {
+      "texto": "dormir",
+      "inicio": 0.263,
+      "fin": 0.404
+    },
+    {
+      "texto": "pensando",
+      "inicio": 0.404,
+      "fin": 0.617
+    },
+    {
+      "texto": "en",
+      "inicio": 0.617,
+      "fin": 0.688
+    },
+    {
+      "texto": "lo",
+      "inicio": 0.688,
+      "fin": 0.758
+    },
+    {
+      "texto": "mismo?",
+      "inicio": 0.758,
+      "fin": 0.9
+    },
+    {
+      "texto": "Las",
+      "inicio": 1,
+      "fin": 1.108
+    },
+    {
+      "texto": "cuentas,",
+      "inicio": 1.108,
+      "fin": 1.325
+    },
+    {
+      "texto": "la",
+      "inicio": 1.325,
+      "fin": 1.433
+    },
+    {
+      "texto": "salud,",
+      "inicio": 1.433,
+      "fin": 1.65
+    },
+    {
+      "texto": "la",
+      "inicio": 1.86,
+      "fin": 2.033
+    },
+    {
+      "texto": "familia,",
+      "inicio": 2.033,
+      "fin": 2.55
+    },
+    {
+      "texto": "ese",
+      "inicio": 2.94,
+      "fin": 3.238
+    },
+    {
+      "texto": "problema",
+      "inicio": 3.238,
+      "fin": 3.686
+    },
+    {
+      "texto": "que",
+      "inicio": 3.686,
+      "fin": 3.835
+    },
+    {
+      "texto": "no",
+      "inicio": 3.835,
+      "fin": 3.984
+    },
+    {
+      "texto": "te",
+      "inicio": 3.984,
+      "fin": 4.133
+    },
+    {
+      "texto": "deja",
+      "inicio": 4.133,
+      "fin": 4.432
+    },
+    {
+      "texto": "en",
+      "inicio": 4.432,
+      "fin": 4.581
+    },
+    {
+      "texto": "paz.",
+      "inicio": 4.581,
+      "fin": 4.73
+    },
+    {
+      "texto": "Le",
+      "inicio": 5.2,
+      "fin": 5.411
+    },
+    {
+      "texto": "das",
+      "inicio": 5.411,
+      "fin": 5.623
+    },
+    {
+      "texto": "vueltas",
+      "inicio": 5.623,
+      "fin": 6.046
+    },
+    {
+      "texto": "y",
+      "inicio": 6.046,
+      "fin": 6.257
+    },
+    {
+      "texto": "vueltas,",
+      "inicio": 6.257,
+      "fin": 6.68
+    },
+    {
+      "texto": "y",
+      "inicio": 6.93,
+      "fin": 7.051
+    },
+    {
+      "texto": "la",
+      "inicio": 7.051,
+      "fin": 7.173
+    },
+    {
+      "texto": "noche",
+      "inicio": 7.173,
+      "fin": 7.416
+    },
+    {
+      "texto": "se",
+      "inicio": 7.416,
+      "fin": 7.537
+    },
+    {
+      "texto": "hace",
+      "inicio": 7.537,
+      "fin": 7.78
+    },
+    {
+      "texto": "eterna.",
+      "inicio": 7.88,
+      "fin": 8.23
+    },
+    {
+      "texto": "Pero",
+      "inicio": 8.72,
+      "fin": 9.008
+    },
+    {
+      "texto": "escucha",
+      "inicio": 9.008,
+      "fin": 9.44
+    },
+    {
+      "texto": "esto:",
+      "inicio": 9.91,
+      "fin": 10.22
+    },
+    {
+      "texto": "lo",
+      "inicio": 10.3,
+      "fin": 10.407
+    },
+    {
+      "texto": "que",
+      "inicio": 10.407,
+      "fin": 10.513
+    },
+    {
+      "texto": "hoy",
+      "inicio": 10.513,
+      "fin": 10.62
+    },
+    {
+      "texto": "te",
+      "inicio": 10.62,
+      "fin": 10.727
+    },
+    {
+      "texto": "quita",
+      "inicio": 10.727,
+      "fin": 10.94
+    },
+    {
+      "texto": "el",
+      "inicio": 10.94,
+      "fin": 11.047
+    },
+    {
+      "texto": "sueño,",
+      "inicio": 11.047,
+      "fin": 11.26
+    },
+    {
+      "texto": "Dios",
+      "inicio": 11.54,
+      "fin": 11.75
+    },
+    {
+      "texto": "ya",
+      "inicio": 11.75,
+      "fin": 11.96
+    },
+    {
+      "texto": "lo",
+      "inicio": 11.96,
+      "fin": 12.17
+    },
+    {
+      "texto": "resolvió.",
+      "inicio": 12.17,
+      "fin": 12.8
+    },
+    {
+      "texto": "Él",
+      "inicio": 13.23,
+      "fin": 13.393
+    },
+    {
+      "texto": "no",
+      "inicio": 13.393,
+      "fin": 13.555
+    },
+    {
+      "texto": "duerme,",
+      "inicio": 13.555,
+      "fin": 13.88
+    },
+    {
+      "texto": "Él",
+      "inicio": 14.19,
+      "fin": 14.37
+    },
+    {
+      "texto": "vela",
+      "inicio": 14.37,
+      "fin": 14.73
+    },
+    {
+      "texto": "por",
+      "inicio": 14.73,
+      "fin": 14.91
+    },
+    {
+      "texto": "ti.",
+      "inicio": 14.91,
+      "fin": 15.09
+    },
+    {
+      "texto": "El",
+      "inicio": 15.6,
+      "fin": 15.754
+    },
+    {
+      "texto": "mismo",
+      "inicio": 15.754,
+      "fin": 16.062
+    },
+    {
+      "texto": "Jesús",
+      "inicio": 16.062,
+      "fin": 16.37
+    },
+    {
+      "texto": "que",
+      "inicio": 16.37,
+      "fin": 16.524
+    },
+    {
+      "texto": "calmó",
+      "inicio": 16.524,
+      "fin": 16.832
+    },
+    {
+      "texto": "la",
+      "inicio": 16.832,
+      "fin": 16.986
+    },
+    {
+      "texto": "tormenta",
+      "inicio": 16.986,
+      "fin": 17.448
+    },
+    {
+      "texto": "con",
+      "inicio": 17.448,
+      "fin": 17.602
+    },
+    {
+      "texto": "una",
+      "inicio": 17.602,
+      "fin": 17.91
+    },
+    {
+      "texto": "sola",
+      "inicio": 17.91,
+      "fin": 18.218
+    },
+    {
+      "texto": "palabra,",
+      "inicio": 18.218,
+      "fin": 18.68
+    },
+    {
+      "texto": "hoy",
+      "inicio": 19.06,
+      "fin": 19.181
+    },
+    {
+      "texto": "le",
+      "inicio": 19.181,
+      "fin": 19.302
+    },
+    {
+      "texto": "dice",
+      "inicio": 19.302,
+      "fin": 19.544
+    },
+    {
+      "texto": "a",
+      "inicio": 19.544,
+      "fin": 19.666
+    },
+    {
+      "texto": "tu",
+      "inicio": 19.666,
+      "fin": 19.787
+    },
+    {
+      "texto": "corazón:",
+      "inicio": 19.787,
+      "fin": 20.15
+    },
+    {
+      "texto": "«Calla,",
+      "inicio": 20.57,
+      "fin": 20.95
+    },
+    {
+      "texto": "enmudece».",
+      "inicio": 21.34,
+      "fin": 21.99
+    },
+    {
+      "texto": "La",
+      "inicio": 22.57,
+      "fin": 22.714
+    },
+    {
+      "texto": "Biblia",
+      "inicio": 22.714,
+      "fin": 23.002
+    },
+    {
+      "texto": "dice:",
+      "inicio": 23.002,
+      "fin": 23.29
+    },
+    {
+      "texto": "«Echa",
+      "inicio": 23.68,
+      "fin": 23.96
+    },
+    {
+      "texto": "sobre",
+      "inicio": 23.96,
+      "fin": 24.24
+    },
+    {
+      "texto": "Él",
+      "inicio": 24.24,
+      "fin": 24.38
+    },
+    {
+      "texto": "toda",
+      "inicio": 24.55,
+      "fin": 24.803
+    },
+    {
+      "texto": "tu",
+      "inicio": 24.803,
+      "fin": 24.93
+    },
+    {
+      "texto": "ansiedad,",
+      "inicio": 24.93,
+      "fin": 25.31
+    },
+    {
+      "texto": "porque",
+      "inicio": 26.44,
+      "fin": 26.652
+    },
+    {
+      "texto": "Él",
+      "inicio": 26.652,
+      "fin": 26.758
+    },
+    {
+      "texto": "tiene",
+      "inicio": 26.758,
+      "fin": 26.97
+    },
+    {
+      "texto": "cuidado",
+      "inicio": 26.97,
+      "fin": 27.288
+    },
+    {
+      "texto": "de",
+      "inicio": 27.288,
+      "fin": 27.394
+    },
+    {
+      "texto": "ti».",
+      "inicio": 27.394,
+      "fin": 27.5
+    },
+    {
+      "texto": "Primera",
+      "inicio": 27.92,
+      "fin": 28.346
+    },
+    {
+      "texto": "de",
+      "inicio": 28.346,
+      "fin": 28.488
+    },
+    {
+      "texto": "Pedro",
+      "inicio": 28.488,
+      "fin": 28.772
+    },
+    {
+      "texto": "cinco",
+      "inicio": 28.772,
+      "fin": 29.056
+    },
+    {
+      "texto": "siete.",
+      "inicio": 29.056,
+      "fin": 29.34
+    },
+    {
+      "texto": "Así",
+      "inicio": 29.84,
+      "fin": 30.184
+    },
+    {
+      "texto": "que",
+      "inicio": 30.184,
+      "fin": 30.356
+    },
+    {
+      "texto": "suelta,",
+      "inicio": 30.356,
+      "fin": 30.7
+    },
+    {
+      "texto": "respira",
+      "inicio": 31.31,
+      "fin": 31.65
+    },
+    {
+      "texto": "y",
+      "inicio": 31.83,
+      "fin": 32.013
+    },
+    {
+      "texto": "descansa.",
+      "inicio": 32.013,
+      "fin": 32.56
+    },
+    {
+      "texto": "Mañana",
+      "inicio": 32.98,
+      "fin": 33.47
+    },
+    {
+      "texto": "Dios",
+      "inicio": 33.68,
+      "fin": 33.853
+    },
+    {
+      "texto": "va",
+      "inicio": 33.853,
+      "fin": 34.026
+    },
+    {
+      "texto": "delante",
+      "inicio": 34.026,
+      "fin": 34.544
+    },
+    {
+      "texto": "de",
+      "inicio": 34.544,
+      "fin": 34.717
+    },
+    {
+      "texto": "ti.",
+      "inicio": 34.717,
+      "fin": 34.89
+    },
+    {
+      "texto": "Si",
+      "inicio": 35.4,
+      "fin": 35.518
+    },
+    {
+      "texto": "hoy",
+      "inicio": 35.518,
+      "fin": 35.635
+    },
+    {
+      "texto": "le",
+      "inicio": 35.635,
+      "fin": 35.753
+    },
+    {
+      "texto": "entregas",
+      "inicio": 35.753,
+      "fin": 36.106
+    },
+    {
+      "texto": "tus",
+      "inicio": 36.106,
+      "fin": 36.224
+    },
+    {
+      "texto": "preocupaciones,",
+      "inicio": 36.224,
+      "fin": 36.93
+    },
+    {
+      "texto": "escribe",
+      "inicio": 37.13,
+      "fin": 37.64
+    },
+    {
+      "texto": "«Amén».",
+      "inicio": 37.8,
+      "fin": 38.25
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+ "titulo": "Lo que hoy te quita el sueño, Dios ya lo resolvió",
+ "idioma": "es",
+ "subtitulos": "arriba",
+ "frases": [
+  {
+   "texto": "¿No puedes dormir pensando en lo mismo?",
+   "clave": "dormir",
+   "hook": true
+  },
+  {
+   "texto": "Las cuentas, la salud, la familia, ese problema que no te deja en paz.",
+   "clave": "cuentas"
+  },
+  {
+   "texto": "Le das vueltas y vueltas, y la noche se hace eterna.",
+   "clave": "eterna"
+  },
+  {
+   "texto": "Pero escucha esto: lo que hoy te quita el sueño, Dios ya lo resolvió.",
+   "clave": "resolvió"
+  },
+  {
+   "texto": "Él no duerme, Él vela por ti.",
+   "clave": "vela"
+  },
+  {
+   "texto": "El mismo Jesús que calmó la tormenta con una sola palabra, hoy le dice a tu corazón: «Calla, enmudece».",
+   "clave": "tormenta"
+  },
+  {
+   "texto": "La Biblia dice: «Echa sobre Él toda tu ansiedad, porque Él tiene cuidado de ti».",
+   "clave": "ansiedad"
+  },
+  {
+   "texto": "1 Pedro 5:7.",
+   "clave": "Pedro",
+   "dicho": "Primera de Pedro cinco siete."
+  },
+  {
+   "texto": "Así que suelta, respira y descansa.",
+   "clave": "descansa"
+  },
+  {
+   "texto": "Mañana Dios va delante de ti.",
+   "clave": "delante"
+  },
+  {
+   "texto": "Si hoy le entregas tus preocupaciones, escribe «Amén».",
+   "clave": "Amén"
+  }
+ ],
+ "musica": {
+  "db": -15
+ },
+ "subtitulosEstilo": "color"
+}
